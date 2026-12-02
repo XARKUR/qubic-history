@@ -1,0 +1,33 @@
+{
+  "epoch": 241,
+  "files": {
+    "mining/hashrate.json": {
+      "sha256": "9d030d2c80f4bf766d61320bed429c715c641c870164804847b2ba1020d36ba5",
+      "sizeBytes": 1434751,
+      "status": "ok"
+    },
+    "mining/snapshot.json": {
+      "sha256": "f8a243bc993798233a88d11137724d359310e8e5f237e5a8e7cddafb84876a21",
+      "sizeBytes": 2187,
+      "status": "ok"
+    },
+    "price/market.json": {
+      "sha256": "a72032043006a71a30e8e8e721d34156df4bd2b3ced4d55ea497a7905951f801",
+      "sizeBytes": 511,
+      "status": "ok"
+    },
+    "qearn/snapshot.json": {
+      "sha256": "e060a23e8ae60e7204d70a71154af58c2bf30d56f761348d8ebdacbab68ea1f4",
+      "sizeBytes": 566,
+      "status": "ok"
+    },
+    "qearn/unlocks.jsonl": {
+      "sha256": "b62dfe6176b5da281b39569a686416e0337d3a915c9b5087b271dd5050f3a7db",
+      "sizeBytes": 70616,
+      "status": "ok"
+    }
+  },
+  "generatedAt": "2026-12-02T12:46:28Z",
+  "schemaVersion": "qubic-history-v2",
+  "status": "complete"
+}

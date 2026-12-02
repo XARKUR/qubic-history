@@ -1,0 +1,84 @@
+{
+  "baseLine": {
+    "qli": {
+      "averagePoolHashrate": 6933943368,
+      "coverage": 0.9777,
+      "hashPerSolution": 157125.38789938818,
+      "networkTotalHashrate": 1671055368751,
+      "poolHashrate": 6953392536,
+      "poolHashrateSamples": 1971,
+      "poolSolutions": 44130
+    }
+  },
+  "epoch": 241,
+  "epochElapsedHours": 167.9458,
+  "estimatedAverageScore": 15737.574,
+  "estimatedEpochSolutions": 10638600,
+  "networkTotalSolutions": 10635171,
+  "pools": {
+    "jetski": {
+      "coinsPerShare": 0.0,
+      "coinsPerSolution": 0.0,
+      "effectivePoolHashrate": 0,
+      "estimatedEpochSolutions": 0.0,
+      "poolSolutions": 0,
+      "poolSolutionsPerHour": 0.0,
+      "pplnsShares": 0,
+      "pplnsSolutions": null,
+      "sharesPerSolution": 0,
+      "soloSolutions": null,
+      "sourceStatus": "failed",
+      "stale": false
+    },
+    "minerlab": {
+      "coinsPerShare": 0.0,
+      "coinsPerSolution": 0.0,
+      "effectivePoolHashrate": 0,
+      "estimatedEpochSolutions": 0.0,
+      "poolSolutions": 0,
+      "poolSolutionsPerHour": 0.0,
+      "pplnsShares": 0,
+      "pplnsSolutions": null,
+      "sharesPerSolution": 0,
+      "soloSolutions": null,
+      "sourceStatus": "ok",
+      "stale": false
+    },
+    "qli": {
+      "coinsPerShare": 5068.0,
+      "coinsPerSolution": 12153.0,
+      "effectivePoolHashrate": 222843238513,
+      "estimatedEpochSolutions": 1418708.7096,
+      "poolSolutions": 1418251,
+      "poolSolutionsPerHour": 8444.6947,
+      "pplnsShares": 85148,
+      "pplnsSolutions": 44130,
+      "sharesPerSolution": 1,
+      "soloSolutions": 1374121,
+      "sourceStatus": "ok",
+      "stale": false
+    }
+  },
+  "rawHashrate": {
+    "jetski": {
+      "averageRawHashrate": 0,
+      "coverage": 0.0,
+      "rawHashrate": 0,
+      "rawHashrateSamples": 0
+    },
+    "minerlab": {
+      "averageRawHashrate": 190,
+      "coverage": 0.9876,
+      "rawHashrate": 190,
+      "rawHashrateSamples": 1991
+    },
+    "qli": {
+      "averageRawHashrate": 26823126769,
+      "coverage": 0.9777,
+      "rawHashrate": 34076022044,
+      "rawHashrateSamples": 1971
+    }
+  },
+  "solutionsPerHourCalculated": 63325,
+  "updatedAt": "2026-12-02T11:56:47Z"
+}
