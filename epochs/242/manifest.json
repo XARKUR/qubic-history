@@ -1,0 +1,58 @@
+{
+  "epoch": 242,
+  "files": {
+    "mining/hashrate.json": {
+      "sha256": "f6a1702424e6d86d589e9e57431e93a726cb8ec4c8113828018558d733bb7fa6",
+      "sizeBytes": 1379732,
+      "status": "ok"
+    },
+    "mining/snapshot.json": {
+      "sha256": "7808f93410b03ac8f078500c9d4182d512997dbf3431c1a9aaa5851f5d424049",
+      "sizeBytes": 32854,
+      "status": "ok"
+    },
+    "price/market.json": {
+      "sha256": "6baa9958107ba4899b48b6f08c7b989c4868455ca02af83277204019d42e1bd2",
+      "sizeBytes": 513,
+      "status": "ok"
+    },
+    "proposals/ballots.jsonl": {
+      "sha256": "f97a3d6562057721dd367ceafcd63cfef0779d8bdceccf80f4699883a2b8ed0f",
+      "sizeBytes": 174048,
+      "status": "ok"
+    },
+    "proposals/documents/78-fund-the-glyph-ecosystem-for-four-months-at-a-reduced-rate-44d68ab2f0.md": {
+      "sha256": "44d68ab2f0a1af42475cf33089b22cae14235a96888e3272d8b32d8eaa2efd50",
+      "sizeBytes": 21216,
+      "status": "ok"
+    },
+    "proposals/documents/manifest.json": {
+      "sha256": "ad840330beb58eb44885e80edae47da92ec6c6e634fe634cbaa1eb38395456ee",
+      "sizeBytes": 891,
+      "status": "ok"
+    },
+    "proposals/history.json": {
+      "sha256": "ab9c5bd956d6f2d149603035dbc0a55e282d129718654179f50d7d03dfa72881",
+      "sizeBytes": 1712,
+      "status": "ok"
+    },
+    "proposals/raw.json": {
+      "sha256": "041cd5e77b433d7ca19dd7fe57e38d777cc33ab49e824f5c50d9504d2aab1c42",
+      "sizeBytes": 224863,
+      "status": "ok"
+    },
+    "qearn/snapshot.json": {
+      "sha256": "1065f04f3e66e48787c4c2a9247c11ba8912da7ab1959b42ee91f9e9eefacc09",
+      "sizeBytes": 566,
+      "status": "ok"
+    },
+    "qearn/unlocks.jsonl": {
+      "sha256": "d9f43872cf79e6ecaeb0dcbc1fd0fb0b447262acea467b2d74451566bbc406f4",
+      "sizeBytes": 60421,
+      "status": "ok"
+    }
+  },
+  "generatedAt": "2026-12-09T13:41:39Z",
+  "schemaVersion": "qubic-history-v2",
+  "status": "complete"
+}

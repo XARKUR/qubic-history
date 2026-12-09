@@ -1,0 +1,21 @@
+{
+  "documents": [
+    {
+      "archivePath": "78-fund-the-glyph-ecosystem-for-four-months-at-a-reduced-rate-44d68ab2f0.md",
+      "canonicalUrl": "https://github.com/glyphq/proposals/blob/f8b04c8090758875b8a2968d7eeb763d8225d836/ccf_proposal_december_2026.md",
+      "contentType": "application/vnd.github.raw; charset=utf-8",
+      "expectedSha256": "44d68ab2f0a1af42475cf33089b22cae14235a96888e3272d8b32d8eaa2efd50",
+      "owner": "glyphq",
+      "path": "ccf_proposal_december_2026.md",
+      "proposalIndex": 78,
+      "ref": "f8b04c8090758875b8a2968d7eeb763d8225d836",
+      "repo": "proposals",
+      "sha256": "44d68ab2f0a1af42475cf33089b22cae14235a96888e3272d8b32d8eaa2efd50",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Fund the Glyph ecosystem for four months at a reduced rate"
+    }
+  ],
+  "epoch": 242,
+  "generatedAt": "2026-12-09T13:41:39Z"
+}

@@ -1,0 +1,51 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/glyphq/proposals/blob/f8b04c8090758875b8a2968d7eeb763d8225d836/ccf_proposal_december_2026.md",
+      "documentKey": "31fc6fa5f891989ee469fc3107ca49ca7acb873bad94e01b31d9e08077cb3763",
+      "epoch": 242,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "d3d2b37a-d216-483c-a975-ebe4d0d7068d",
+      "proposalIndex": 78,
+      "published": "2026-12-05T20:09:28Z",
+      "sha256": "44d68ab2f0a1af42475cf33089b22cae14235a96888e3272d8b32d8eaa2efd50",
+      "source": "epoch_history",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Fund the Glyph ecosystem for four months at a reduced rate"
+    }
+  ],
+  "epoch": 242,
+  "proposalCount": 1,
+  "proposals": [
+    {
+      "epoch": 242,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 76.04,
+          "title": "No Transfer",
+          "votes": 511
+        },
+        {
+          "percentage": 23.96,
+          "title": "Yes, send 15,378,000,000 $QUBIC",
+          "votes": 161
+        }
+      ],
+      "proposalId": "d3d2b37a-d216-483c-a975-ebe4d0d7068d",
+      "proposalIndex": 78,
+      "proposalType": "Transfer",
+      "proposerIdentity": "GHILUOHHNACZSBXOVRECSEJPUYIAEDJFNMOLPOJLZDARMERSEBDXKMGHTEVI",
+      "published": "2026-12-05T20:09:28Z",
+      "status": 6,
+      "title": "Fund the Glyph ecosystem for four months at a reduced rate",
+      "totalVotes": 672,
+      "url": "https://github.com/glyphq/proposals/blob/f8b04c8090758875b8a2968d7eeb763d8225d836/ccf_proposal_december_2026.md"
+    }
+  ],
+  "source": "api.qubic.li/Voting/EpochHistory",
+  "status": "complete",
+  "updatedAt": "2026-12-09T13:00:09Z"
+}

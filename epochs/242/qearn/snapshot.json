@@ -1,0 +1,22 @@
+{
+  "bonusAmount": 25206087572,
+  "boostedAmount": 11252625,
+  "boostedPercent": 0.0004464,
+  "burnedAmount": 0,
+  "burnedPercent": 0.0,
+  "currentBonusAmount": 25206087572,
+  "currentLockedAmount": 559754113667,
+  "earlyUnlockedAmount": 250000000,
+  "earlyUnlockedPercent": 0.0,
+  "epoch": 242,
+  "epochsLeft": 52,
+  "lockedAmount": 560004113667,
+  "progress": 1.89,
+  "rewardedAmount": 0,
+  "rewardedPercent": 0.0,
+  "sourceUpdatedAt": "2026-12-09T13:31:05.416305+00:00",
+  "status": "locked",
+  "unlockEpoch": 295,
+  "unlockTime": "2027-12-08",
+  "yield": 0.045
+}

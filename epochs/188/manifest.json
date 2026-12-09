@@ -47,8 +47,8 @@
       "status": "ok"
     },
     "qearn/snapshot.json": {
-      "sha256": "0eebd0bbf27401685fef696f90123221c8a475b4c319133817380564857df6ba",
-      "sizeBytes": 603,
+      "sha256": "d707ae4e4030da87a41b7241e7c44efb12982da10538c6a8073341ea01e993ec",
+      "sizeBytes": 633,
       "status": "ok"
     }
   },
