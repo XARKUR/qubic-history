@@ -1,0 +1,36 @@
+{
+  "documents": [
+    {
+      "archivePath": "79-qubic-agi-true-ai-research-2027-january-qubic-agi-真正的人工智能-研究-2027-年-1-月-28ad49f634.md",
+      "canonicalUrl": "https://github.com/qubicsci/Proposals/blob/9b7463b/QubicScience2027-Januray.md",
+      "contentType": "application/vnd.github.raw; charset=utf-8",
+      "expectedSha256": "28ad49f634bded39a2a4689b83d7d9da539ae2a8e71816705b9e7f7591f6887f",
+      "owner": "qubicsci",
+      "path": "QubicScience2027-Januray.md",
+      "proposalIndex": 79,
+      "ref": "9b7463b",
+      "repo": "Proposals",
+      "sha256": "28ad49f634bded39a2a4689b83d7d9da539ae2a8e71816705b9e7f7591f6887f",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "QUBIC AGI (True AI) Research 2027 January   QUBIC AGI（真正的人工智能）研究——2027 年 1 月"
+    },
+    {
+      "archivePath": "43-smart-contract-upgrade-qvault-frozen-staker-recovery-and-inactive-unstake-ee9cc2d5ce.md",
+      "canonicalUrl": "https://github.com/flechar/QVault-SC/blob/1d3bb6c909882ffbb61169177bfa67b47f4d9cd8/Update 06-12-2026.md",
+      "contentType": "application/vnd.github.raw; charset=utf-8",
+      "expectedSha256": "ee9cc2d5ce2675e22c55ed1580ad43c4d79f40fc843f35e7ae50017c427ab1b1",
+      "owner": "flechar",
+      "path": "Update 06-12-2026.md",
+      "proposalIndex": 43,
+      "ref": "1d3bb6c909882ffbb61169177bfa67b47f4d9cd8",
+      "repo": "QVault-SC",
+      "sha256": "ee9cc2d5ce2675e22c55ed1580ad43c4d79f40fc843f35e7ae50017c427ab1b1",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Smart Contract Upgrade – QVAULT: Frozen Staker Recovery and Inactive Unstake"
+    }
+  ],
+  "epoch": 243,
+  "generatedAt": "2026-12-16T20:00:41Z"
+}

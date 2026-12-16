@@ -1,0 +1,91 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/qubicsci/Proposals/blob/9b7463b/QubicScience2027-Januray.md",
+      "documentKey": "1fc3bfe97641264eb4aa6be87a562146a26219a30a0b9abf0e5f036361d273b0",
+      "epoch": 243,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "1e5e4210-69d2-4004-8c31-a0d0bf2604f5",
+      "proposalIndex": 79,
+      "published": "2026-12-11T22:24:01Z",
+      "sha256": "28ad49f634bded39a2a4689b83d7d9da539ae2a8e71816705b9e7f7591f6887f",
+      "source": "epoch_history",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "QUBIC AGI (True AI) Research 2027 January   QUBIC AGI（真正的人工智能）研究——2027 年 1 月"
+    },
+    {
+      "canonicalUrl": "https://github.com/flechar/QVault-SC/blob/1d3bb6c909882ffbb61169177bfa67b47f4d9cd8/Update 06-12-2026.md",
+      "documentKey": "c8e12f01e73825f82a58dc2c9e2d5efffe9b7966740c17c50a2bcc4093f622dd",
+      "epoch": 243,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "192ca247-9d58-45b0-969c-d6206e44303e",
+      "proposalIndex": 43,
+      "published": "2026-12-11T14:49:07Z",
+      "sha256": "ee9cc2d5ce2675e22c55ed1580ad43c4d79f40fc843f35e7ae50017c427ab1b1",
+      "source": "epoch_history",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Smart Contract Upgrade – QVAULT: Frozen Staker Recovery and Inactive Unstake"
+    }
+  ],
+  "epoch": 243,
+  "proposalCount": 2,
+  "proposals": [
+    {
+      "epoch": 243,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 40.49,
+          "title": "No Transfer",
+          "votes": 232
+        },
+        {
+          "percentage": 59.51,
+          "title": "Yes, send 66,200,000,000 $QUBIC",
+          "votes": 341
+        }
+      ],
+      "proposalId": "1e5e4210-69d2-4004-8c31-a0d0bf2604f5",
+      "proposalIndex": 79,
+      "proposalType": "Transfer",
+      "proposerIdentity": "CZAAUJEUEHPRDAQKMBAVFKETXVDCLMCGGPKJNOOGYBRLYZGQOMFJWVNFFVLL",
+      "published": "2026-12-11T22:24:01Z",
+      "status": 3,
+      "title": "QUBIC AGI (True AI) Research 2027 January   QUBIC AGI（真正的人工智能）研究——2027 年 1 月",
+      "totalVotes": 573,
+      "url": "https://github.com/qubicsci/Proposals/blob/9b7463b/QubicScience2027-Januray.md"
+    },
+    {
+      "epoch": 243,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 21.85,
+          "title": "No",
+          "votes": 125
+        },
+        {
+          "percentage": 78.15,
+          "title": "Yes",
+          "votes": 447
+        }
+      ],
+      "proposalId": "192ca247-9d58-45b0-969c-d6206e44303e",
+      "proposalIndex": 43,
+      "proposalType": "GeneralOptions",
+      "proposerIdentity": "ABEBXWUASMTIZCJYADFRCZLICZRDHFSVUCHDGCUASGCCFSPYSGZLQVXDGIBM",
+      "published": "2026-12-11T14:49:07Z",
+      "status": 3,
+      "title": "Smart Contract Upgrade – QVAULT: Frozen Staker Recovery and Inactive Unstake",
+      "totalVotes": 572,
+      "url": "https://github.com/flechar/QVault-SC/blob/1d3bb6c909882ffbb61169177bfa67b47f4d9cd8/Update 06-12-2026.md"
+    }
+  ],
+  "source": "api.qubic.li/Voting/EpochHistory",
+  "status": "complete",
+  "updatedAt": "2026-12-16T20:00:27Z"
+}

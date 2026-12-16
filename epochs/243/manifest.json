@@ -1,0 +1,63 @@
+{
+  "epoch": 243,
+  "files": {
+    "mining/hashrate.json": {
+      "sha256": "6beda108de2ad02624e30148a956d06895b0c19d929819bfe1ade5037ffe218b",
+      "sizeBytes": 1562688,
+      "status": "ok"
+    },
+    "mining/snapshot.json": {
+      "sha256": "263c63f615a9536e2fbbed9145ea9a07aaea9d5fe4edca876aca5d1959f75114",
+      "sizeBytes": 32938,
+      "status": "ok"
+    },
+    "price/market.json": {
+      "sha256": "80b009d9bd1b4d706d89a098db93d9e6c94aef59c78d87de118a7a6d280cdd93",
+      "sizeBytes": 512,
+      "status": "ok"
+    },
+    "proposals/ballots.jsonl": {
+      "sha256": "67359f2e6163bbf871e39c60645ce7b1061d88c17ebfae9dc24dafcb3973231d",
+      "sizeBytes": 335499,
+      "status": "ok"
+    },
+    "proposals/documents/43-smart-contract-upgrade-qvault-frozen-staker-recovery-and-inactive-unstake-ee9cc2d5ce.md": {
+      "sha256": "ee9cc2d5ce2675e22c55ed1580ad43c4d79f40fc843f35e7ae50017c427ab1b1",
+      "sizeBytes": 172693,
+      "status": "ok"
+    },
+    "proposals/documents/79-qubic-agi-true-ai-research-2027-january-qubic-agi-真正的人工智能-研究-2027-年-1-月-28ad49f634.md": {
+      "sha256": "28ad49f634bded39a2a4689b83d7d9da539ae2a8e71816705b9e7f7591f6887f",
+      "sizeBytes": 23477,
+      "status": "ok"
+    },
+    "proposals/documents/manifest.json": {
+      "sha256": "c29195fbf1b48cf761ee78e3cf31ca76e00e31f1316ec2a73859c2e1f05e9488",
+      "sizeBytes": 1738,
+      "status": "ok"
+    },
+    "proposals/history.json": {
+      "sha256": "676bf1b31515affe573c2b477805abcb50d007dd9de540cf98e0575f44618803",
+      "sizeBytes": 3247,
+      "status": "ok"
+    },
+    "proposals/raw.json": {
+      "sha256": "6e8af3aea72d084d675c20580358a49f43a4ef4ae4ac40c5cbd0630f8dd839fb",
+      "sizeBytes": 383418,
+      "status": "ok"
+    },
+    "qearn/snapshot.json": {
+      "sha256": "f5b918de485cc76509a0b62a17c2234a3e8177a6feb0a7a3aee01fb86265aef0",
+      "sizeBytes": 573,
+      "status": "ok"
+    },
+    "qearn/unlocks.jsonl": {
+      "sha256": "8db7bb1e4ace224e3df2ed9566cb945077e4f3b6ffebdeeaa94e27260631e10b",
+      "sizeBytes": 63850,
+      "status": "ok"
+    }
+  },
+  "generatedAt": "2026-12-16T20:00:41Z",
+  "schemaVersion": "qubic-history-v2",
+  "status": "complete"
+}
