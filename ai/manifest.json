@@ -29,11 +29,11 @@
   },
   "files": {
     "ai/epochs-summary.json": {
-      "sha256": "8e920a1fbb873cd840a608ef0086752760f22fc73181fb4dfb029439af531e9d",
+      "sha256": "a95584554ce757e9466cee61ef747f167ae5b37d7ac0afb19918bbf35d271dd9",
       "sizeBytes": 63465
     },
     "ai/ipos.json": {
-      "sha256": "519b8e191b8b27d76e553babf07706ba45da18aa21125916089293b6763049d6",
+      "sha256": "d795527e1774c2351806b6050acae3a79364e4a2e8eb47ffd9f2a20a81245b83",
       "sizeBytes": 12952
     },
     "ai/proposals.jsonl": {
@@ -41,7 +41,7 @@
       "sizeBytes": 210436
     }
   },
-  "generatedAt": "2026-12-18T21:18:43Z",
+  "generatedAt": "2026-12-18T21:19:19Z",
   "repository": "XARKUR/qubic-history",
   "schemaVersion": "qools-ai-index-v1",
   "sqliteReleases": {
