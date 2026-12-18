@@ -1,0 +1,73 @@
+{
+  "epoch": 135,
+  "files": {
+    "mining/hashrate.json": {
+      "sha256": null,
+      "sizeBytes": 0,
+      "status": "missing"
+    },
+    "mining/snapshot.json": {
+      "sha256": null,
+      "sizeBytes": 0,
+      "status": "missing"
+    },
+    "price/market.json": {
+      "sha256": null,
+      "sizeBytes": 0,
+      "status": "missing"
+    },
+    "proposals/ballots.jsonl": {
+      "sha256": "cebf189497239c8222099f6f7d5ead9276e5b4a97f806859c7d10f5227bc3087",
+      "sizeBytes": 685837,
+      "status": "ok"
+    },
+    "proposals/documents/0-proposal-to-fund-the-development-of-the-qubic-core-61b009c2a1.md": {
+      "sha256": "61b009c2a1cab86e641d65e236fdb3ff3ba0120aa691dbcdc769b4727049da27",
+      "sizeBytes": 3666,
+      "status": "ok"
+    },
+    "proposals/documents/0-proposal-to-include-qearn-smart-contract-f21ba478e7.md": {
+      "sha256": "f21ba478e72cd1731fceb98437d5fe993a6c60c482f6a3d6fd93bdf9a20e3fba",
+      "sizeBytes": 33996,
+      "status": "ok"
+    },
+    "proposals/documents/2-qubic-core-services-base-budget-proposal-361bc497d1.md": {
+      "sha256": "361bc497d1a31d4b6f8c539edecabdad416544d357e8d633370ad1dd42184974",
+      "sizeBytes": 24312,
+      "status": "ok"
+    },
+    "proposals/documents/3-marketing-booster-fund-proposal-pr-booster-8231935ac1.md": {
+      "sha256": "8231935ac1b2507199702bd0e041a701a537cbc52407ef1f6084f6ce86dcdbb5",
+      "sizeBytes": 1440,
+      "status": "ok"
+    },
+    "proposals/documents/4-marketing-booster-fund-proposal-kol-booster-d413c8bf69.md": {
+      "sha256": "d413c8bf69c49c3a4f4a1360cb429813f3f8f83fbb235b39667e076f4a47cbe7",
+      "sizeBytes": 1549,
+      "status": "ok"
+    },
+    "proposals/documents/manifest.json": {
+      "sha256": "87a191802298ef47c3e57f027b19c841e19390a52c3bf7e4ffaf9b25b386d858",
+      "sizeBytes": 3786,
+      "status": "ok"
+    },
+    "proposals/history.json": {
+      "sha256": "3591bd7be78e2197538b93e2e638d9ad0ce94d64fbc0d8b068e70fb00a2bf04a",
+      "sizeBytes": 7469,
+      "status": "ok"
+    },
+    "proposals/raw.json": {
+      "sha256": "c6956143294c8f024a8143a758017da5649a1fd423a8e1242d6ca3dbae81992b",
+      "sizeBytes": 457272,
+      "status": "ok"
+    },
+    "qearn/snapshot.json": {
+      "sha256": null,
+      "sizeBytes": 0,
+      "status": "missing"
+    }
+  },
+  "generatedAt": "2026-12-18T19:00:19Z",
+  "schemaVersion": "qubic-history-v2",
+  "status": "partial_final"
+}

@@ -1,0 +1,36 @@
+{
+  "documents": [
+    {
+      "archivePath": "6-proposal-to-include-qbay-smart-contract-1e9ef0efa6.md",
+      "canonicalUrl": "https://github.com/qubic/proposal/blob/e305392/SmartContracts/2025-03-11-Qbay.md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "1e9ef0efa6446c7adf73860d6e01662a2536de8fb8239e354bb853fde27ed2bb",
+      "owner": "qubic",
+      "path": "SmartContracts/2025-03-11-Qbay.md",
+      "proposalIndex": 6,
+      "ref": "e305392",
+      "repo": "proposal",
+      "sha256": "1e9ef0efa6446c7adf73860d6e01662a2536de8fb8239e354bb853fde27ed2bb",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal to include Qbay Smart Contract"
+    },
+    {
+      "archivePath": "5-qubic-core-services-budget-proposal-aa8559ae73.md",
+      "canonicalUrl": "https://github.com/Zgirt/QCS-Budget-Proposal-April/blob/177da9d/README.md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "aa8559ae73df40fd16191d00eaf1f12d28a2589ae8f21eb16f336ce053833c55",
+      "owner": "Zgirt",
+      "path": "README.md",
+      "proposalIndex": 5,
+      "ref": "177da9d",
+      "repo": "QCS-Budget-Proposal-April",
+      "sha256": "aa8559ae73df40fd16191d00eaf1f12d28a2589ae8f21eb16f336ce053833c55",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Qubic Core Services - Budget Proposal"
+    }
+  ],
+  "epoch": 152,
+  "generatedAt": "2026-12-18T19:00:19Z"
+}

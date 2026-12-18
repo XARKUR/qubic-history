@@ -1,0 +1,91 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/OfficialRBweb3/CCF-Funding-Requests/blob/5859cb6efed45fb78dd22b07ab04fb33d4fddf68/Proposal%20Ryan%20Babel%20x%20Qubic.md",
+      "documentKey": "3d596fbb902f14f691de19f2d35eefed8870dca607b4d2cefdd41ed621d9e941",
+      "epoch": 164,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "75b5956a-1fb5-5507-9464-6636ab626634",
+      "proposalIndex": 16,
+      "published": "2025-06-07T21:04:59Z",
+      "sha256": "baf9fff03cce52b413b7fddb876827100701797fa80dd2ab74d86b741baf69e0",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "CCF Proposal: Qubic x Ryan Babel (Partnership)"
+    },
+    {
+      "canonicalUrl": "https://github.com/MatthewDarnell/RubicProposal/blob/396c558faf45b11eefe044c90a60e814393d4ee4/Rubic钱包提案.md",
+      "documentKey": "035e9c92fa08765476b722d9e104ea1c414be3f8a0c3d7563807714f2514bae3",
+      "epoch": 164,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "httpStatus": 404,
+      "proposalId": "c9e707ba-9eed-5034-a5eb-e6718c395fd9",
+      "proposalIndex": 2,
+      "published": "2025-06-07T15:49:07Z",
+      "sha256": null,
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "missing",
+      "title": "Rubic钱包提案"
+    }
+  ],
+  "epoch": 164,
+  "proposalCount": 2,
+  "proposals": [
+    {
+      "epoch": 164,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 25.42,
+          "title": "No Transfer",
+          "votes": 120
+        },
+        {
+          "percentage": 74.58,
+          "title": "Yes, send 7,600,000,000 $QUBIC",
+          "votes": 352
+        }
+      ],
+      "proposalId": "75b5956a-1fb5-5507-9464-6636ab626634",
+      "proposalIndex": 16,
+      "proposalType": "Transfer",
+      "proposerIdentity": "YPIZEJGBKTVWGCQVLASKVVPZDIUABABTDPYTLNXKXBWDJMNVQSHKEVXEEHXA",
+      "published": "2025-06-07T21:04:59Z",
+      "status": 3,
+      "title": "CCF Proposal: Qubic x Ryan Babel (Partnership)",
+      "totalVotes": 472,
+      "url": "https://github.com/OfficialRBweb3/CCF-Funding-Requests/blob/5859cb6efed45fb78dd22b07ab04fb33d4fddf68/Proposal%20Ryan%20Babel%20x%20Qubic.md"
+    },
+    {
+      "epoch": 164,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 63.58,
+          "title": "No Transfer",
+          "votes": 337
+        },
+        {
+          "percentage": 36.42,
+          "title": "Yes, send 100,000,000,000 $QUBIC",
+          "votes": 193
+        }
+      ],
+      "proposalId": "c9e707ba-9eed-5034-a5eb-e6718c395fd9",
+      "proposalIndex": 2,
+      "proposalType": "Transfer",
+      "proposerIdentity": "TTVGKPIMQTGWDFRNQPAZWJDDHGADFXLPASJGQYIPTDVVVBYMBWGXLHNFRVRD",
+      "published": "2025-06-07T15:49:07Z",
+      "status": 6,
+      "title": "Rubic钱包提案",
+      "totalVotes": 530,
+      "url": "https://github.com/MatthewDarnell/RubicProposal/blob/396c558faf45b11eefe044c90a60e814393d4ee4/Rubic钱包提案.md"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

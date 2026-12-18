@@ -1,0 +1,51 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/Qubic-Core-Services/Proposals/blob/0609a7e/Qubic%20Ecosystem%20Services%20CCF%20proposal%20(May-%20June2025).md",
+      "documentKey": "a39681b257aba2ccb357efa6ab7c3157d262d540b29876bcadadfbae83cc0efe",
+      "epoch": 158,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "7ed5bf1c-adda-5020-a4d8-98d1108dab48",
+      "proposalIndex": 2,
+      "published": "2025-04-25T14:36:26Z",
+      "sha256": "55e657aa96069c524fb98abd2502154c672612a0c1d33fe51eaa2e68a162a611",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Ecosystem Services CCF Proposal (May - June 2025)"
+    }
+  ],
+  "epoch": 158,
+  "proposalCount": 1,
+  "proposals": [
+    {
+      "epoch": 158,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 44.85,
+          "title": "No Transfer",
+          "votes": 270
+        },
+        {
+          "percentage": 55.15,
+          "title": "Yes, send 97,000,000,000 $QUBIC",
+          "votes": 332
+        }
+      ],
+      "proposalId": "7ed5bf1c-adda-5020-a4d8-98d1108dab48",
+      "proposalIndex": 2,
+      "proposalType": "Transfer",
+      "proposerIdentity": "TTVGKPIMQTGWDFRNQPAZWJDDHGADFXLPASJGQYIPTDVVVBYMBWGXLHNFRVRD",
+      "published": "2025-04-25T14:36:26Z",
+      "status": 3,
+      "title": "Ecosystem Services CCF Proposal (May - June 2025)",
+      "totalVotes": 602,
+      "url": "https://github.com/Qubic-Core-Services/Proposals/blob/0609a7e/Qubic%20Ecosystem%20Services%20CCF%20proposal%20(May-%20June2025).md"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

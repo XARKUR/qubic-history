@@ -1,0 +1,36 @@
+{
+  "documents": [
+    {
+      "archivePath": "16-ccf-proposal-qubic-x-ryan-babel-partnership-baf9fff03c.md",
+      "canonicalUrl": "https://github.com/OfficialRBweb3/CCF-Funding-Requests/blob/5859cb6efed45fb78dd22b07ab04fb33d4fddf68/Proposal%20Ryan%20Babel%20x%20Qubic.md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "baf9fff03cce52b413b7fddb876827100701797fa80dd2ab74d86b741baf69e0",
+      "owner": "OfficialRBweb3",
+      "path": "Proposal Ryan Babel x Qubic.md",
+      "proposalIndex": 16,
+      "ref": "5859cb6efed45fb78dd22b07ab04fb33d4fddf68",
+      "repo": "CCF-Funding-Requests",
+      "sha256": "baf9fff03cce52b413b7fddb876827100701797fa80dd2ab74d86b741baf69e0",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "CCF Proposal: Qubic x Ryan Babel (Partnership)"
+    },
+    {
+      "archivePath": null,
+      "canonicalUrl": "https://github.com/MatthewDarnell/RubicProposal/blob/396c558faf45b11eefe044c90a60e814393d4ee4/Rubic钱包提案.md",
+      "contentType": "application/json; charset=utf-8",
+      "expectedSha256": null,
+      "owner": "MatthewDarnell",
+      "path": "Rubic钱包提案.md",
+      "proposalIndex": 2,
+      "ref": "396c558faf45b11eefe044c90a60e814393d4ee4",
+      "repo": "RubicProposal",
+      "sha256": null,
+      "sourceType": "github_blob",
+      "status": "missing",
+      "title": "Rubic钱包提案"
+    }
+  ],
+  "epoch": 164,
+  "generatedAt": "2026-12-18T19:00:19Z"
+}

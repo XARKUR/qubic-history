@@ -1,0 +1,36 @@
+{
+  "documents": [
+    {
+      "archivePath": "8-proposal-of-qubic-community-board-qcb-6db7f5bc89.md",
+      "canonicalUrl": "https://github.com/qubic/proposal/blob/main/GeneralComputorProposals/2025-01-16-Qubic-Community-Board.md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "6db7f5bc890e1f4dcf98f9e98e0c84fe59a8c5e8220aeb20057b3297970e6d8b",
+      "owner": "qubic",
+      "path": "GeneralComputorProposals/2025-01-16-Qubic-Community-Board.md",
+      "proposalIndex": 8,
+      "ref": "main",
+      "repo": "proposal",
+      "sha256": "6db7f5bc890e1f4dcf98f9e98e0c84fe59a8c5e8220aeb20057b3297970e6d8b",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal of Qubic Community Board (QCB)"
+    },
+    {
+      "archivePath": "7-proposal-to-elect-new-qcs-community-management-lead-68479fde7a.md",
+      "canonicalUrl": "https://github.com/Qubic-Core-Services/Proposals/blob/4e030ac/CM-Proposal-El_Clip.md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "68479fde7a79d1084e14a3affba42a916e84eecbb7f6240388b14daf48adb818",
+      "owner": "Qubic-Core-Services",
+      "path": "CM-Proposal-El_Clip.md",
+      "proposalIndex": 7,
+      "ref": "4e030ac",
+      "repo": "Proposals",
+      "sha256": "68479fde7a79d1084e14a3affba42a916e84eecbb7f6240388b14daf48adb818",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal to elect new QCS Community Management Lead"
+    }
+  ],
+  "epoch": 154,
+  "generatedAt": "2026-12-18T19:00:19Z"
+}

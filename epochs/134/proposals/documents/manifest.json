@@ -1,0 +1,36 @@
+{
+  "documents": [
+    {
+      "archivePath": null,
+      "canonicalUrl": "https://github.com/Zgirt/QCS-Booster-Proposal",
+      "contentType": "application/json; charset=utf-8",
+      "expectedSha256": null,
+      "owner": "Zgirt",
+      "path": "README.md",
+      "proposalIndex": 4,
+      "ref": null,
+      "repo": "QCS-Booster-Proposal",
+      "sha256": null,
+      "sourceType": "github_repo",
+      "status": "missing",
+      "title": "QCS Booster Proposal"
+    },
+    {
+      "archivePath": null,
+      "canonicalUrl": "https://github.com/Zgirt/QCS-Budget-Proposal",
+      "contentType": "application/json; charset=utf-8",
+      "expectedSha256": null,
+      "owner": "Zgirt",
+      "path": "README.md",
+      "proposalIndex": 1,
+      "ref": null,
+      "repo": "QCS-Budget-Proposal",
+      "sha256": null,
+      "sourceType": "github_repo",
+      "status": "missing",
+      "title": "QCS Budget Proposal"
+    }
+  ],
+  "epoch": 134,
+  "generatedAt": "2026-12-18T19:00:19Z"
+}

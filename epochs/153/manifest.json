@@ -37,19 +37,29 @@
       "status": "missing"
     },
     "proposals/ballots.jsonl": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "65570d8eda2bdb532ba8e430798120799a86b45837070fc4631a294a1c3a749e",
+      "sizeBytes": 135564,
+      "status": "ok"
+    },
+    "proposals/documents/5-qubic-core-services-budget-proposal-def875df49.md": {
+      "sha256": "def875df49cf257f9b3f7fa70def962bd2325ea6057be117ef263a106214264a",
+      "sizeBytes": 15471,
+      "status": "ok"
+    },
+    "proposals/documents/manifest.json": {
+      "sha256": "6058f57227292755f1edf552c664b82cc3a5c3fac979db27b7e62e63983fecbb",
+      "sizeBytes": 774,
+      "status": "ok"
     },
     "proposals/history.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "6ab6b1c8ff8e906b906c57dfba1d41ee8e4d81726095f3d388de2992e4e4f884",
+      "sizeBytes": 1593,
+      "status": "ok"
     },
     "proposals/raw.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "a6827ebc78c9f88c40c8350889c9ec1f7dd31d1a55d14ae9db3b572eb8dc1d51",
+      "sizeBytes": 93089,
+      "status": "ok"
     },
     "qearn/snapshot.json": {
       "sha256": "b0f6f293cd2fcb0dd02dc5f750f6b3d76e194fed77432d403b2268392a8b4390",
@@ -57,7 +67,7 @@
       "status": "ok"
     }
   },
-  "generatedAt": "2026-08-04T20:12:09Z",
+  "generatedAt": "2026-12-18T19:00:19Z",
   "schemaVersion": "qubic-history-v2",
   "status": "partial_final"
 }

@@ -1,0 +1,51 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/Zgirt/ExchangeListingProposal/blob/6732095/README.md",
+      "documentKey": "4dcbfeb3e5739315f73d22b82eb2747ec4539aa1aa905d8cb5b258a7df15e8bd",
+      "epoch": 139,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "f9c7f15a-476c-55aa-a050-d3328f34dcbe",
+      "proposalIndex": 5,
+      "published": "2024-12-13T23:20:50Z",
+      "sha256": "a450c9948c9b9583adcf5aa3435a3b513e7552799ac1ca286196456d2bf64f68",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Exchange Listings Proposal"
+    }
+  ],
+  "epoch": 139,
+  "proposalCount": 1,
+  "proposals": [
+    {
+      "epoch": 139,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 27.15,
+          "title": "No Transfer",
+          "votes": 123
+        },
+        {
+          "percentage": 72.85,
+          "title": "Yes, send 76,650,000,000 $QUBIC",
+          "votes": 330
+        }
+      ],
+      "proposalId": "f9c7f15a-476c-55aa-a050-d3328f34dcbe",
+      "proposalIndex": 5,
+      "proposalType": "Transfer",
+      "proposerIdentity": "TKJLYIPVCYBRECBJPKKIYHJYLHVBQLFPELHFBTMXXDSGLNWQAVHSRMUBJNAN",
+      "published": "2024-12-13T23:20:50Z",
+      "status": 3,
+      "title": "Exchange Listings Proposal",
+      "totalVotes": 453,
+      "url": "https://github.com/Zgirt/ExchangeListingProposal/blob/6732095/README.md"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

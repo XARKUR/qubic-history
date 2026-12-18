@@ -17,19 +17,29 @@
       "status": "missing"
     },
     "proposals/ballots.jsonl": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "8a601cbae8fbca47e229b30340dcf579ed5e1c74520e5497fe60b41c990bd8d4",
+      "sizeBytes": 231594,
+      "status": "ok"
+    },
+    "proposals/documents/16-ccf-proposal-qubic-x-ryan-babel-partnership-baf9fff03c.md": {
+      "sha256": "baf9fff03cce52b413b7fddb876827100701797fa80dd2ab74d86b741baf69e0",
+      "sizeBytes": 21389,
+      "status": "ok"
+    },
+    "proposals/documents/manifest.json": {
+      "sha256": "1ccc5d93d4e1e310a4fe3d749271c60f006cf355527b228802769c55dfa2b299",
+      "sizeBytes": 1487,
+      "status": "ok"
     },
     "proposals/history.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "66fd4301f7be58aad48d44a3a5ddaa048f605924e71558b7f0f89ca3b875061b",
+      "sizeBytes": 3259,
+      "status": "ok"
     },
     "proposals/raw.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "0d2293c8b25cbb266ce125e464a49ffe7826cfe8ffd282086f378a47b2c1cee8",
+      "sizeBytes": 163377,
+      "status": "ok"
     },
     "qearn/snapshot.json": {
       "sha256": "bbf1cbe72c581afe0bd1c3c69a0322365e18737a5ab6da31f1cafb820ff3012a",
@@ -37,7 +47,7 @@
       "status": "ok"
     }
   },
-  "generatedAt": "2026-08-04T20:13:17Z",
+  "generatedAt": "2026-12-18T19:00:19Z",
   "schemaVersion": "qubic-history-v2",
   "status": "partial_final"
 }

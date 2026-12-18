@@ -17,19 +17,29 @@
       "status": "missing"
     },
     "proposals/ballots.jsonl": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "38df3e2fc3e7936cbcc493a331e5291eded1f9dddfee892c644559f2f833f247",
+      "sizeBytes": 126360,
+      "status": "ok"
+    },
+    "proposals/documents/5-qubic-association-funding-proposal-30748fdca2.md": {
+      "sha256": "30748fdca207291b3888344c9999d991a6bdb5519122e1ee27877fbcc4426ca0",
+      "sizeBytes": 28584,
+      "status": "ok"
+    },
+    "proposals/documents/manifest.json": {
+      "sha256": "13ff0e2fcb42eeca4cbe6757f1652737f32d765d4594f5605c72f26080400f2f",
+      "sizeBytes": 758,
+      "status": "ok"
     },
     "proposals/history.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "124f7a838ba53858bab8b92419340002282823cb634ad4d7a3b869668710df45",
+      "sizeBytes": 1575,
+      "status": "ok"
     },
     "proposals/raw.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "54079a2ff85eafe1a30779f8cb4cb329f46e816f7c15206af50ac472fa1fa408",
+      "sizeBytes": 87928,
+      "status": "ok"
     },
     "qearn/snapshot.json": {
       "sha256": "4320e0ffd2d5ae5c3c378866e0be3234b75d05340fc5b87aca7b9fd757c1848b",
@@ -37,7 +47,7 @@
       "status": "ok"
     }
   },
-  "generatedAt": "2026-08-04T20:10:50Z",
+  "generatedAt": "2026-12-18T19:00:19Z",
   "schemaVersion": "qubic-history-v2",
   "status": "partial_final"
 }

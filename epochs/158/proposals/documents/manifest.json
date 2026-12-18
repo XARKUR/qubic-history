@@ -1,0 +1,21 @@
+{
+  "documents": [
+    {
+      "archivePath": "2-ecosystem-services-ccf-proposal-may-june-2025-55e657aa96.md",
+      "canonicalUrl": "https://github.com/Qubic-Core-Services/Proposals/blob/0609a7e/Qubic%20Ecosystem%20Services%20CCF%20proposal%20(May-%20June2025).md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "55e657aa96069c524fb98abd2502154c672612a0c1d33fe51eaa2e68a162a611",
+      "owner": "Qubic-Core-Services",
+      "path": "Qubic Ecosystem Services CCF proposal (May- June2025).md",
+      "proposalIndex": 2,
+      "ref": "0609a7e",
+      "repo": "Proposals",
+      "sha256": "55e657aa96069c524fb98abd2502154c672612a0c1d33fe51eaa2e68a162a611",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Ecosystem Services CCF Proposal (May - June 2025)"
+    }
+  ],
+  "epoch": 158,
+  "generatedAt": "2026-12-18T19:00:19Z"
+}

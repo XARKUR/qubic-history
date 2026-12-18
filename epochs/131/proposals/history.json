@@ -1,0 +1,51 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/qubic/proposal/blob/290f9e7d9f6a39d0245d108101e1e062638e5c1f/CCF-Funding-Requests/2024-10-13-qvault-smart-contract.md",
+      "documentKey": "d24c280a74dfb21d060f16627c08bc3a807a835020ca08ef753d720d0c686d9e",
+      "epoch": 131,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "c4c6dca0-2faa-5206-a5f2-7168a29812d9",
+      "proposalIndex": 0,
+      "published": "2024-10-16T19:26:23Z",
+      "sha256": "e59849d03831a8a600c30a7ad6bbc4ab36d539c1518a979d0b1c3894bc822492",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal to Fund the Development of QVAULT Smart Contract with 5.5 Billion $QUBIC"
+    }
+  ],
+  "epoch": 131,
+  "proposalCount": 1,
+  "proposals": [
+    {
+      "epoch": 131,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 43.19,
+          "title": "No Transfer",
+          "votes": 225
+        },
+        {
+          "percentage": 56.81,
+          "title": "Yes, send 5,500,000,000 $QUBIC",
+          "votes": 296
+        }
+      ],
+      "proposalId": "c4c6dca0-2faa-5206-a5f2-7168a29812d9",
+      "proposalIndex": 0,
+      "proposalType": "Transfer",
+      "proposerIdentity": "VGIWRRNVVRRXSEASPENCIMVNANPCFHAASZVPBIEFLCRYHWSZYSGXHNSBYPVN",
+      "published": "2024-10-16T19:26:23Z",
+      "status": 3,
+      "title": "Proposal to Fund the Development of QVAULT Smart Contract with 5.5 Billion $QUBIC",
+      "totalVotes": 521,
+      "url": "https://github.com/qubic/proposal/blob/290f9e7d9f6a39d0245d108101e1e062638e5c1f/CCF-Funding-Requests/2024-10-13-qvault-smart-contract.md"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

@@ -1,0 +1,53 @@
+{
+  "epoch": 131,
+  "files": {
+    "mining/hashrate.json": {
+      "sha256": null,
+      "sizeBytes": 0,
+      "status": "missing"
+    },
+    "mining/snapshot.json": {
+      "sha256": null,
+      "sizeBytes": 0,
+      "status": "missing"
+    },
+    "price/market.json": {
+      "sha256": null,
+      "sizeBytes": 0,
+      "status": "missing"
+    },
+    "proposals/ballots.jsonl": {
+      "sha256": "f35e7b2b32bfc9a0d974833c776aeb38d4383eb860de594ff1a4fcbc638b8bb7",
+      "sizeBytes": 146401,
+      "status": "ok"
+    },
+    "proposals/documents/0-proposal-to-fund-the-development-of-qvault-smart-contract-with-5-5-billion-qubic-e59849d038.md": {
+      "sha256": "e59849d03831a8a600c30a7ad6bbc4ab36d539c1518a979d0b1c3894bc822492",
+      "sizeBytes": 3654,
+      "status": "ok"
+    },
+    "proposals/documents/manifest.json": {
+      "sha256": "99015f69c588ffeb4cde9df94c4b6a5a71e98b5dc817325f6dab9384c5a3e7f1",
+      "sizeBytes": 989,
+      "status": "ok"
+    },
+    "proposals/history.json": {
+      "sha256": "647ce9d2246307c5be21aee77325ae5f21852a7180b9c54b32143b0b3a262020",
+      "sizeBytes": 1806,
+      "status": "ok"
+    },
+    "proposals/raw.json": {
+      "sha256": "03ec5d83e12dff5d11df211e0c0f56b5fb88cac1690497b3e880a98da38659d8",
+      "sizeBytes": 84984,
+      "status": "ok"
+    },
+    "qearn/snapshot.json": {
+      "sha256": null,
+      "sizeBytes": 0,
+      "status": "missing"
+    }
+  },
+  "generatedAt": "2026-12-18T19:00:19Z",
+  "schemaVersion": "qubic-history-v2",
+  "status": "partial_final"
+}

@@ -17,19 +17,59 @@
       "status": "missing"
     },
     "proposals/ballots.jsonl": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "f5e231567387659ba5de365dbb0e115f80aa4d95a8455cdc72e3bfcd5e8e6461",
+      "sizeBytes": 891440,
+      "status": "ok"
+    },
+    "proposals/documents/0-qvault-v2-ead142fd91.md": {
+      "sha256": "ead142fd91992644c77fdb281fabe78e00f90ec7f73103b4d2ffa2e5b4a3834a",
+      "sizeBytes": 2231,
+      "status": "ok"
+    },
+    "proposals/documents/12-qubic-france-community-ccf-proposal-cointribune-5dbf437f62.md": {
+      "sha256": "5dbf437f62dcaf02fb2bd6ea3705e8acd006e8816202e94bdc7f95744057bd1a",
+      "sizeBytes": 7342,
+      "status": "ok"
+    },
+    "proposals/documents/13-ccf-proposal-ambassador-program-season-3-so3-b03af140d5.md": {
+      "sha256": "b03af140d5543169684c566d71f1e166f94c1e6847089b2b55ec944e730200d6",
+      "sizeBytes": 7101,
+      "status": "ok"
+    },
+    "proposals/documents/13-ecosystem-services-grants-incubation-new-governance-model-proposal-5751d12a70.md": {
+      "sha256": "5751d12a70922ece809f21d91ea4a5eb22c77001e723aadc4f89f0d0cb5fb4be",
+      "sizeBytes": 8573,
+      "status": "ok"
+    },
+    "proposals/documents/14-qubic-x-raise-summit-hackathon-2025-proposal-3d271dc6a6.md": {
+      "sha256": "3d271dc6a6f844b3bea1fe0b7d353e552921cbce9c180477a8da28a4cec1ee45",
+      "sizeBytes": 4971,
+      "status": "ok"
+    },
+    "proposals/documents/15-istanbul-blockchain-week-2025-qubic-presence-proposal-b823f39499.md": {
+      "sha256": "b823f39499eda0238f1315cb7eb297df7a59e6f93cb8ef6423afa0eb119398d2",
+      "sizeBytes": 5804,
+      "status": "ok"
+    },
+    "proposals/documents/2-qubic-exchange-listing-proposal-for-top-15-global-exchange-7f3e25cddd.md": {
+      "sha256": "7f3e25cddd4c0e0c1d259212db5dd3bcf1911e816ae58a8b15f71800691dbe8b",
+      "sizeBytes": 1833,
+      "status": "ok"
+    },
+    "proposals/documents/manifest.json": {
+      "sha256": "ee86810c487ea99dd2e198cebb6cbc818e3bc3bc252b8b816e6f57ca5b1a26d3",
+      "sizeBytes": 5689,
+      "status": "ok"
     },
     "proposals/history.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "cbe9f93eb36f138799fde4a1a921eacf876c0771b206ca3d37f3ff4be0334249",
+      "sizeBytes": 10697,
+      "status": "ok"
     },
     "proposals/raw.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "916b0df431510a6c1302dd8e4e0126b8de7397c0cf51c8f5b53eb1c5fedaafb7",
+      "sizeBytes": 584125,
+      "status": "ok"
     },
     "qearn/snapshot.json": {
       "sha256": "84cfec3791dccde03f5ef7144b3128fbc26a2fba3b26d3be25d434a2795b7bd8",
@@ -37,7 +77,7 @@
       "status": "ok"
     }
   },
-  "generatedAt": "2026-08-04T20:13:13Z",
+  "generatedAt": "2026-12-18T19:00:19Z",
   "schemaVersion": "qubic-history-v2",
   "status": "partial_final"
 }

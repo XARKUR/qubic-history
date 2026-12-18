@@ -1,0 +1,51 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/Zgirt/QCS-Budget-Proposal-April/blob/ddd538d/README.md",
+      "documentKey": "f356890dd226604851a63665c107a09942f17c6644c12440869a23a31678b4b4",
+      "epoch": 153,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "15a41849-5562-5e7e-88ab-e50a63cae527",
+      "proposalIndex": 5,
+      "published": "2025-03-21T12:55:28Z",
+      "sha256": "def875df49cf257f9b3f7fa70def962bd2325ea6057be117ef263a106214264a",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Qubic Core Services - Budget Proposal"
+    }
+  ],
+  "epoch": 153,
+  "proposalCount": 1,
+  "proposals": [
+    {
+      "epoch": 153,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 84.62,
+          "title": "No Transfer",
+          "votes": 484
+        },
+        {
+          "percentage": 15.38,
+          "title": "Yes, send 213,290,000,000 $QUBIC",
+          "votes": 88
+        }
+      ],
+      "proposalId": "15a41849-5562-5e7e-88ab-e50a63cae527",
+      "proposalIndex": 5,
+      "proposalType": "Transfer",
+      "proposerIdentity": "TKJLYIPVCYBRECBJPKKIYHJYLHVBQLFPELHFBTMXXDSGLNWQAVHSRMUBJNAN",
+      "published": "2025-03-21T12:55:28Z",
+      "status": 6,
+      "title": "Qubic Core Services - Budget Proposal",
+      "totalVotes": 572,
+      "url": "https://github.com/Zgirt/QCS-Budget-Proposal-April/blob/ddd538d/README.md"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

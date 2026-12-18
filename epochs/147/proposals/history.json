@@ -1,0 +1,131 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/qubic/proposal/blob/e752a114d8b983c946ec705268ccb6ef30efa04f/SmartContracts/2025-02-09-MSVAULT.md",
+      "documentKey": "a514627369e55e1fbcb544ce3ffc794e8a7a987b8b48e62495b69ec9bbdec211",
+      "epoch": 147,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "3788f130-d8eb-5a0d-8cbe-25fe73470586",
+      "proposalIndex": 5,
+      "published": "2025-02-09T15:54:18Z",
+      "sha256": "e12353e02908dc64a5204e9876f34e1fc0b2fd042e1cfb58d9d5896f510911a0",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Smart Contract - Multi-Sign-Vault (MSVault)"
+    },
+    {
+      "canonicalUrl": "https://github.com/Zgirt/QCS-Marketing-Lead/blob/8d5d621/README.md",
+      "documentKey": "1cc3ffa92ff6230f1d4272b2905c4937fa1e0788c6cf50f4a431151ebf0680a3",
+      "epoch": 147,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "1246ee38-12f3-577e-a9ee-04a40516c232",
+      "proposalIndex": 6,
+      "published": "2025-02-07T00:02:01Z",
+      "sha256": "8ac4516fea1b38808621b4274e186f17181a1dc3bb7622837a685c5a1955fe33",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal to Elect New QCS Marketing Lead"
+    },
+    {
+      "canonicalUrl": "https://github.com/Zgirt/LBank-Proposal/blob/556c7df/README.md",
+      "documentKey": "35a2dcccb6821d09327f910ecc72bda851fa9e885ad4544b6f88f347c19bd536",
+      "epoch": 147,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "c85e2526-be33-51ad-9e4a-6a5318c11be8",
+      "proposalIndex": 5,
+      "published": "2025-02-06T22:33:20Z",
+      "sha256": "3612ba308200a0e42a344522cf6bdd06ed7d20b7b82d4ab964c3a12a91d50c01",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Exchange Listings Proposal"
+    }
+  ],
+  "epoch": 147,
+  "proposalCount": 3,
+  "proposals": [
+    {
+      "epoch": 147,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 0.17,
+          "title": "No",
+          "votes": 1
+        },
+        {
+          "percentage": 99.83,
+          "title": "Yes",
+          "votes": 596
+        }
+      ],
+      "proposalId": "3788f130-d8eb-5a0d-8cbe-25fe73470586",
+      "proposalIndex": 5,
+      "proposalType": "GeneralOptions",
+      "proposerIdentity": "BCVGNYYPXXEMKHRYQAKKBAFSFDWADEBCRRSRZRHEAFFFOFCBOGWQDIDEROHB",
+      "published": "2025-02-09T15:54:18Z",
+      "status": 3,
+      "title": "Smart Contract - Multi-Sign-Vault (MSVault)",
+      "totalVotes": 597,
+      "url": "https://github.com/qubic/proposal/blob/e752a114d8b983c946ec705268ccb6ef30efa04f/SmartContracts/2025-02-09-MSVAULT.md"
+    },
+    {
+      "epoch": 147,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 0.32,
+          "title": "No",
+          "votes": 2
+        },
+        {
+          "percentage": 99.68,
+          "title": "Yes",
+          "votes": 620
+        }
+      ],
+      "proposalId": "1246ee38-12f3-577e-a9ee-04a40516c232",
+      "proposalIndex": 6,
+      "proposalType": "GeneralOptions",
+      "proposerIdentity": "TKJLYIPVCYBRECBJPKKIYHJYLHVBQLFPELHFBTMXXDSGLNWQAVHSRMUBJNAN",
+      "published": "2025-02-07T00:02:01Z",
+      "status": 3,
+      "title": "Proposal to Elect New QCS Marketing Lead",
+      "totalVotes": 622,
+      "url": "https://github.com/Zgirt/QCS-Marketing-Lead/blob/8d5d621/README.md"
+    },
+    {
+      "epoch": 147,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 74.66,
+          "title": "No Transfer",
+          "votes": 386
+        },
+        {
+          "percentage": 25.34,
+          "title": "Yes, send 38,230,000,000 $QUBIC",
+          "votes": 131
+        }
+      ],
+      "proposalId": "c85e2526-be33-51ad-9e4a-6a5318c11be8",
+      "proposalIndex": 5,
+      "proposalType": "Transfer",
+      "proposerIdentity": "TKJLYIPVCYBRECBJPKKIYHJYLHVBQLFPELHFBTMXXDSGLNWQAVHSRMUBJNAN",
+      "published": "2025-02-06T22:33:20Z",
+      "status": 6,
+      "title": "Exchange Listings Proposal",
+      "totalVotes": 517,
+      "url": "https://github.com/Zgirt/LBank-Proposal/blob/556c7df/README.md"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

@@ -1,0 +1,36 @@
+{
+  "documents": [
+    {
+      "archivePath": "5-qubic-core-services-budget-proposal-99dc0b9bbc.md",
+      "canonicalUrl": "https://github.com/Zgirt/QCS-Budget-Q12025/blob/a3446e0/README.md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "99dc0b9bbc9332fb0c313e1f895381c491d02cca67b199c267882d4c2905f600",
+      "owner": "Zgirt",
+      "path": "README.md",
+      "proposalIndex": 5,
+      "ref": "a3446e0",
+      "repo": "QCS-Budget-Q12025",
+      "sha256": "99dc0b9bbc9332fb0c313e1f895381c491d02cca67b199c267882d4c2905f600",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Qubic Core Services - Budget Proposal"
+    },
+    {
+      "archivePath": null,
+      "canonicalUrl": "https://github.com/Wolf833/QVAULT-V2",
+      "contentType": "application/json; charset=utf-8",
+      "expectedSha256": null,
+      "owner": "Wolf833",
+      "path": "README.md",
+      "proposalIndex": 6,
+      "ref": null,
+      "repo": "QVAULT-V2",
+      "sha256": null,
+      "sourceType": "github_repo",
+      "status": "missing",
+      "title": "QVAULT V2"
+    }
+  ],
+  "epoch": 145,
+  "generatedAt": "2026-12-18T19:00:19Z"
+}

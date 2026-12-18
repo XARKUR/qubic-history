@@ -17,19 +17,29 @@
       "status": "missing"
     },
     "proposals/ballots.jsonl": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "f46d02c1c055f5ed96ed38bea8fac79745310794e25269b3d19e920ab5430e16",
+      "sizeBytes": 151920,
+      "status": "ok"
+    },
+    "proposals/documents/5-ambassador-program-budget-ccf-proposal-f9b5ef3557.md": {
+      "sha256": "f9b5ef3557b971e2ecef42021b5d2c27b3ba303d95bd18b331c1caf032d9e624",
+      "sizeBytes": 7076,
+      "status": "ok"
+    },
+    "proposals/documents/manifest.json": {
+      "sha256": "10b504bbbdb69568a5dc84ddcbd33e46b57f9ee215c914ebedaa297376395513",
+      "sizeBytes": 764,
+      "status": "ok"
     },
     "proposals/history.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "5bb5402c4557fbd18fbac316d0a16a96c47b170d38b2bdde6f6c33b20822876a",
+      "sizeBytes": 1580,
+      "status": "ok"
     },
     "proposals/raw.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "f32af641ca40f13cd1446709e963d2acd3564017692b9e77beb93cdc8100c004",
+      "sizeBytes": 102902,
+      "status": "ok"
     },
     "qearn/snapshot.json": {
       "sha256": "6035f19db977d5439ea7360782d3e198ce7a23af6c2d59ef9087df9b85141726",
@@ -37,7 +47,7 @@
       "status": "ok"
     }
   },
-  "generatedAt": "2026-08-04T20:11:29Z",
+  "generatedAt": "2026-12-18T19:00:19Z",
   "schemaVersion": "qubic-history-v2",
   "status": "partial_final"
 }

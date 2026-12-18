@@ -1,0 +1,36 @@
+{
+  "documents": [
+    {
+      "archivePath": "3-steering-committee-restructure-1d8f1b7a6b.md",
+      "canonicalUrl": "https://github.com/Foleycious/Steco-Term-Proposal/commit/dab88532054b5aafc87ca45f7543d32cc098bf19",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "1d8f1b7a6b3a7720433d92d7417950c3fe37e4446614c503f9926c80bfac3a33",
+      "owner": "Foleycious",
+      "path": "README.md",
+      "proposalIndex": 3,
+      "ref": "dab88532054b5aafc87ca45f7543d32cc098bf19",
+      "repo": "Steco-Term-Proposal",
+      "sha256": "1d8f1b7a6b3a7720433d92d7417950c3fe37e4446614c503f9926c80bfac3a33",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Steering Committee Restructure"
+    },
+    {
+      "archivePath": "0-proposal-to-fund-the-development-of-a-wallet-app-for-the-ledger-hardware-wallet-8d2839fc84.md",
+      "canonicalUrl": "https://github.com/qubic/proposal/blob/4c9ed807d7988939d9561288c01b02f1c7b4fc4c/CCF-Funding-Requests/2024-10-23-ledger-wallet-integration.md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "8d2839fc843e35c979ab05d0b519bb94d38e8e0b59e5f0cc7dd9fcf7df37cd91",
+      "owner": "qubic",
+      "path": "CCF-Funding-Requests/2024-10-23-ledger-wallet-integration.md",
+      "proposalIndex": 0,
+      "ref": "4c9ed807d7988939d9561288c01b02f1c7b4fc4c",
+      "repo": "proposal",
+      "sha256": "8d2839fc843e35c979ab05d0b519bb94d38e8e0b59e5f0cc7dd9fcf7df37cd91",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal to Fund the Development of a Wallet App for The Ledger Hardware Wallet"
+    }
+  ],
+  "epoch": 133,
+  "generatedAt": "2026-12-18T19:00:19Z"
+}

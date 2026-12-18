@@ -1,0 +1,51 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/Zgirt/AmbassadorProgram/blob/f5e41f5/README.md",
+      "documentKey": "019af28300d3ee5f935bf772892e2e90eb96f55a14cfa2bdc4838484a54f166c",
+      "epoch": 146,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "305d6f37-cee0-5d5e-b82a-fb4ccd21ee51",
+      "proposalIndex": 5,
+      "published": "2025-01-30T23:02:18Z",
+      "sha256": "f9b5ef3557b971e2ecef42021b5d2c27b3ba303d95bd18b331c1caf032d9e624",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Ambassador Program - Budget CCF Proposal"
+    }
+  ],
+  "epoch": 146,
+  "proposalCount": 1,
+  "proposals": [
+    {
+      "epoch": 146,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 10.9,
+          "title": "No Transfer",
+          "votes": 69
+        },
+        {
+          "percentage": 89.1,
+          "title": "Yes, send 21,300,000,000 $QUBIC",
+          "votes": 564
+        }
+      ],
+      "proposalId": "305d6f37-cee0-5d5e-b82a-fb4ccd21ee51",
+      "proposalIndex": 5,
+      "proposalType": "Transfer",
+      "proposerIdentity": "TKJLYIPVCYBRECBJPKKIYHJYLHVBQLFPELHFBTMXXDSGLNWQAVHSRMUBJNAN",
+      "published": "2025-01-30T23:02:18Z",
+      "status": 3,
+      "title": "Ambassador Program - Budget CCF Proposal",
+      "totalVotes": 633,
+      "url": "https://github.com/Zgirt/AmbassadorProgram/blob/f5e41f5/README.md"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

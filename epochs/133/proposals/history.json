@@ -1,0 +1,91 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/Foleycious/Steco-Term-Proposal/commit/dab88532054b5aafc87ca45f7543d32cc098bf19",
+      "documentKey": "7d656f1e3b26bf3baa043cd31a4f8af5df9123864804fccaa688618ce2eef009",
+      "epoch": 133,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "7e88e597-1896-50a7-a9e3-5dbda1cf59f5",
+      "proposalIndex": 3,
+      "published": "2024-11-01T15:23:42Z",
+      "sha256": "1d8f1b7a6b3a7720433d92d7417950c3fe37e4446614c503f9926c80bfac3a33",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Steering Committee Restructure"
+    },
+    {
+      "canonicalUrl": "https://github.com/qubic/proposal/blob/4c9ed807d7988939d9561288c01b02f1c7b4fc4c/CCF-Funding-Requests/2024-10-23-ledger-wallet-integration.md",
+      "documentKey": "5e1416462c22f5226237db2762bb4f90d660e31c714a71e138161f41e7f82322",
+      "epoch": 133,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "deae1772-d458-52ae-be3d-489d677c2f77",
+      "proposalIndex": 0,
+      "published": "2024-10-31T20:57:12Z",
+      "sha256": "8d2839fc843e35c979ab05d0b519bb94d38e8e0b59e5f0cc7dd9fcf7df37cd91",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal to Fund the Development of a Wallet App for The Ledger Hardware Wallet"
+    }
+  ],
+  "epoch": 133,
+  "proposalCount": 2,
+  "proposals": [
+    {
+      "epoch": 133,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 30.46,
+          "title": "No",
+          "votes": 138
+        },
+        {
+          "percentage": 69.54,
+          "title": "Yes",
+          "votes": 315
+        }
+      ],
+      "proposalId": "7e88e597-1896-50a7-a9e3-5dbda1cf59f5",
+      "proposalIndex": 3,
+      "proposalType": "GeneralOptions",
+      "proposerIdentity": "NEEZJJQWCSDMVBKTFROXJQGBGXIALDRZGWGFOMAGBECTPANXOKXMXINFBCEK",
+      "published": "2024-11-01T15:23:42Z",
+      "status": 3,
+      "title": "Steering Committee Restructure",
+      "totalVotes": 453,
+      "url": "https://github.com/Foleycious/Steco-Term-Proposal/commit/dab88532054b5aafc87ca45f7543d32cc098bf19"
+    },
+    {
+      "epoch": 133,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 13.83,
+          "title": "No Transfer",
+          "votes": 69
+        },
+        {
+          "percentage": 86.17,
+          "title": "Yes, send 44,000,000,000 $QUBIC",
+          "votes": 430
+        }
+      ],
+      "proposalId": "deae1772-d458-52ae-be3d-489d677c2f77",
+      "proposalIndex": 0,
+      "proposalType": "Transfer",
+      "proposerIdentity": "VGIWRRNVVRRXSEASPENCIMVNANPCFHAASZVPBIEFLCRYHWSZYSGXHNSBYPVN",
+      "published": "2024-10-31T20:57:12Z",
+      "status": 3,
+      "title": "Proposal to Fund the Development of a Wallet App for The Ledger Hardware Wallet",
+      "totalVotes": 499,
+      "url": "https://github.com/qubic/proposal/blob/4c9ed807d7988939d9561288c01b02f1c7b4fc4c/CCF-Funding-Requests/2024-10-23-ledger-wallet-integration.md"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

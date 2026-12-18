@@ -1,0 +1,21 @@
+{
+  "documents": [
+    {
+      "archivePath": "5-proposal-kol-partnership-for-qubic-marketing-campaign-472d7bb55d.md",
+      "canonicalUrl": "https://github.com/Zgirt/KOL-Partnership-Proposal/blob/3672827/README.md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "472d7bb55dc60b5ef464b4ba3e83290018bc4bdc0fb72d21a7c3b230711bf85c",
+      "owner": "Zgirt",
+      "path": "README.md",
+      "proposalIndex": 5,
+      "ref": "3672827",
+      "repo": "KOL-Partnership-Proposal",
+      "sha256": "472d7bb55dc60b5ef464b4ba3e83290018bc4bdc0fb72d21a7c3b230711bf85c",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal: KOL Partnership for Qubic Marketing Campaign"
+    }
+  ],
+  "epoch": 142,
+  "generatedAt": "2026-12-18T19:00:19Z"
+}

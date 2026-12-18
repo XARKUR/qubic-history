@@ -1,0 +1,291 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/Qubic-Core-Services/Proposals/blob/71ef74e/Community%20Management%20CCF%20Proposal%20(April-May).md",
+      "documentKey": "d0cd6373f812a3150c0a3bdeb86bb9efaf7d7ad3771a2762be0ddc73776a024d",
+      "epoch": 156,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "23c7a072-4ad5-5c6e-be05-1ac4c77d2928",
+      "proposalIndex": 2,
+      "published": "2025-04-13T15:31:20Z",
+      "sha256": "8da2f8c55dc69ec9d5f625a2e71d2e7058687159880f79258a810922d2f38e85",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Community Management CCF Proposal"
+    },
+    {
+      "canonicalUrl": "https://github.com/Qubic-Core-Services/Proposals/blob/dc71e08/QCS%20Operations%20CCF%20Proposal%20(April-May).md",
+      "documentKey": "bb7384d12c760e2d489edeeaa0be162b5a37fcd785335b298463f2dda2837eb9",
+      "epoch": 156,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "c7347dac-b007-5a6e-baae-332f1f4e290f",
+      "proposalIndex": 10,
+      "published": "2025-04-13T15:31:09Z",
+      "sha256": "705cec65cec8a019c8c54e102340e5722c115d86b56409220c3079fec0379242",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "QCS Strategy, Finance & Operations CCF Proposal"
+    },
+    {
+      "canonicalUrl": "https://github.com/Qubic-Core-Services/Proposals/blob/320d83b/QCS%20Marketing%20CCF%20Proposal%20(April-May).md",
+      "documentKey": "88c05aa908665fa49c8f0b1aeb5d2215f1d82d8799350dc92ffdb54ea99359c9",
+      "epoch": 156,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "eb4fbb71-d9c7-571d-8d25-2ec1d94ebe45",
+      "proposalIndex": 9,
+      "published": "2025-04-13T15:30:59Z",
+      "sha256": "49a8339cb25676d9b96b2a5a8bee5ac2cced62099ad4d63874464f6eec88dc4f",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "QCS Marketing CCF Proposal"
+    },
+    {
+      "canonicalUrl": "https://github.com/Qubic-Core-Services/Proposals/blob/7bc777e/QCS%20Ecosystem%20CCF%20Proposal%20(April-May).md",
+      "documentKey": "5d83bbaf544bee3c449b944133ae4d8bcbd021b5586b9f85df2ef0f217c98625",
+      "epoch": 156,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "2e9c50b6-6f67-5fa6-b6f2-890af67ad05f",
+      "proposalIndex": 5,
+      "published": "2025-04-13T15:30:42Z",
+      "sha256": "7253ad8c18e6e49639ec2b455849c02d91d40305617838105b6a79df0125047e",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "QCS Ecosystem CCF Proposal"
+    },
+    {
+      "canonicalUrl": "https://github.com/qubic/proposal/blob/7a34c6870de66587a101910185682d67296fe98d/CCF-Funding-Requests/2025-04-12-tech-funding-q2.md",
+      "documentKey": "069e800c7e87ad698dac004ef67ff159bb39f5403a7689d7bf56d0f06ed9f4e2",
+      "epoch": 156,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "ea7ea7a8-d859-5e0e-98d8-0479eac07dd5",
+      "proposalIndex": 8,
+      "published": "2025-04-13T10:14:01Z",
+      "sha256": "dde76bac89b35712c7e2e54c402d913cf3ae944487dc7c97576df5e9a716cb34",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal to Fund the Development of the Qubic Core"
+    },
+    {
+      "canonicalUrl": "https://github.com/Qubic-Moderation/proposals/blob/2278651c76286081967c8a787e0710b853b21482/CCF%20proposal-%20funding%20independent%20moderation%20team.md",
+      "documentKey": "0848d3e50231870346c0395426c00f2f2998185ca4f3a2f16ebcc6c7bea17871",
+      "epoch": 156,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "ff353e0c-1682-588a-98b6-7146a5b4805c",
+      "proposalIndex": 7,
+      "published": "2025-04-09T12:55:21Z",
+      "sha256": "49cecab01725f7eab105219aec048b05d5a7895093aa048b6ab4a798d2970d25",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal to fund the independent moderation team"
+    },
+    {
+      "canonicalUrl": "https://github.com/Qubic-Moderation/proposals/blob/2278651c76286081967c8a787e0710b853b21482/proposal-independent-mod-team.md",
+      "documentKey": "8725caf44f933b24281af07cba68016bddbc40412cd29c3716cee868c7be2cda",
+      "epoch": 156,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "9a82a541-89bf-5707-849f-cce497897dc1",
+      "proposalIndex": 11,
+      "published": "2025-04-09T12:46:49Z",
+      "sha256": "836bfdd5533b971af2f4c7cd9cb8407ecde2571296622aa47748538e50096a0d",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal to establish an independent moderation team"
+    }
+  ],
+  "epoch": 156,
+  "proposalCount": 7,
+  "proposals": [
+    {
+      "epoch": 156,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 21.66,
+          "title": "No Transfer",
+          "votes": 115
+        },
+        {
+          "percentage": 78.34,
+          "title": "Yes, send 22,700,000,000 $QUBIC",
+          "votes": 416
+        }
+      ],
+      "proposalId": "23c7a072-4ad5-5c6e-be05-1ac4c77d2928",
+      "proposalIndex": 2,
+      "proposalType": "Transfer",
+      "proposerIdentity": "TTVGKPIMQTGWDFRNQPAZWJDDHGADFXLPASJGQYIPTDVVVBYMBWGXLHNFRVRD",
+      "published": "2025-04-13T15:31:20Z",
+      "status": 3,
+      "title": "Community Management CCF Proposal",
+      "totalVotes": 531,
+      "url": "https://github.com/Qubic-Core-Services/Proposals/blob/71ef74e/Community%20Management%20CCF%20Proposal%20(April-May).md"
+    },
+    {
+      "epoch": 156,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 23.88,
+          "title": "No Transfer",
+          "votes": 133
+        },
+        {
+          "percentage": 76.12,
+          "title": "Yes, send 80,300,000,000 $QUBIC",
+          "votes": 424
+        }
+      ],
+      "proposalId": "c7347dac-b007-5a6e-baae-332f1f4e290f",
+      "proposalIndex": 10,
+      "proposalType": "Transfer",
+      "proposerIdentity": "HDPWVFRQBPZREDVBVHYJLMLDACFDLPCLKGJOMFETCGEHMPVNTXVOVVHCNATJ",
+      "published": "2025-04-13T15:31:09Z",
+      "status": 3,
+      "title": "QCS Strategy, Finance & Operations CCF Proposal",
+      "totalVotes": 557,
+      "url": "https://github.com/Qubic-Core-Services/Proposals/blob/dc71e08/QCS%20Operations%20CCF%20Proposal%20(April-May).md"
+    },
+    {
+      "epoch": 156,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 24.54,
+          "title": "No Transfer",
+          "votes": 40
+        },
+        {
+          "percentage": 75.46,
+          "title": "Yes, send 180,600,000,000 $QUBIC",
+          "votes": 123
+        }
+      ],
+      "proposalId": "eb4fbb71-d9c7-571d-8d25-2ec1d94ebe45",
+      "proposalIndex": 9,
+      "proposalType": "Transfer",
+      "proposerIdentity": "RGGNEEZYXQYTYFNFTLQYZKNNFMSCTBRSNZJIQGCXKAVVELCXQQQRMAKDDGOA",
+      "published": "2025-04-13T15:30:59Z",
+      "status": 4,
+      "title": "QCS Marketing CCF Proposal",
+      "totalVotes": 163,
+      "url": "https://github.com/Qubic-Core-Services/Proposals/blob/320d83b/QCS%20Marketing%20CCF%20Proposal%20(April-May).md"
+    },
+    {
+      "epoch": 156,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 34.24,
+          "title": "No Transfer",
+          "votes": 63
+        },
+        {
+          "percentage": 65.76,
+          "title": "Yes, send 119,900,000,000 $QUBIC",
+          "votes": 121
+        }
+      ],
+      "proposalId": "2e9c50b6-6f67-5fa6-b6f2-890af67ad05f",
+      "proposalIndex": 5,
+      "proposalType": "Transfer",
+      "proposerIdentity": "TKJLYIPVCYBRECBJPKKIYHJYLHVBQLFPELHFBTMXXDSGLNWQAVHSRMUBJNAN",
+      "published": "2025-04-13T15:30:42Z",
+      "status": 4,
+      "title": "QCS Ecosystem CCF Proposal",
+      "totalVotes": 184,
+      "url": "https://github.com/Qubic-Core-Services/Proposals/blob/7bc777e/QCS%20Ecosystem%20CCF%20Proposal%20(April-May).md"
+    },
+    {
+      "epoch": 156,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 12.31,
+          "title": "No Transfer",
+          "votes": 64
+        },
+        {
+          "percentage": 87.69,
+          "title": "Yes, send 288,000,000,000 $QUBIC",
+          "votes": 456
+        }
+      ],
+      "proposalId": "ea7ea7a8-d859-5e0e-98d8-0479eac07dd5",
+      "proposalIndex": 8,
+      "proposalType": "Transfer",
+      "proposerIdentity": "XQCLNHCEHTKQZDBAHJFVVTRMWFACMAZOBAEDQHEITGGEWZDIBRAIYWPGEONG",
+      "published": "2025-04-13T10:14:01Z",
+      "status": 3,
+      "title": "Proposal to Fund the Development of the Qubic Core",
+      "totalVotes": 520,
+      "url": "https://github.com/qubic/proposal/blob/7a34c6870de66587a101910185682d67296fe98d/CCF-Funding-Requests/2025-04-12-tech-funding-q2.md"
+    },
+    {
+      "epoch": 156,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 4.95,
+          "title": "No Transfer",
+          "votes": 5
+        },
+        {
+          "percentage": 95.05,
+          "title": "Yes, send 24,000,000,000 $QUBIC",
+          "votes": 96
+        }
+      ],
+      "proposalId": "ff353e0c-1682-588a-98b6-7146a5b4805c",
+      "proposalIndex": 7,
+      "proposalType": "Transfer",
+      "proposerIdentity": "XLEKSUBKLSUCYBSNSYGWSEYYLJNDZCREXOEAXXBYHFSYFWTRGWALHWZDKQSG",
+      "published": "2025-04-09T12:55:21Z",
+      "status": 4,
+      "title": "Proposal to fund the independent moderation team",
+      "totalVotes": 101,
+      "url": "https://github.com/Qubic-Moderation/proposals/blob/2278651c76286081967c8a787e0710b853b21482/CCF%20proposal-%20funding%20independent%20moderation%20team.md"
+    },
+    {
+      "epoch": 156,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 45.28,
+          "title": "No",
+          "votes": 72
+        },
+        {
+          "percentage": 54.72,
+          "title": "Yes",
+          "votes": 87
+        }
+      ],
+      "proposalId": "9a82a541-89bf-5707-849f-cce497897dc1",
+      "proposalIndex": 11,
+      "proposalType": "GeneralOptions",
+      "proposerIdentity": "CJFEZZHRKLLDZCQHZEARLUPHQMSBESQIMRDQHRXBZEAXHBXCXLPEEHIBUMEB",
+      "published": "2025-04-09T12:46:49Z",
+      "status": 4,
+      "title": "Proposal to establish an independent moderation team",
+      "totalVotes": 159,
+      "url": "https://github.com/Qubic-Moderation/proposals/blob/2278651c76286081967c8a787e0710b853b21482/proposal-independent-mod-team.md"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

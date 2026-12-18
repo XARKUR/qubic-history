@@ -1,0 +1,58 @@
+{
+  "epoch": 133,
+  "files": {
+    "mining/hashrate.json": {
+      "sha256": null,
+      "sizeBytes": 0,
+      "status": "missing"
+    },
+    "mining/snapshot.json": {
+      "sha256": null,
+      "sizeBytes": 0,
+      "status": "missing"
+    },
+    "price/market.json": {
+      "sha256": null,
+      "sizeBytes": 0,
+      "status": "missing"
+    },
+    "proposals/ballots.jsonl": {
+      "sha256": "6f48a613d1c10d61ae35c12dfc47de3aea1e155a3b5649cec146e690f3c4c36b",
+      "sizeBytes": 243411,
+      "status": "ok"
+    },
+    "proposals/documents/0-proposal-to-fund-the-development-of-a-wallet-app-for-the-ledger-hardware-wallet-8d2839fc84.md": {
+      "sha256": "8d2839fc843e35c979ab05d0b519bb94d38e8e0b59e5f0cc7dd9fcf7df37cd91",
+      "sizeBytes": 1915,
+      "status": "ok"
+    },
+    "proposals/documents/3-steering-committee-restructure-1d8f1b7a6b.md": {
+      "sha256": "1d8f1b7a6b3a7720433d92d7417950c3fe37e4446614c503f9926c80bfac3a33",
+      "sizeBytes": 11751,
+      "status": "ok"
+    },
+    "proposals/documents/manifest.json": {
+      "sha256": "2ada0cf5ee3720dacf96d0ba2aa5e7731bccdb32c7fb708ee49d53a164c8287e",
+      "sizeBytes": 1732,
+      "status": "ok"
+    },
+    "proposals/history.json": {
+      "sha256": "edc16d248ee7a40f694263c85e8c87ac62458f6c572270784cd6f2a8cf6819e0",
+      "sizeBytes": 3208,
+      "status": "ok"
+    },
+    "proposals/raw.json": {
+      "sha256": "f6aaade8ddc575079fc625814f80740a29b641e0177581cf2c35f58642b2906f",
+      "sizeBytes": 155326,
+      "status": "ok"
+    },
+    "qearn/snapshot.json": {
+      "sha256": null,
+      "sizeBytes": 0,
+      "status": "missing"
+    }
+  },
+  "generatedAt": "2026-12-18T19:00:19Z",
+  "schemaVersion": "qubic-history-v2",
+  "status": "partial_final"
+}

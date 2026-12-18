@@ -17,19 +17,34 @@
       "status": "missing"
     },
     "proposals/ballots.jsonl": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "8ead6974299adfc3282600d0f7094192611865e60c851e8a089aa04a63198bd3",
+      "sizeBytes": 303920,
+      "status": "ok"
+    },
+    "proposals/documents/7-proposal-to-elect-new-qcs-community-management-lead-68479fde7a.md": {
+      "sha256": "68479fde7a79d1084e14a3affba42a916e84eecbb7f6240388b14daf48adb818",
+      "sizeBytes": 2709,
+      "status": "ok"
+    },
+    "proposals/documents/8-proposal-of-qubic-community-board-qcb-6db7f5bc89.md": {
+      "sha256": "6db7f5bc890e1f4dcf98f9e98e0c84fe59a8c5e8220aeb20057b3297970e6d8b",
+      "sizeBytes": 6329,
+      "status": "ok"
+    },
+    "proposals/documents/manifest.json": {
+      "sha256": "6e06c3d4bbde6a1756a96d0422289df3d1d1764c2ea9a7e24b7a1293fb50d3fb",
+      "sizeBytes": 1586,
+      "status": "ok"
     },
     "proposals/history.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "6692019418082fbf4c56ed699f22bd308eb1e4d697305bbd45711a4f8fc6e2e3",
+      "sizeBytes": 3038,
+      "status": "ok"
     },
     "proposals/raw.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "42ab1db0f9c4be1dcefc11f202a1c68d79dda3c6239c32ca508912d27c80d7f5",
+      "sizeBytes": 201594,
+      "status": "ok"
     },
     "qearn/snapshot.json": {
       "sha256": "a5580dc3e16cfae7678b4de147aed3109bcdca56e6a0ef5be0876218e8ddb297",
@@ -37,7 +52,7 @@
       "status": "ok"
     }
   },
-  "generatedAt": "2026-08-04T20:12:14Z",
+  "generatedAt": "2026-12-18T19:00:19Z",
   "schemaVersion": "qubic-history-v2",
   "status": "partial_final"
 }

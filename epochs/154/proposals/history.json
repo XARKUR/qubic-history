@@ -1,0 +1,91 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/qubic/proposal/blob/main/GeneralComputorProposals/2025-01-16-Qubic-Community-Board.md",
+      "documentKey": "59c5c37db5989766eaee1c12bd74145fcd57756ba7625268b1891bfae34bd6f5",
+      "epoch": 154,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "f009720e-59c1-5237-8e03-0503be55fc72",
+      "proposalIndex": 8,
+      "published": "2025-03-27T19:41:40Z",
+      "sha256": "6db7f5bc890e1f4dcf98f9e98e0c84fe59a8c5e8220aeb20057b3297970e6d8b",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal of Qubic Community Board (QCB)"
+    },
+    {
+      "canonicalUrl": "https://github.com/Qubic-Core-Services/Proposals/blob/4e030ac/CM-Proposal-El_Clip.md",
+      "documentKey": "4025002d5e683d3a0a8c83778336d464c1aa892aa2335156875d1c959c61f2cd",
+      "epoch": 154,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "ea2f1dfc-3577-505b-b774-81c7b5a3574d",
+      "proposalIndex": 7,
+      "published": "2025-03-27T10:28:39Z",
+      "sha256": "68479fde7a79d1084e14a3affba42a916e84eecbb7f6240388b14daf48adb818",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal to elect new QCS Community Management Lead"
+    }
+  ],
+  "epoch": 154,
+  "proposalCount": 2,
+  "proposals": [
+    {
+      "epoch": 154,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 42.62,
+          "title": "No",
+          "votes": 260
+        },
+        {
+          "percentage": 57.38,
+          "title": "Yes",
+          "votes": 350
+        }
+      ],
+      "proposalId": "f009720e-59c1-5237-8e03-0503be55fc72",
+      "proposalIndex": 8,
+      "proposalType": "GeneralOptions",
+      "proposerIdentity": "ZPSZROIIIRJDHFZADFFTXTGQFJVAPLZADPXXKDWKJBFSWEGBWITBMJGFPFOH",
+      "published": "2025-03-27T19:41:40Z",
+      "status": 3,
+      "title": "Proposal of Qubic Community Board (QCB)",
+      "totalVotes": 610,
+      "url": "https://github.com/qubic/proposal/blob/main/GeneralComputorProposals/2025-01-16-Qubic-Community-Board.md"
+    },
+    {
+      "epoch": 154,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 0.0,
+          "title": "No",
+          "votes": 0
+        },
+        {
+          "percentage": 100.0,
+          "title": "Yes",
+          "votes": 630
+        }
+      ],
+      "proposalId": "ea2f1dfc-3577-505b-b774-81c7b5a3574d",
+      "proposalIndex": 7,
+      "proposalType": "GeneralOptions",
+      "proposerIdentity": "TKJLYIPVCYBRECBJPKKIYHJYLHVBQLFPELHFBTMXXDSGLNWQAVHSRMUBJNAN",
+      "published": "2025-03-27T10:28:39Z",
+      "status": 3,
+      "title": "Proposal to elect new QCS Community Management Lead",
+      "totalVotes": 630,
+      "url": "https://github.com/Qubic-Core-Services/Proposals/blob/4e030ac/CM-Proposal-El_Clip.md"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

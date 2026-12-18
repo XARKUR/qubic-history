@@ -17,19 +17,39 @@
       "status": "missing"
     },
     "proposals/ballots.jsonl": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "57abd4a91a407710915b7d2fec08be7a8da83b48b00c0d6f038eb3f91c84d590",
+      "sizeBytes": 411193,
+      "status": "ok"
+    },
+    "proposals/documents/5-exchange-listings-proposal-3612ba3082.md": {
+      "sha256": "3612ba308200a0e42a344522cf6bdd06ed7d20b7b82d4ab964c3a12a91d50c01",
+      "sizeBytes": 1730,
+      "status": "ok"
+    },
+    "proposals/documents/5-smart-contract-multi-sign-vault-msvault-e12353e029.md": {
+      "sha256": "e12353e02908dc64a5204e9876f34e1fc0b2fd042e1cfb58d9d5896f510911a0",
+      "sizeBytes": 27327,
+      "status": "ok"
+    },
+    "proposals/documents/6-proposal-to-elect-new-qcs-marketing-lead-8ac4516fea.md": {
+      "sha256": "8ac4516fea1b38808621b4274e186f17181a1dc3bb7622837a685c5a1955fe33",
+      "sizeBytes": 2548,
+      "status": "ok"
+    },
+    "proposals/documents/manifest.json": {
+      "sha256": "8d79c9f1a1ec96a3f4777896219d690fc6dbdb9045990cc6cd476fde7cdea915",
+      "sizeBytes": 2210,
+      "status": "ok"
     },
     "proposals/history.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "c5be2172e9819f40f1bef9232e3849d80027f649ca1430a184914c0c2ce160b4",
+      "sizeBytes": 4361,
+      "status": "ok"
     },
     "proposals/raw.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "1f8cbd15484495bc238dfff5134b17487b8c76d6386b58f554b326dd7be3e139",
+      "sizeBytes": 282374,
+      "status": "ok"
     },
     "qearn/snapshot.json": {
       "sha256": "24a5930b823773ee7fc9efc33e4314c61a247c7effa7fded612baa2e5330a723",
@@ -37,7 +57,7 @@
       "status": "ok"
     }
   },
-  "generatedAt": "2026-08-04T20:11:33Z",
+  "generatedAt": "2026-12-18T19:00:19Z",
   "schemaVersion": "qubic-history-v2",
   "status": "partial_final"
 }

@@ -1,0 +1,21 @@
+{
+  "documents": [
+    {
+      "archivePath": "5-proposal-to-add-state-variables-for-additional-metrics-in-qearn-smart-contract-c48c8616a1.md",
+      "canonicalUrl": "https://github.com/qubic/proposal/blob/67074f8cd6d21c014b30ee54e2fc8c1b551951b1/SmartContracts/2025-01-10-QEarn-metrics.md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "c48c8616a169d6dc90e0ea3adef4361e622adfe654e1439950c0953ae0caf23a",
+      "owner": "qubic",
+      "path": "SmartContracts/2025-01-10-QEarn-metrics.md",
+      "proposalIndex": 5,
+      "ref": "67074f8cd6d21c014b30ee54e2fc8c1b551951b1",
+      "repo": "proposal",
+      "sha256": "c48c8616a169d6dc90e0ea3adef4361e622adfe654e1439950c0953ae0caf23a",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal to add state variables for additional metrics in QEarn Smart Contract"
+    }
+  ],
+  "epoch": 143,
+  "generatedAt": "2026-12-18T19:00:19Z"
+}

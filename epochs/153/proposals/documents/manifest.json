@@ -1,0 +1,21 @@
+{
+  "documents": [
+    {
+      "archivePath": "5-qubic-core-services-budget-proposal-def875df49.md",
+      "canonicalUrl": "https://github.com/Zgirt/QCS-Budget-Proposal-April/blob/ddd538d/README.md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "def875df49cf257f9b3f7fa70def962bd2325ea6057be117ef263a106214264a",
+      "owner": "Zgirt",
+      "path": "README.md",
+      "proposalIndex": 5,
+      "ref": "ddd538d",
+      "repo": "QCS-Budget-Proposal-April",
+      "sha256": "def875df49cf257f9b3f7fa70def962bd2325ea6057be117ef263a106214264a",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Qubic Core Services - Budget Proposal"
+    }
+  ],
+  "epoch": 153,
+  "generatedAt": "2026-12-18T19:00:19Z"
+}

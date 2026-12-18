@@ -17,19 +17,24 @@
       "status": "missing"
     },
     "proposals/ballots.jsonl": {
-      "sha256": null,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sizeBytes": 0,
-      "status": "missing"
+      "status": "ok"
+    },
+    "proposals/documents/manifest.json": {
+      "sha256": "b96cb2c37ba694e22a29ad4b2ab5a647e5897bd2ba86cbaa1f63f0b5c084eeb4",
+      "sizeBytes": 1414,
+      "status": "ok"
     },
     "proposals/history.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "9049cff30e27b0522bbfab5f96d89a9fcaf5c1d90b4a20177b51942a8af4db85",
+      "sizeBytes": 3474,
+      "status": "ok"
     },
     "proposals/raw.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "42b98c2ef3eade79f5ad2bde7891279462add710ee25b7bf01883824d4667711",
+      "sizeBytes": 2076,
+      "status": "ok"
     },
     "qearn/snapshot.json": {
       "sha256": "e367879ab06881caa4026c6ba5651caa66ba638222fe6d43b4dac7ffd198e4cb",
@@ -37,7 +42,7 @@
       "status": "ok"
     }
   },
-  "generatedAt": "2026-08-04T20:12:19Z",
+  "generatedAt": "2026-12-18T19:00:19Z",
   "schemaVersion": "qubic-history-v2",
   "status": "partial_final"
 }

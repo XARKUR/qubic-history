@@ -1,0 +1,291 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/Wolf8333/QVAULT-V2/blob/fbcc8e85fd1a6a45996dadfdc9b1831b7f5c9b47/README.md",
+      "documentKey": "72ab2601eb6ff39c02bd3f49b79398568e2a239a40d6028ea65b54a042f9b773",
+      "epoch": 163,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "73cd68f8-dd87-52fa-bd86-88ef7563b0ee",
+      "proposalIndex": 0,
+      "published": "2025-05-31T19:36:51Z",
+      "sha256": "ead142fd91992644c77fdb281fabe78e00f90ec7f73103b4d2ffa2e5b4a3834a",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "QVAULT-V2"
+    },
+    {
+      "canonicalUrl": "https://github.com/Qubic-Core-Services/Proposals/blob/6f2d79348a00f0c661dd1928e658b34fc3fa6ab1/Exchange%20listing%20proposal.md",
+      "documentKey": "23363d232e0fbe91ac1ee97602c0b18a6ec815448e84558b709df5a59409d215",
+      "epoch": 163,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "581b0b7a-c055-5bbd-9a69-64f7b5693838",
+      "proposalIndex": 2,
+      "published": "2025-05-29T22:36:49Z",
+      "sha256": "7f3e25cddd4c0e0c1d259212db5dd3bcf1911e816ae58a8b15f71800691dbe8b",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Qubic Exchange Listing Proposal for Top-15 Global Exchange"
+    },
+    {
+      "canonicalUrl": "https://github.com/Qubic-Core-Services/Proposals/blob/692306f3940696b676fd1150d012e2e1517fd213/Grants%20and%20Incubation%20new%20governance%20model%20proposal.md",
+      "documentKey": "f16b1850ef768c02b1883b4663febcec0a2cf156d8bb97d608ca816b5b27b1df",
+      "epoch": 163,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "551f9a5e-1d28-5f30-b6b9-e64d0ca8f464",
+      "proposalIndex": 13,
+      "published": "2025-05-29T22:25:40Z",
+      "sha256": "5751d12a70922ece809f21d91ea4a5eb22c77001e723aadc4f89f0d0cb5fb4be",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Ecosystem Services - Grants & Incubation New Governance Model Proposal"
+    },
+    {
+      "canonicalUrl": "https://github.com/kriptolojik/Qubic-Turkiye/blob/e465cde375b5b9576094744b1de7efffca9318de/QubicIBW2025_event.md",
+      "documentKey": "4590a36ae140bd8c819df38a7e5e8d904ac8275f1c8e7600224c58c3b8b6a341",
+      "epoch": 163,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "484fc8b6-1a60-5a0e-b74c-586b072d88fd",
+      "proposalIndex": 15,
+      "published": "2025-05-29T22:22:09Z",
+      "sha256": "b823f39499eda0238f1315cb7eb297df7a59e6f93cb8ef6423afa0eb119398d2",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Istanbul Blockchain Week 2025 Qubic Presence Proposal"
+    },
+    {
+      "canonicalUrl": "https://github.com/QubicFrance/Proposals/blob/8ae0411/Qubic%20x%20RAISE%20Summit%20Hackathon%202025%20Proposal.md",
+      "documentKey": "2907099f458afb4cfcbfae9ea41f389c8c4a90802ea349992d32d7b20de9adfe",
+      "epoch": 163,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "237a4fe9-0ca6-54b2-ab6d-d1dc727b1d26",
+      "proposalIndex": 14,
+      "published": "2025-05-29T22:22:06Z",
+      "sha256": "3d271dc6a6f844b3bea1fe0b7d353e552921cbce9c180477a8da28a4cec1ee45",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Qubic x RAISE Summit Hackathon 2025 Proposal"
+    },
+    {
+      "canonicalUrl": "https://github.com/Qubic-Core-Services/Proposals/blob/ca3e67b/Qubican%20Ambassador%20Program%20S03.md",
+      "documentKey": "790359f653d066f753b25185e98699f21d08f7fbcd0182b5ca30825306a157ba",
+      "epoch": 163,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "643afe8f-c410-5846-bf62-d38b1c6a16b3",
+      "proposalIndex": 13,
+      "published": "2025-05-29T22:22:01Z",
+      "sha256": "b03af140d5543169684c566d71f1e166f94c1e6847089b2b55ec944e730200d6",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "CCF Proposal – Ambassador Program Season 3 (SO3)"
+    },
+    {
+      "canonicalUrl": "https://github.com/QubicFrance/Proposals/blob/bb9baf5/Qubic%20France%20-%20Community%20CCF%20Proposal%20_%20Cointribune.md",
+      "documentKey": "1f7380abcf5768836b2fb204b012b8a2b3ee5a3bf0512d3562566e03337597b4",
+      "epoch": 163,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "2baed7a2-0739-5824-a4a2-d73c82b9da88",
+      "proposalIndex": 12,
+      "published": "2025-05-29T22:21:54Z",
+      "sha256": "5dbf437f62dcaf02fb2bd6ea3705e8acd006e8816202e94bdc7f95744057bd1a",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Qubic France – Community CCF Proposal: Cointribune"
+    }
+  ],
+  "epoch": 163,
+  "proposalCount": 7,
+  "proposals": [
+    {
+      "epoch": 163,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 17.95,
+          "title": "No",
+          "votes": 93
+        },
+        {
+          "percentage": 82.05,
+          "title": "Yes",
+          "votes": 425
+        }
+      ],
+      "proposalId": "73cd68f8-dd87-52fa-bd86-88ef7563b0ee",
+      "proposalIndex": 0,
+      "proposalType": "GeneralOptions",
+      "proposerIdentity": "EQOTMBNINEBMWFTBFTHTMWWLKHNBBAUHJNHUEQKDOCRTCLQBTDCMFOFHNNPJ",
+      "published": "2025-05-31T19:36:51Z",
+      "status": 3,
+      "title": "QVAULT-V2",
+      "totalVotes": 518,
+      "url": "https://github.com/Wolf8333/QVAULT-V2/blob/fbcc8e85fd1a6a45996dadfdc9b1831b7f5c9b47/README.md"
+    },
+    {
+      "epoch": 163,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 13.05,
+          "title": "No Transfer",
+          "votes": 68
+        },
+        {
+          "percentage": 86.95,
+          "title": "Yes, send 27,580,000,000 $QUBIC",
+          "votes": 453
+        }
+      ],
+      "proposalId": "581b0b7a-c055-5bbd-9a69-64f7b5693838",
+      "proposalIndex": 2,
+      "proposalType": "Transfer",
+      "proposerIdentity": "TTVGKPIMQTGWDFRNQPAZWJDDHGADFXLPASJGQYIPTDVVVBYMBWGXLHNFRVRD",
+      "published": "2025-05-29T22:36:49Z",
+      "status": 3,
+      "title": "Qubic Exchange Listing Proposal for Top-15 Global Exchange",
+      "totalVotes": 521,
+      "url": "https://github.com/Qubic-Core-Services/Proposals/blob/6f2d79348a00f0c661dd1928e658b34fc3fa6ab1/Exchange%20listing%20proposal.md"
+    },
+    {
+      "epoch": 163,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 17.82,
+          "title": "No",
+          "votes": 93
+        },
+        {
+          "percentage": 82.18,
+          "title": "Yes",
+          "votes": 429
+        }
+      ],
+      "proposalId": "551f9a5e-1d28-5f30-b6b9-e64d0ca8f464",
+      "proposalIndex": 13,
+      "proposalType": "GeneralOptions",
+      "proposerIdentity": "JKUYHUUTSYESTATAZVGPQCFFCHHACXLEBXJWUBNBBAFGPSRLNFLNYRPGXEHO",
+      "published": "2025-05-29T22:25:40Z",
+      "status": 3,
+      "title": "Ecosystem Services - Grants & Incubation New Governance Model Proposal",
+      "totalVotes": 522,
+      "url": "https://github.com/Qubic-Core-Services/Proposals/blob/692306f3940696b676fd1150d012e2e1517fd213/Grants%20and%20Incubation%20new%20governance%20model%20proposal.md"
+    },
+    {
+      "epoch": 163,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 27.83,
+          "title": "No Transfer",
+          "votes": 140
+        },
+        {
+          "percentage": 72.17,
+          "title": "Yes, send 48,000,000,000 $QUBIC",
+          "votes": 363
+        }
+      ],
+      "proposalId": "484fc8b6-1a60-5a0e-b74c-586b072d88fd",
+      "proposalIndex": 15,
+      "proposalType": "Transfer",
+      "proposerIdentity": "CCNCYCDWBXFSTAKYJHRMEMWDBOTBBNHWWJDBKZJIPBACFDUZFSUKYJIBTSKN",
+      "published": "2025-05-29T22:22:09Z",
+      "status": 3,
+      "title": "Istanbul Blockchain Week 2025 Qubic Presence Proposal",
+      "totalVotes": 503,
+      "url": "https://github.com/kriptolojik/Qubic-Turkiye/blob/e465cde375b5b9576094744b1de7efffca9318de/QubicIBW2025_event.md"
+    },
+    {
+      "epoch": 163,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 30.06,
+          "title": "No Transfer",
+          "votes": 150
+        },
+        {
+          "percentage": 69.94,
+          "title": "Yes, send 46,090,000,000 $QUBIC",
+          "votes": 349
+        }
+      ],
+      "proposalId": "237a4fe9-0ca6-54b2-ab6d-d1dc727b1d26",
+      "proposalIndex": 14,
+      "proposalType": "Transfer",
+      "proposerIdentity": "CKUUUSMHKFDVZAJPAVAQMDLAAWSAJJXNFQCAIODTRGPQGTTGGKPERGSAKCFI",
+      "published": "2025-05-29T22:22:06Z",
+      "status": 3,
+      "title": "Qubic x RAISE Summit Hackathon 2025 Proposal",
+      "totalVotes": 499,
+      "url": "https://github.com/QubicFrance/Proposals/blob/8ae0411/Qubic%20x%20RAISE%20Summit%20Hackathon%202025%20Proposal.md"
+    },
+    {
+      "epoch": 163,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 14.34,
+          "title": "No Transfer",
+          "votes": 74
+        },
+        {
+          "percentage": 85.66,
+          "title": "Yes, send 39,300,000,000 $QUBIC",
+          "votes": 442
+        }
+      ],
+      "proposalId": "643afe8f-c410-5846-bf62-d38b1c6a16b3",
+      "proposalIndex": 13,
+      "proposalType": "Transfer",
+      "proposerIdentity": "UUYCKITUMCDEFGITXISXFCDYWWXACCVLHVWTYVLYVCUUKUOCLMWVGFLESKSH",
+      "published": "2025-05-29T22:22:01Z",
+      "status": 3,
+      "title": "CCF Proposal – Ambassador Program Season 3 (SO3)",
+      "totalVotes": 516,
+      "url": "https://github.com/Qubic-Core-Services/Proposals/blob/ca3e67b/Qubican%20Ambassador%20Program%20S03.md"
+    },
+    {
+      "epoch": 163,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 26.93,
+          "title": "No Transfer",
+          "votes": 136
+        },
+        {
+          "percentage": 73.07,
+          "title": "Yes, send 20,800,000,000 $QUBIC",
+          "votes": 369
+        }
+      ],
+      "proposalId": "2baed7a2-0739-5824-a4a2-d73c82b9da88",
+      "proposalIndex": 12,
+      "proposalType": "Transfer",
+      "proposerIdentity": "RDHJXSLOOTYGSBMLVJPCNDFNYVFAXWCNDEEFIKKKVASXTNNYXSPMQNJBIIMN",
+      "published": "2025-05-29T22:21:54Z",
+      "status": 3,
+      "title": "Qubic France – Community CCF Proposal: Cointribune",
+      "totalVotes": 505,
+      "url": "https://github.com/QubicFrance/Proposals/blob/bb9baf5/Qubic%20France%20-%20Community%20CCF%20Proposal%20_%20Cointribune.md"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

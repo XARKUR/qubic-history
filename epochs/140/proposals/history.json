@@ -1,0 +1,51 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/Zgirt/AssociationProposal/blob/ee62625/README.md",
+      "documentKey": "7e2243474a74eac1f78582283e8a818e706c058547c0a208ab8a5343f2eb1ff4",
+      "epoch": 140,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "9bc78fd3-f7a0-519c-8e55-d43d299107e2",
+      "proposalIndex": 5,
+      "published": "2024-12-22T18:52:31Z",
+      "sha256": "30748fdca207291b3888344c9999d991a6bdb5519122e1ee27877fbcc4426ca0",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Qubic Association Funding Proposal"
+    }
+  ],
+  "epoch": 140,
+  "proposalCount": 1,
+  "proposals": [
+    {
+      "epoch": 140,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 80.56,
+          "title": "No Transfer",
+          "votes": 435
+        },
+        {
+          "percentage": 19.44,
+          "title": "Yes, send 76,647,500,000 $QUBIC",
+          "votes": 105
+        }
+      ],
+      "proposalId": "9bc78fd3-f7a0-519c-8e55-d43d299107e2",
+      "proposalIndex": 5,
+      "proposalType": "Transfer",
+      "proposerIdentity": "TKJLYIPVCYBRECBJPKKIYHJYLHVBQLFPELHFBTMXXDSGLNWQAVHSRMUBJNAN",
+      "published": "2024-12-22T18:52:31Z",
+      "status": 6,
+      "title": "Qubic Association Funding Proposal",
+      "totalVotes": 540,
+      "url": "https://github.com/Zgirt/AssociationProposal/blob/ee62625/README.md"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

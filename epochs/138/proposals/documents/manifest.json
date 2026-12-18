@@ -1,0 +1,21 @@
+{
+  "documents": [
+    {
+      "archivePath": "5-exchange-listings-proposal-81799e297c.md",
+      "canonicalUrl": "https://github.com/Zgirt/ExchangeListingProposal/blob/dbafa9f/README.md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "81799e297c3c3edd3b64856f8c78261cf758e5aa1212d4ceab97a0ac463785b6",
+      "owner": "Zgirt",
+      "path": "README.md",
+      "proposalIndex": 5,
+      "ref": "dbafa9f",
+      "repo": "ExchangeListingProposal",
+      "sha256": "81799e297c3c3edd3b64856f8c78261cf758e5aa1212d4ceab97a0ac463785b6",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Exchange Listings Proposal"
+    }
+  ],
+  "epoch": 138,
+  "generatedAt": "2026-12-18T19:00:19Z"
+}

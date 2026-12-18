@@ -1,0 +1,51 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/qubic/proposal/tree/main/CCF-Funding-Requests/QDS/2025-04-26-qds-group.md",
+      "documentKey": "5b2aa6dd3faf163326a0e6f273a717eaae733b4bea00820efc34ca47ba99281a",
+      "epoch": 160,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "e3879385-1516-5627-8410-923425c55616",
+      "proposalIndex": 11,
+      "published": "2025-05-08T12:18:49Z",
+      "sha256": "18f7644aae751459153daa160880079bc6b5eaab665c1940bdaa8816ed5b58de",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal to Fund the Formation and activites of QDS (Qubic Development Services)"
+    }
+  ],
+  "epoch": 160,
+  "proposalCount": 1,
+  "proposals": [
+    {
+      "epoch": 160,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 50.73,
+          "title": "No Transfer",
+          "votes": 279
+        },
+        {
+          "percentage": 49.27,
+          "title": "Yes, send 143,000,000,000 $QUBIC",
+          "votes": 271
+        }
+      ],
+      "proposalId": "e3879385-1516-5627-8410-923425c55616",
+      "proposalIndex": 11,
+      "proposalType": "Transfer",
+      "proposerIdentity": "VJQECJESERFUWCRAGWTZRIFXMRLDBYUYBOYTKCTLJHEOFSRGHDBEATVCTBZI",
+      "published": "2025-05-08T12:18:49Z",
+      "status": 6,
+      "title": "Proposal to Fund the Formation and activites of QDS (Qubic Development Services)",
+      "totalVotes": 550,
+      "url": "https://github.com/qubic/proposal/tree/main/CCF-Funding-Requests/QDS/2025-04-26-qds-group.md"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

@@ -1,0 +1,91 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/qubic/proposal/blob/0b7f51f36ce6f131d0e55865f8030a7e71c91814/GeneralComputorProposals/2024-09-27-Ambassador-Program.md",
+      "documentKey": "273530f6229ca111e419e75ab1adda7fc1fae1c30c7d676645544ab237d629d5",
+      "epoch": 128,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "25be85cd-1f91-5309-b1bd-829559bbe8f7",
+      "proposalIndex": 2,
+      "published": "2024-09-27T22:12:29Z",
+      "sha256": "25709e2fa1356dca317f47eb777751d763f0fdb31e72d6a4c8e852aa3f14563d",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Budget Request to CCF"
+    },
+    {
+      "canonicalUrl": "https://github.com/qubic/proposal/blob/2679a6c5ad98e6a781672e49b1add75320224106/ComputorDonations/2024-09-25-CCF-proposal.md",
+      "documentKey": "8f774208c869f2819dc027b0b0891e6009167b51667229ad79dba45f895adf97",
+      "epoch": 128,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "2a6d4b76-d62b-535a-90c5-48a7e5db739a",
+      "proposalIndex": 1,
+      "published": "2024-09-25T16:00:11Z",
+      "sha256": "957ccf9c40d84e1beb9d71a7bb11f23372d049d05daa9dbf210eb707fbeb6061",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Reallocate 8% of Weekly Emissions to Our Community Fund, the CCF"
+    }
+  ],
+  "epoch": 128,
+  "proposalCount": 2,
+  "proposals": [
+    {
+      "epoch": 128,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 4.02,
+          "title": "No",
+          "votes": 20
+        },
+        {
+          "percentage": 95.98,
+          "title": "Yes",
+          "votes": 477
+        }
+      ],
+      "proposalId": "25be85cd-1f91-5309-b1bd-829559bbe8f7",
+      "proposalIndex": 2,
+      "proposalType": "GeneralOptions",
+      "proposerIdentity": "QSCRUWVFRMIWMGNVMYKMWDMKCPOBMXTORQDTJNNBDAESWRZYMATPRFBGIPSA",
+      "published": "2024-09-27T22:12:29Z",
+      "status": 3,
+      "title": "Budget Request to CCF",
+      "totalVotes": 497,
+      "url": "https://github.com/qubic/proposal/blob/0b7f51f36ce6f131d0e55865f8030a7e71c91814/GeneralComputorProposals/2024-09-27-Ambassador-Program.md"
+    },
+    {
+      "epoch": 128,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 7.62,
+          "title": "No Change",
+          "votes": 38
+        },
+        {
+          "percentage": 92.38,
+          "title": "Yes, donate 8% revenue",
+          "votes": 461
+        }
+      ],
+      "proposalId": "2a6d4b76-d62b-535a-90c5-48a7e5db739a",
+      "proposalIndex": 1,
+      "proposalType": "Transfer",
+      "proposerIdentity": "ZFPYXZJQZJXQFHRGOHZWETHBGHYAEPSKHPGUBNDZIAUESPQDBXOLKTBDHDRG",
+      "published": "2024-09-25T16:00:11Z",
+      "status": 3,
+      "title": "Reallocate 8% of Weekly Emissions to Our Community Fund, the CCF",
+      "totalVotes": 499,
+      "url": "https://github.com/qubic/proposal/blob/2679a6c5ad98e6a781672e49b1add75320224106/ComputorDonations/2024-09-25-CCF-proposal.md"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

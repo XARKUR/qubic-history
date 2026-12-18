@@ -1,0 +1,21 @@
+{
+  "documents": [
+    {
+      "archivePath": "5-ambassador-program-budget-ccf-proposal-f9b5ef3557.md",
+      "canonicalUrl": "https://github.com/Zgirt/AmbassadorProgram/blob/f5e41f5/README.md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "f9b5ef3557b971e2ecef42021b5d2c27b3ba303d95bd18b331c1caf032d9e624",
+      "owner": "Zgirt",
+      "path": "README.md",
+      "proposalIndex": 5,
+      "ref": "f5e41f5",
+      "repo": "AmbassadorProgram",
+      "sha256": "f9b5ef3557b971e2ecef42021b5d2c27b3ba303d95bd18b331c1caf032d9e624",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Ambassador Program - Budget CCF Proposal"
+    }
+  ],
+  "epoch": 146,
+  "generatedAt": "2026-12-18T19:00:19Z"
+}

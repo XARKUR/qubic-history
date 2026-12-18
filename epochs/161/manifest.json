@@ -17,19 +17,29 @@
       "status": "missing"
     },
     "proposals/ballots.jsonl": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "f45a84dd6ef00adea1cd18c5117e32f8d9a4ccf59c91cff50ab1ca2fec47a97c",
+      "sizeBytes": 36735,
+      "status": "ok"
+    },
+    "proposals/documents/10-awareness-paid-media-sprint-proposal-030f5b473c.md": {
+      "sha256": "030f5b473ce3ed47901d8a6742e07aa5f8db1520231c465760b4a91180379cb6",
+      "sizeBytes": 4221,
+      "status": "ok"
+    },
+    "proposals/documents/manifest.json": {
+      "sha256": "a13266c01e54f2549a34a139d45232ac56ed968dcf1ca405e5b15055a679b901",
+      "sizeBytes": 1355,
+      "status": "ok"
     },
     "proposals/history.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "d5e8020062e6f45cba06c21e1255c21b353e57e7a45c3a7bddbeac573811f521",
+      "sizeBytes": 3119,
+      "status": "ok"
     },
     "proposals/raw.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "7456def6ee14e9e487149d1b9cffadf8ba4312ac6571275636e1abb30b969ce4",
+      "sizeBytes": 26928,
+      "status": "ok"
     },
     "qearn/snapshot.json": {
       "sha256": "a199e0ffa8a4a3d3355e9252921d3ea460b27ee8a42749de57efae458c4089c1",
@@ -37,7 +47,7 @@
       "status": "ok"
     }
   },
-  "generatedAt": "2026-08-04T20:12:58Z",
+  "generatedAt": "2026-12-18T19:00:19Z",
   "schemaVersion": "qubic-history-v2",
   "status": "partial_final"
 }

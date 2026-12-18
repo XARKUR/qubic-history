@@ -1,0 +1,91 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/DavidVivancos/QubicScience/blob/18ed9f1/QubicAIForGood2025RFP.md",
+      "documentKey": "dd0f89e8fcb2048ca1a200ced41580d913d37d695b2dfef683aab9dc21bbcb61",
+      "epoch": 161,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "httpStatus": 404,
+      "proposalId": "b54ac744-b93b-52f0-bf60-def61084a319",
+      "proposalIndex": null,
+      "published": "2025-05-20T11:20:28Z",
+      "sha256": null,
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "missing",
+      "title": "QubicAIForGood2025RFP"
+    },
+    {
+      "canonicalUrl": "https://github.com/Qubic-Core-Services/Proposals/blob/88421dd/Awareness%20Paid%20Media%20Sprint%20Proposal.md",
+      "documentKey": "45876b9b5559a55a499283747d7f79461f7527886e8f3c1ae94f523c9cb6e34d",
+      "epoch": 161,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "08cbd1a1-56cb-5b1a-94fd-00d7a9ffd3c7",
+      "proposalIndex": 10,
+      "published": "2025-05-19T17:55:06Z",
+      "sha256": "030f5b473ce3ed47901d8a6742e07aa5f8db1520231c465760b4a91180379cb6",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Awareness Paid Media Sprint Proposal"
+    }
+  ],
+  "epoch": 161,
+  "proposalCount": 2,
+  "proposals": [
+    {
+      "epoch": 161,
+      "hasVotes": false,
+      "options": [
+        {
+          "percentage": 0.0,
+          "title": "No Transfer",
+          "votes": 0
+        },
+        {
+          "percentage": 0.0,
+          "title": "Yes, send 73,700,000,000 $QUBIC",
+          "votes": 0
+        }
+      ],
+      "proposalId": "b54ac744-b93b-52f0-bf60-def61084a319",
+      "proposalIndex": null,
+      "proposalType": "Transfer",
+      "proposerIdentity": "RGGNEEZYXQYTYFNFTLQYZKNNFMSCTBRSNZJIQGCXKAVVELCXQQQRMAKDDGOA",
+      "published": "2025-05-20T11:20:28Z",
+      "status": 4,
+      "title": "QubicAIForGood2025RFP",
+      "totalVotes": 0,
+      "url": "https://github.com/DavidVivancos/QubicScience/blob/18ed9f1/QubicAIForGood2025RFP.md"
+    },
+    {
+      "epoch": 161,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 20.0,
+          "title": "No Transfer",
+          "votes": 31
+        },
+        {
+          "percentage": 80.0,
+          "title": "Yes, send 37,800,000,000 $QUBIC",
+          "votes": 124
+        }
+      ],
+      "proposalId": "08cbd1a1-56cb-5b1a-94fd-00d7a9ffd3c7",
+      "proposalIndex": 10,
+      "proposalType": "Transfer",
+      "proposerIdentity": "HDPWVFRQBPZREDVBVHYJLMLDACFDLPCLKGJOMFETCGEHMPVNTXVOVVHCNATJ",
+      "published": "2025-05-19T17:55:06Z",
+      "status": 4,
+      "title": "Awareness Paid Media Sprint Proposal",
+      "totalVotes": 155,
+      "url": "https://github.com/Qubic-Core-Services/Proposals/blob/88421dd/Awareness%20Paid%20Media%20Sprint%20Proposal.md"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

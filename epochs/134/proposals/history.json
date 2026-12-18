@@ -1,0 +1,96 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/Zgirt/QCS-Booster-Proposal",
+      "documentKey": "76131392db833d647c995991176c86025a648c273331f5eef2da43e105610f33",
+      "epoch": 134,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-a-repository-readme\",\"status\":\"404\"}",
+      "httpStatus": 404,
+      "proposalId": "41c4de2c-7106-54d6-a297-7b994a2f24f5",
+      "proposalIndex": 4,
+      "published": "2024-11-11T20:32:42Z",
+      "sha256": null,
+      "source": "onchain_backfill",
+      "sourceType": "github_repo",
+      "status": "missing",
+      "title": "QCS Booster Proposal"
+    },
+    {
+      "canonicalUrl": "https://github.com/Zgirt/QCS-Budget-Proposal",
+      "documentKey": "e63aead3e269499c41640bb038b48861a820d3266a852482087f57dfe4a69093",
+      "epoch": 134,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-a-repository-readme\",\"status\":\"404\"}",
+      "httpStatus": 404,
+      "proposalId": "cc8af7eb-4ff9-5a66-bb95-e529f45354e4",
+      "proposalIndex": 1,
+      "published": "2024-11-11T20:10:45Z",
+      "sha256": null,
+      "source": "onchain_backfill",
+      "sourceType": "github_repo",
+      "status": "missing",
+      "title": "QCS Budget Proposal"
+    }
+  ],
+  "epoch": 134,
+  "proposalCount": 2,
+  "proposals": [
+    {
+      "epoch": 134,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 0.0,
+          "title": "No",
+          "votes": 0
+        },
+        {
+          "percentage": 19.79,
+          "title": "Option 1",
+          "votes": 74
+        },
+        {
+          "percentage": 80.21,
+          "title": "Option 2",
+          "votes": 300
+        }
+      ],
+      "proposalId": "41c4de2c-7106-54d6-a297-7b994a2f24f5",
+      "proposalIndex": 4,
+      "proposalType": "GeneralOptions",
+      "proposerIdentity": "BBQLVDOUAZUDIGPTAZIXJJAZTKEANSRUYWJWFWVZGCSMSTSRDKEVBVYEUYME",
+      "published": "2024-11-11T20:32:42Z",
+      "status": 4,
+      "title": "QCS Booster Proposal",
+      "totalVotes": 374,
+      "url": "https://github.com/Zgirt/QCS-Booster-Proposal"
+    },
+    {
+      "epoch": 134,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 26.5,
+          "title": "No Transfer",
+          "votes": 93
+        },
+        {
+          "percentage": 73.5,
+          "title": "Yes, send 250,000,000,000 $QUBIC",
+          "votes": 258
+        }
+      ],
+      "proposalId": "cc8af7eb-4ff9-5a66-bb95-e529f45354e4",
+      "proposalIndex": 1,
+      "proposalType": "Transfer",
+      "proposerIdentity": "ACWNEGHPRAEPCFXNDEZDRQXLOPSCYDIFBUPRUIULSEZWHDHBFUMOLDVGNAZA",
+      "published": "2024-11-11T20:10:45Z",
+      "status": 4,
+      "title": "QCS Budget Proposal",
+      "totalVotes": 351,
+      "url": "https://github.com/Zgirt/QCS-Budget-Proposal"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

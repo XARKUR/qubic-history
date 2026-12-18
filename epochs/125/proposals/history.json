@@ -1,0 +1,51 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/qubic/proposal/blob/2e25df383dc95b937a3e0c56d11925b664770108/SmartContracts/2024-09-09-CCF.md",
+      "documentKey": "dd908b0793ebbd3fbf050c78415cdc3481fe0b701e14c9994ff3dc1759769bdc",
+      "epoch": 125,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "c674b77a-484f-5890-87f5-a67f2bebe974",
+      "proposalIndex": 0,
+      "published": "2024-09-09T17:43:35Z",
+      "sha256": "ca614ab60a2a3640e86b6548193409d35488ef6d698401a562e9cb9817757e0b",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Smart Contract - Computor Controled Fund (CCF) - 2024-09-09"
+    }
+  ],
+  "epoch": 125,
+  "proposalCount": 1,
+  "proposals": [
+    {
+      "epoch": 125,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 96.15,
+          "title": "No",
+          "votes": 524
+        },
+        {
+          "percentage": 3.85,
+          "title": "Yes",
+          "votes": 21
+        }
+      ],
+      "proposalId": "c674b77a-484f-5890-87f5-a67f2bebe974",
+      "proposalIndex": 0,
+      "proposalType": "GeneralOptions",
+      "proposerIdentity": "EQOTMBNINEBMWFTBFTHTMWWLKHNBBAUHJNHUEQKDOCRTCLQBTDCMFOFHNNPJ",
+      "published": "2024-09-09T17:43:35Z",
+      "status": 6,
+      "title": "Smart Contract - Computor Controled Fund (CCF) - 2024-09-09",
+      "totalVotes": 545,
+      "url": "https://github.com/qubic/proposal/blob/2e25df383dc95b937a3e0c56d11925b664770108/SmartContracts/2024-09-09-CCF.md"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

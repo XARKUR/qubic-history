@@ -1,0 +1,91 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/Zgirt/QCS-DecemberBudgetRequest/blob/29375a6/README.md",
+      "documentKey": "757410884cd91f15a5e4401752df4cb486dfe9cfba41ca68c104cd0420237b1a",
+      "epoch": 137,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "cd2f23ed-729e-50db-ba53-b3dfe6e42706",
+      "proposalIndex": 5,
+      "published": "2024-12-01T13:30:54Z",
+      "sha256": "17e549806a232dee6b1f14685089ee883cdc37e4334d9e1d3d346447a19329ca",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Qubic Core Services - Budget Request"
+    },
+    {
+      "canonicalUrl": "https://github.com/Zgirt/QCS-DecemberBudgetRequest/blob/29375a6/README.md",
+      "documentKey": "757410884cd91f15a5e4401752df4cb486dfe9cfba41ca68c104cd0420237b1a",
+      "epoch": 137,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "4aab1d07-878b-5092-9bf7-77bdc8bcd663",
+      "proposalIndex": 5,
+      "published": "2024-11-30T15:55:58Z",
+      "sha256": "17e549806a232dee6b1f14685089ee883cdc37e4334d9e1d3d346447a19329ca",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Qubic Core Services - Budget Request"
+    }
+  ],
+  "epoch": 137,
+  "proposalCount": 2,
+  "proposals": [
+    {
+      "epoch": 137,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 37.83,
+          "title": "No Transfer",
+          "votes": 244
+        },
+        {
+          "percentage": 62.17,
+          "title": "Yes, send 94,000,000,000 $QUBIC",
+          "votes": 401
+        }
+      ],
+      "proposalId": "cd2f23ed-729e-50db-ba53-b3dfe6e42706",
+      "proposalIndex": 5,
+      "proposalType": "Transfer",
+      "proposerIdentity": "TKJLYIPVCYBRECBJPKKIYHJYLHVBQLFPELHFBTMXXDSGLNWQAVHSRMUBJNAN",
+      "published": "2024-12-01T13:30:54Z",
+      "status": 3,
+      "title": "Qubic Core Services - Budget Request",
+      "totalVotes": 645,
+      "url": "https://github.com/Zgirt/QCS-DecemberBudgetRequest/blob/29375a6/README.md"
+    },
+    {
+      "epoch": 137,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 0.0,
+          "title": "No Transfer",
+          "votes": 0
+        },
+        {
+          "percentage": 100.0,
+          "title": "Yes, send 92,000,000,000 $QUBIC",
+          "votes": 1
+        }
+      ],
+      "proposalId": "4aab1d07-878b-5092-9bf7-77bdc8bcd663",
+      "proposalIndex": 5,
+      "proposalType": "Transfer",
+      "proposerIdentity": "TKJLYIPVCYBRECBJPKKIYHJYLHVBQLFPELHFBTMXXDSGLNWQAVHSRMUBJNAN",
+      "published": "2024-11-30T15:55:58Z",
+      "status": 5,
+      "title": "Qubic Core Services - Budget Request",
+      "totalVotes": 1,
+      "url": "https://github.com/Zgirt/QCS-DecemberBudgetRequest/blob/29375a6/README.md"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

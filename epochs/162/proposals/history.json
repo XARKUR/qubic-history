@@ -1,0 +1,91 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/DavidVivancos/QubicScience/blob/f554abd/QubicAIForGood2025RFP.md",
+      "documentKey": "2a67774259c21c8af709efd2eb7891fa6c71794bb2f6267275bef9036f83ec8a",
+      "epoch": 162,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "httpStatus": 404,
+      "proposalId": "13ed12de-273c-50ae-89e7-fdf2426a5989",
+      "proposalIndex": 9,
+      "published": "2025-05-25T20:35:28Z",
+      "sha256": null,
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "missing",
+      "title": "QubicAIForGood2025RFP"
+    },
+    {
+      "canonicalUrl": "https://github.com/TheQubicWhale/qubicproposal/blob/4a41cea/README.md",
+      "documentKey": "f3959daedd8a64e67d638ed2d6128a2213da0574fff7636e68883470072b808c",
+      "epoch": 162,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "85a99e1c-8e8f-5017-93cb-0a376d54e60f",
+      "proposalIndex": 12,
+      "published": "2025-05-21T21:52:26Z",
+      "sha256": "1917bf7922b5c2e4443fe481bd29a58d1b08758679107fcc258579f7164fc48a",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal to eliminate the future use of QEarn Smart Contract."
+    }
+  ],
+  "epoch": 162,
+  "proposalCount": 2,
+  "proposals": [
+    {
+      "epoch": 162,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 39.17,
+          "title": "No Transfer",
+          "votes": 226
+        },
+        {
+          "percentage": 60.83,
+          "title": "Yes, send 34,600,000,000 $QUBIC",
+          "votes": 351
+        }
+      ],
+      "proposalId": "13ed12de-273c-50ae-89e7-fdf2426a5989",
+      "proposalIndex": 9,
+      "proposalType": "Transfer",
+      "proposerIdentity": "RGGNEEZYXQYTYFNFTLQYZKNNFMSCTBRSNZJIQGCXKAVVELCXQQQRMAKDDGOA",
+      "published": "2025-05-25T20:35:28Z",
+      "status": 3,
+      "title": "QubicAIForGood2025RFP",
+      "totalVotes": 577,
+      "url": "https://github.com/DavidVivancos/QubicScience/blob/f554abd/QubicAIForGood2025RFP.md"
+    },
+    {
+      "epoch": 162,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 51.92,
+          "title": "No",
+          "votes": 311
+        },
+        {
+          "percentage": 48.08,
+          "title": "Yes",
+          "votes": 288
+        }
+      ],
+      "proposalId": "85a99e1c-8e8f-5017-93cb-0a376d54e60f",
+      "proposalIndex": 12,
+      "proposalType": "GeneralOptions",
+      "proposerIdentity": "CJZKHPWFNBCHFEUAXFAYMDDOBRWCDQBFWSAOPGGYVAIAWFXBXANKYPQEANMB",
+      "published": "2025-05-21T21:52:26Z",
+      "status": 6,
+      "title": "Proposal to eliminate the future use of QEarn Smart Contract.",
+      "totalVotes": 599,
+      "url": "https://github.com/TheQubicWhale/qubicproposal/blob/4a41cea/README.md"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

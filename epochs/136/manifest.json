@@ -32,19 +32,39 @@
       "status": "missing"
     },
     "proposals/ballots.jsonl": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "118427c8374e68c1d597a2357a7d0d400cc57852555b0832b0a0a9a1084f5321",
+      "sizeBytes": 446673,
+      "status": "ok"
+    },
+    "proposals/documents/0-qearn-proposal-2-2-allocate-approximately-100b-qu-from-weekly-emission-to-qearn-a482f56067.md": {
+      "sha256": "a482f5606764eee6627e17c4514e8647c9cc6b036a98a868da0aa5ccb5392bb7",
+      "sizeBytes": 3036,
+      "status": "ok"
+    },
+    "proposals/documents/1-qearn-proposal-1-2-reduce-weekly-emission-burn-rate-from-15-to-10-f44874e0f0.md": {
+      "sha256": "f44874e0f041d4f1ac1245fbfc2e443b2f9adef97a9f827520dddfe83501ae5d",
+      "sizeBytes": 1074,
+      "status": "ok"
+    },
+    "proposals/documents/5-proposal-to-include-qvault-smart-contract-b493fc16b5.md": {
+      "sha256": "b493fc16b5cd706157057f094a57ac58d5b9f3e2f559a574c0096fbc35cf3c39",
+      "sizeBytes": 27701,
+      "status": "ok"
+    },
+    "proposals/documents/manifest.json": {
+      "sha256": "8e3253341cb1b9040746a6f40a85a1e9ff91d7799e537fcdda3fbd9056c1bea2",
+      "sizeBytes": 2680,
+      "status": "ok"
     },
     "proposals/history.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "002e863c73052ec99be433581971b46712e674bce2ee883659956662fda7cef9",
+      "sizeBytes": 4849,
+      "status": "ok"
     },
     "proposals/raw.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "99ba1041ab389ce4132677b6d85bbb34945f8e034283b55fd8063c655305f753",
+      "sizeBytes": 275869,
+      "status": "ok"
     },
     "qearn/snapshot.json": {
       "sha256": null,
@@ -52,7 +72,7 @@
       "status": "missing"
     }
   },
-  "generatedAt": "2026-08-04T21:20:38Z",
+  "generatedAt": "2026-12-18T19:00:19Z",
   "schemaVersion": "qubic-history-v2",
   "status": "partial_final"
 }

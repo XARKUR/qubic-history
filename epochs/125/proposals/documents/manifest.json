@@ -1,0 +1,21 @@
+{
+  "documents": [
+    {
+      "archivePath": "0-smart-contract-computor-controled-fund-ccf-2024-09-09-ca614ab60a.md",
+      "canonicalUrl": "https://github.com/qubic/proposal/blob/2e25df383dc95b937a3e0c56d11925b664770108/SmartContracts/2024-09-09-CCF.md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "ca614ab60a2a3640e86b6548193409d35488ef6d698401a562e9cb9817757e0b",
+      "owner": "qubic",
+      "path": "SmartContracts/2024-09-09-CCF.md",
+      "proposalIndex": 0,
+      "ref": "2e25df383dc95b937a3e0c56d11925b664770108",
+      "repo": "proposal",
+      "sha256": "ca614ab60a2a3640e86b6548193409d35488ef6d698401a562e9cb9817757e0b",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Smart Contract - Computor Controled Fund (CCF) - 2024-09-09"
+    }
+  ],
+  "epoch": 125,
+  "generatedAt": "2026-12-18T19:00:19Z"
+}

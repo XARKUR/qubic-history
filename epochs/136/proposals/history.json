@@ -1,0 +1,131 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/qubic/proposal/blob/62b2698ad47e41da469f4095b56377d2c6e02e45/SmartContracts/2024-11-23-QVault.md",
+      "documentKey": "4ee2def83db89caf18622544da0a0a1d192f7c7476d1bd57a88b114922dbb7ef",
+      "epoch": 136,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "4dd15c74-89f2-5fa4-8b9f-f2a217d5f8a9",
+      "proposalIndex": 5,
+      "published": "2024-11-23T10:40:35Z",
+      "sha256": "b493fc16b5cd706157057f094a57ac58d5b9f3e2f559a574c0096fbc35cf3c39",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal to include QVault Smart Contract"
+    },
+    {
+      "canonicalUrl": "https://github.com/qubic/proposal/blob/2d5201e4d0f9e72d50fcab46a5355c3f91b23bc5/ComputorDonations/2024-11-22_QEarn_Emission_Proposal(2of2).md",
+      "documentKey": "24595266b1a90c8a6c7da8d70b8f79d8897a869cc440218975aae6a0f33cac19",
+      "epoch": 136,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "8ec5dd3f-77f9-5668-8b45-cf78d4eff24e",
+      "proposalIndex": 0,
+      "published": "2024-11-23T10:40:30Z",
+      "sha256": "a482f5606764eee6627e17c4514e8647c9cc6b036a98a868da0aa5ccb5392bb7",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "QEarn Proposal (2/2): Allocate Approximately 100B QU from Weekly Emission to QEarn"
+    },
+    {
+      "canonicalUrl": "https://github.com/qubic/proposal/blob/2d5201e4d0f9e72d50fcab46a5355c3f91b23bc5/ComputorDonations/2024-11-22_QEarn_Emission_Proposal(1of2).md",
+      "documentKey": "680118416908f6ecc1fd790d4c6739f6d421c4aed449c339f635e737e726cdf8",
+      "epoch": 136,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "7f343c3d-a7b4-5d35-9998-9a4796f47638",
+      "proposalIndex": 1,
+      "published": "2024-11-23T10:40:25Z",
+      "sha256": "f44874e0f041d4f1ac1245fbfc2e443b2f9adef97a9f827520dddfe83501ae5d",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "QEarn Proposal (1/2): Reduce Weekly Emission Burn Rate from 15% to 10%"
+    }
+  ],
+  "epoch": 136,
+  "proposalCount": 3,
+  "proposals": [
+    {
+      "epoch": 136,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 2.03,
+          "title": "No",
+          "votes": 12
+        },
+        {
+          "percentage": 97.97,
+          "title": "Yes",
+          "votes": 579
+        }
+      ],
+      "proposalId": "4dd15c74-89f2-5fa4-8b9f-f2a217d5f8a9",
+      "proposalIndex": 5,
+      "proposalType": "GeneralOptions",
+      "proposerIdentity": "BCVGNYYPXXEMKHRYQAKKBAFSFDWADEBCRRSRZRHEAFFFOFCBOGWQDIDEROHB",
+      "published": "2024-11-23T10:40:35Z",
+      "status": 3,
+      "title": "Proposal to include QVault Smart Contract",
+      "totalVotes": 591,
+      "url": "https://github.com/qubic/proposal/blob/62b2698ad47e41da469f4095b56377d2c6e02e45/SmartContracts/2024-11-23-QVault.md"
+    },
+    {
+      "epoch": 136,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 3.54,
+          "title": "No Change",
+          "votes": 19
+        },
+        {
+          "percentage": 96.46,
+          "title": "Yes, donate 12.25% revenue",
+          "votes": 517
+        }
+      ],
+      "proposalId": "8ec5dd3f-77f9-5668-8b45-cf78d4eff24e",
+      "proposalIndex": 0,
+      "proposalType": "Transfer",
+      "proposerIdentity": "EQOTMBNINEBMWFTBFTHTMWWLKHNBBAUHJNHUEQKDOCRTCLQBTDCMFOFHNNPJ",
+      "published": "2024-11-23T10:40:30Z",
+      "status": 3,
+      "title": "QEarn Proposal (2/2): Allocate Approximately 100B QU from Weekly Emission to QEarn",
+      "totalVotes": 536,
+      "url": "https://github.com/qubic/proposal/blob/2d5201e4d0f9e72d50fcab46a5355c3f91b23bc5/ComputorDonations/2024-11-22_QEarn_Emission_Proposal(2of2).md"
+    },
+    {
+      "epoch": 136,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 3.17,
+          "title": "No Change",
+          "votes": 18
+        },
+        {
+          "percentage": 96.83,
+          "title": "Yes, donate 10% revenue",
+          "votes": 549
+        }
+      ],
+      "proposalId": "7f343c3d-a7b4-5d35-9998-9a4796f47638",
+      "proposalIndex": 1,
+      "proposalType": "Transfer",
+      "proposerIdentity": "ZFPYXZJQZJXQFHRGOHZWETHBGHYAEPSKHPGUBNDZIAUESPQDBXOLKTBDHDRG",
+      "published": "2024-11-23T10:40:25Z",
+      "status": 3,
+      "title": "QEarn Proposal (1/2): Reduce Weekly Emission Burn Rate from 15% to 10%",
+      "totalVotes": 567,
+      "url": "https://github.com/qubic/proposal/blob/2d5201e4d0f9e72d50fcab46a5355c3f91b23bc5/ComputorDonations/2024-11-22_QEarn_Emission_Proposal(1of2).md"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

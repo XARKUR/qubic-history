@@ -1,0 +1,21 @@
+{
+  "documents": [
+    {
+      "archivePath": "0-proposal-to-fund-the-development-of-qvault-smart-contract-with-5-5-billion-qubic-e59849d038.md",
+      "canonicalUrl": "https://github.com/qubic/proposal/blob/290f9e7d9f6a39d0245d108101e1e062638e5c1f/CCF-Funding-Requests/2024-10-13-qvault-smart-contract.md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "e59849d03831a8a600c30a7ad6bbc4ab36d539c1518a979d0b1c3894bc822492",
+      "owner": "qubic",
+      "path": "CCF-Funding-Requests/2024-10-13-qvault-smart-contract.md",
+      "proposalIndex": 0,
+      "ref": "290f9e7d9f6a39d0245d108101e1e062638e5c1f",
+      "repo": "proposal",
+      "sha256": "e59849d03831a8a600c30a7ad6bbc4ab36d539c1518a979d0b1c3894bc822492",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal to Fund the Development of QVAULT Smart Contract with 5.5 Billion $QUBIC"
+    }
+  ],
+  "epoch": 131,
+  "generatedAt": "2026-12-18T19:00:19Z"
+}

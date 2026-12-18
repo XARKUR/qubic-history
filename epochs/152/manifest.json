@@ -17,19 +17,34 @@
       "status": "missing"
     },
     "proposals/ballots.jsonl": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "8f1f1f9ba8c2fcddbd6d23d3a76cb05dd5e307fce51b4593cdeba86e999f10bc",
+      "sizeBytes": 253925,
+      "status": "ok"
+    },
+    "proposals/documents/5-qubic-core-services-budget-proposal-aa8559ae73.md": {
+      "sha256": "aa8559ae73df40fd16191d00eaf1f12d28a2589ae8f21eb16f336ce053833c55",
+      "sizeBytes": 14841,
+      "status": "ok"
+    },
+    "proposals/documents/6-proposal-to-include-qbay-smart-contract-1e9ef0efa6.md": {
+      "sha256": "1e9ef0efa6446c7adf73860d6e01662a2536de8fb8239e354bb853fde27ed2bb",
+      "sizeBytes": 84368,
+      "status": "ok"
+    },
+    "proposals/documents/manifest.json": {
+      "sha256": "471ff445fe6be5fa68aab0127942c2f7419bad9095269dcc7f21ae1aee85491f",
+      "sizeBytes": 1488,
+      "status": "ok"
     },
     "proposals/history.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "62532349cedd758e93070bcbf64f4b02b494c801828282e49893e2aeed3de8cf",
+      "sizeBytes": 3071,
+      "status": "ok"
     },
     "proposals/raw.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "1275dd3c637f988b8f90bc80ba8317e4000d53ce2a35a5aa06dc39f63b869329",
+      "sizeBytes": 173821,
+      "status": "ok"
     },
     "qearn/snapshot.json": {
       "sha256": "248407c8818641f734a9a9ec6b8d5730b03c9e6543d89cad553928838d0471b5",
@@ -37,7 +52,7 @@
       "status": "ok"
     }
   },
-  "generatedAt": "2026-08-04T20:12:03Z",
+  "generatedAt": "2026-12-18T19:00:19Z",
   "schemaVersion": "qubic-history-v2",
   "status": "partial_final"
 }

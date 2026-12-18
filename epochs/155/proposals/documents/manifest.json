@@ -1,0 +1,36 @@
+{
+  "documents": [
+    {
+      "archivePath": null,
+      "canonicalUrl": "https://github.com/Palicube/Quorum-Proposal-to-Require-Doxxed-Members-for-Qubic-Community-Board/blob/main/README.md",
+      "contentType": "application/json; charset=utf-8",
+      "expectedSha256": null,
+      "owner": "Palicube",
+      "path": "README.md",
+      "proposalIndex": null,
+      "ref": "main",
+      "repo": "Quorum-Proposal-to-Require-Doxxed-Members-for-Qubic-Community-Board",
+      "sha256": null,
+      "sourceType": "github_blob",
+      "status": "missing",
+      "title": "Quorum Proposal to Require Doxxed Members for Qubic Community Board"
+    },
+    {
+      "archivePath": null,
+      "canonicalUrl": "https://github.com/Palicube/Proposal-to-Restrict-Qubic-Community-Board-Membership-to-Valis-Tockchain-Affiliated-Individuals/blob/main/README.md",
+      "contentType": "application/json; charset=utf-8",
+      "expectedSha256": null,
+      "owner": "Palicube",
+      "path": "README.md",
+      "proposalIndex": null,
+      "ref": "main",
+      "repo": "Proposal-to-Restrict-Qubic-Community-Board-Membership-to-Valis-Tockchain-Affiliated-Individuals",
+      "sha256": null,
+      "sourceType": "github_blob",
+      "status": "missing",
+      "title": "Proposal to Restrict Qubic Community Board Membership to Valis Tockchain Affiliated Individuals"
+    }
+  ],
+  "epoch": 155,
+  "generatedAt": "2026-12-18T19:00:19Z"
+}

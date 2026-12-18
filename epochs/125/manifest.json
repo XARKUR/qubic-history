@@ -1,0 +1,53 @@
+{
+  "epoch": 125,
+  "files": {
+    "mining/hashrate.json": {
+      "sha256": null,
+      "sizeBytes": 0,
+      "status": "missing"
+    },
+    "mining/snapshot.json": {
+      "sha256": null,
+      "sizeBytes": 0,
+      "status": "missing"
+    },
+    "price/market.json": {
+      "sha256": null,
+      "sizeBytes": 0,
+      "status": "missing"
+    },
+    "proposals/ballots.jsonl": {
+      "sha256": "08e2adc4d1101e7c16066b9715ca583099cb333369589deb5474076871f9698d",
+      "sizeBytes": 141155,
+      "status": "ok"
+    },
+    "proposals/documents/0-smart-contract-computor-controled-fund-ccf-2024-09-09-ca614ab60a.md": {
+      "sha256": "ca614ab60a2a3640e86b6548193409d35488ef6d698401a562e9cb9817757e0b",
+      "sizeBytes": 10292,
+      "status": "ok"
+    },
+    "proposals/documents/manifest.json": {
+      "sha256": "47e0d3d469facb51dbed64f90e8861113eec87bdecad2c9a980a9526de815d4a",
+      "sizeBytes": 892,
+      "status": "ok"
+    },
+    "proposals/history.json": {
+      "sha256": "59ee27cd48a1635ae5b92428486e20c700ef9282ad99f85388c2b3e2debd2ae5",
+      "sizeBytes": 1682,
+      "status": "ok"
+    },
+    "proposals/raw.json": {
+      "sha256": "79629ede6b42f6a6fdb061d2dba3eb504296f8420e562c41d1b9988b12533ac2",
+      "sizeBytes": 88772,
+      "status": "ok"
+    },
+    "qearn/snapshot.json": {
+      "sha256": null,
+      "sizeBytes": 0,
+      "status": "missing"
+    }
+  },
+  "generatedAt": "2026-12-18T19:00:19Z",
+  "schemaVersion": "qubic-history-v2",
+  "status": "partial_final"
+}

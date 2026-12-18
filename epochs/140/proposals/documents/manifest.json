@@ -1,0 +1,21 @@
+{
+  "documents": [
+    {
+      "archivePath": "5-qubic-association-funding-proposal-30748fdca2.md",
+      "canonicalUrl": "https://github.com/Zgirt/AssociationProposal/blob/ee62625/README.md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "30748fdca207291b3888344c9999d991a6bdb5519122e1ee27877fbcc4426ca0",
+      "owner": "Zgirt",
+      "path": "README.md",
+      "proposalIndex": 5,
+      "ref": "ee62625",
+      "repo": "AssociationProposal",
+      "sha256": "30748fdca207291b3888344c9999d991a6bdb5519122e1ee27877fbcc4426ca0",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Qubic Association Funding Proposal"
+    }
+  ],
+  "epoch": 140,
+  "generatedAt": "2026-12-18T19:00:19Z"
+}

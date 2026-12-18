@@ -1,0 +1,51 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/qubic/proposal/blob/4c9ed807d7988939d9561288c01b02f1c7b4fc4c/CCF-Funding-Requests/2024-10-23-ledger-wallet-integration.md",
+      "documentKey": "5e1416462c22f5226237db2762bb4f90d660e31c714a71e138161f41e7f82322",
+      "epoch": 132,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "05710ab9-dac8-5063-9a53-5ef4fd6773ed",
+      "proposalIndex": 0,
+      "published": "2024-10-24T13:00:28Z",
+      "sha256": "8d2839fc843e35c979ab05d0b519bb94d38e8e0b59e5f0cc7dd9fcf7df37cd91",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal to Fund the Development of a Wallet App for The Ledger Hardware Wallet"
+    }
+  ],
+  "epoch": 132,
+  "proposalCount": 1,
+  "proposals": [
+    {
+      "epoch": 132,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 31.19,
+          "title": "No Transfer",
+          "votes": 63
+        },
+        {
+          "percentage": 68.81,
+          "title": "Yes, send 44,000,000,000 $QUBIC",
+          "votes": 139
+        }
+      ],
+      "proposalId": "05710ab9-dac8-5063-9a53-5ef4fd6773ed",
+      "proposalIndex": 0,
+      "proposalType": "Transfer",
+      "proposerIdentity": "VGIWRRNVVRRXSEASPENCIMVNANPCFHAASZVPBIEFLCRYHWSZYSGXHNSBYPVN",
+      "published": "2024-10-24T13:00:28Z",
+      "status": 4,
+      "title": "Proposal to Fund the Development of a Wallet App for The Ledger Hardware Wallet",
+      "totalVotes": 202,
+      "url": "https://github.com/qubic/proposal/blob/4c9ed807d7988939d9561288c01b02f1c7b4fc4c/CCF-Funding-Requests/2024-10-23-ledger-wallet-integration.md"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

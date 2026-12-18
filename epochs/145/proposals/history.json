@@ -1,0 +1,91 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/Zgirt/QCS-Budget-Q12025/blob/a3446e0/README.md",
+      "documentKey": "38c03468878204b16712c0976cee153a0ef2abfc6068c7086c57a8d2b35fcc30",
+      "epoch": 145,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "51678042-2247-5ad5-8187-98c9530cdd91",
+      "proposalIndex": 5,
+      "published": "2025-01-26T16:53:43Z",
+      "sha256": "99dc0b9bbc9332fb0c313e1f895381c491d02cca67b199c267882d4c2905f600",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Qubic Core Services - Budget Proposal"
+    },
+    {
+      "canonicalUrl": "https://github.com/Wolf833/QVAULT-V2",
+      "documentKey": "e873df0745d579cc3b260d1e2c26cfcabfcd18b2b380fbc05bbc5fd350df56ad",
+      "epoch": 145,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-a-repository-readme\",\"status\":\"404\"}",
+      "httpStatus": 404,
+      "proposalId": "6d693f45-a297-5804-bfda-25443a8070a8",
+      "proposalIndex": 6,
+      "published": "2025-01-25T17:13:59Z",
+      "sha256": null,
+      "source": "onchain_backfill",
+      "sourceType": "github_repo",
+      "status": "missing",
+      "title": "QVAULT V2"
+    }
+  ],
+  "epoch": 145,
+  "proposalCount": 2,
+  "proposals": [
+    {
+      "epoch": 145,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 35.33,
+          "title": "No Transfer",
+          "votes": 201
+        },
+        {
+          "percentage": 64.67,
+          "title": "Yes, send 276,000,000,000 $QUBIC",
+          "votes": 368
+        }
+      ],
+      "proposalId": "51678042-2247-5ad5-8187-98c9530cdd91",
+      "proposalIndex": 5,
+      "proposalType": "Transfer",
+      "proposerIdentity": "TKJLYIPVCYBRECBJPKKIYHJYLHVBQLFPELHFBTMXXDSGLNWQAVHSRMUBJNAN",
+      "published": "2025-01-26T16:53:43Z",
+      "status": 3,
+      "title": "Qubic Core Services - Budget Proposal",
+      "totalVotes": 569,
+      "url": "https://github.com/Zgirt/QCS-Budget-Q12025/blob/a3446e0/README.md"
+    },
+    {
+      "epoch": 145,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 58.19,
+          "title": "No Transfer",
+          "votes": 327
+        },
+        {
+          "percentage": 41.81,
+          "title": "Yes, send 12,500,000,000 $QUBIC",
+          "votes": 235
+        }
+      ],
+      "proposalId": "6d693f45-a297-5804-bfda-25443a8070a8",
+      "proposalIndex": 6,
+      "proposalType": "Transfer",
+      "proposerIdentity": "WEVWZOHASCHODGRVRFKZCGUDGHEDWCAZIZXWBUHZEAMNVHKZPOIZKUEHNQSJ",
+      "published": "2025-01-25T17:13:59Z",
+      "status": 6,
+      "title": "QVAULT V2",
+      "totalVotes": 562,
+      "url": "https://github.com/Wolf833/QVAULT-V2"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

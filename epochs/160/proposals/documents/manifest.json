@@ -1,0 +1,21 @@
+{
+  "documents": [
+    {
+      "archivePath": "11-proposal-to-fund-the-formation-and-activites-of-qds-qubic-development-services-18f7644aae.md",
+      "canonicalUrl": "https://github.com/qubic/proposal/tree/main/CCF-Funding-Requests/QDS/2025-04-26-qds-group.md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "18f7644aae751459153daa160880079bc6b5eaab665c1940bdaa8816ed5b58de",
+      "owner": "qubic",
+      "path": "CCF-Funding-Requests/QDS/2025-04-26-qds-group.md",
+      "proposalIndex": 11,
+      "ref": "main",
+      "repo": "proposal",
+      "sha256": "18f7644aae751459153daa160880079bc6b5eaab665c1940bdaa8816ed5b58de",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal to Fund the Formation and activites of QDS (Qubic Development Services)"
+    }
+  ],
+  "epoch": 160,
+  "generatedAt": "2026-12-18T19:00:19Z"
+}

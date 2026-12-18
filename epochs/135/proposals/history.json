@@ -1,0 +1,216 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/Zgirt/QCS-Booster-Proposal2/blob/f424fb2/README.md",
+      "documentKey": "d76b1d3dbfb5f2dedf326d84d014b8140e23669c5d4e222a8c23ca9637ea4cb0",
+      "epoch": 135,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "9b8b2683-af02-5036-85d1-8b79cc186e23",
+      "proposalIndex": 4,
+      "published": "2024-11-14T19:17:50Z",
+      "sha256": "d413c8bf69c49c3a4f4a1360cb429813f3f8f83fbb235b39667e076f4a47cbe7",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Marketing Booster Fund Proposal - KOL Booster"
+    },
+    {
+      "canonicalUrl": "https://github.com/Zgirt/QCS-Booster-Proposal1/blob/3d31474/README.md",
+      "documentKey": "1345a55181d473bc106076a2a6f4043ed8561c1ef3bd9667988af734ed6571ea",
+      "epoch": 135,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "5582fb5e-0795-573c-b665-28236c54a73c",
+      "proposalIndex": 3,
+      "published": "2024-11-14T19:14:33Z",
+      "sha256": "8231935ac1b2507199702bd0e041a701a537cbc52407ef1f6084f6ce86dcdbb5",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Marketing Booster Fund Proposal - PR Booster"
+    },
+    {
+      "canonicalUrl": "https://github.com/Zgirt/QCS-Revised-Budget/blob/d26d24e/README.md",
+      "documentKey": "d9be41c7d3a40b3eb6804679902835f69585da37c2acd042850a0e981f150cf7",
+      "epoch": 135,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "294f3ecc-3e33-5cc3-843d-ef620953bd2f",
+      "proposalIndex": 2,
+      "published": "2024-11-14T19:11:17Z",
+      "sha256": "361bc497d1a31d4b6f8c539edecabdad416544d357e8d633370ad1dd42184974",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Qubic Core Services - Base Budget Proposal"
+    },
+    {
+      "canonicalUrl": "https://github.com/qubic/proposal/blob/b4de3432f4ee6c9b77b0b551badbd8debefcfaeb/CCF-Funding-Requests/2024-11-14-tech-funding.md",
+      "documentKey": "5de433b0f211bad39e834b54c349ac885e3d016d92edb9cb3b85fed51004c417",
+      "epoch": 135,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "a3d90f95-a011-5ddb-b32b-241052fa24cc",
+      "proposalIndex": 0,
+      "published": "2024-11-14T16:19:39Z",
+      "sha256": "61b009c2a1cab86e641d65e236fdb3ff3ba0120aa691dbcdc769b4727049da27",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal to Fund the Development of the Qubic Core"
+    },
+    {
+      "canonicalUrl": "https://github.com/qubic/proposal/blob/c7c67506f9afa9112284f126ef8615240829006f/SmartContracts/2024-11-14-QEarn.md",
+      "documentKey": "8651b58cc3a67eed985fd845af3af0ead21dbdeb96369dc1297aa1a830ab5d94",
+      "epoch": 135,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "4d78ab44-2558-5c97-adf7-ba4f046dec49",
+      "proposalIndex": 0,
+      "published": "2024-11-14T15:53:00Z",
+      "sha256": "f21ba478e72cd1731fceb98437d5fe993a6c60c482f6a3d6fd93bdf9a20e3fba",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal to include QEarn Smart Contract"
+    }
+  ],
+  "epoch": 135,
+  "proposalCount": 5,
+  "proposals": [
+    {
+      "epoch": 135,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 63.5,
+          "title": "No Transfer",
+          "votes": 374
+        },
+        {
+          "percentage": 36.5,
+          "title": "Yes, send 25,000,000,000 $QUBIC",
+          "votes": 215
+        }
+      ],
+      "proposalId": "9b8b2683-af02-5036-85d1-8b79cc186e23",
+      "proposalIndex": 4,
+      "proposalType": "Transfer",
+      "proposerIdentity": "UFKEDQHDBSBMSCMABBWBPJYNAHGBTGUMFXNVDHPALBVRVATVTGFEHTCCUGAA",
+      "published": "2024-11-14T19:17:50Z",
+      "status": 6,
+      "title": "Marketing Booster Fund Proposal - KOL Booster",
+      "totalVotes": 589,
+      "url": "https://github.com/Zgirt/QCS-Booster-Proposal2/blob/f424fb2/README.md"
+    },
+    {
+      "epoch": 135,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 63.17,
+          "title": "No Transfer",
+          "votes": 367
+        },
+        {
+          "percentage": 36.83,
+          "title": "Yes, send 25,000,000,000 $QUBIC",
+          "votes": 214
+        }
+      ],
+      "proposalId": "5582fb5e-0795-573c-b665-28236c54a73c",
+      "proposalIndex": 3,
+      "proposalType": "Transfer",
+      "proposerIdentity": "HJVZKBEWSHXBIHOMRIWOEXCALBXBYZXFYJHGDNTTACCZWUAUVQWEKJDDYOOH",
+      "published": "2024-11-14T19:14:33Z",
+      "status": 6,
+      "title": "Marketing Booster Fund Proposal - PR Booster",
+      "totalVotes": 581,
+      "url": "https://github.com/Zgirt/QCS-Booster-Proposal1/blob/3d31474/README.md"
+    },
+    {
+      "epoch": 135,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 24.2,
+          "title": "No Transfer",
+          "votes": 128
+        },
+        {
+          "percentage": 75.8,
+          "title": "Yes, send 172,700,000,000 $QUBIC",
+          "votes": 401
+        }
+      ],
+      "proposalId": "294f3ecc-3e33-5cc3-843d-ef620953bd2f",
+      "proposalIndex": 2,
+      "proposalType": "Transfer",
+      "proposerIdentity": "TTVGKPIMQTGWDFRNQPAZWJDDHGADFXLPASJGQYIPTDVVVBYMBWGXLHNFRVRD",
+      "published": "2024-11-14T19:11:17Z",
+      "status": 3,
+      "title": "Qubic Core Services - Base Budget Proposal",
+      "totalVotes": 529,
+      "url": "https://github.com/Zgirt/QCS-Revised-Budget/blob/d26d24e/README.md"
+    },
+    {
+      "epoch": 135,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 14.21,
+          "title": "No Transfer",
+          "votes": 76
+        },
+        {
+          "percentage": 85.79,
+          "title": "Yes, send 180,000,000,000 $QUBIC",
+          "votes": 459
+        }
+      ],
+      "proposalId": "a3d90f95-a011-5ddb-b32b-241052fa24cc",
+      "proposalIndex": 0,
+      "proposalType": "Transfer",
+      "proposerIdentity": "VGIWRRNVVRRXSEASPENCIMVNANPCFHAASZVPBIEFLCRYHWSZYSGXHNSBYPVN",
+      "published": "2024-11-14T16:19:39Z",
+      "status": 3,
+      "title": "Proposal to Fund the Development of the Qubic Core",
+      "totalVotes": 535,
+      "url": "https://github.com/qubic/proposal/blob/b4de3432f4ee6c9b77b0b551badbd8debefcfaeb/CCF-Funding-Requests/2024-11-14-tech-funding.md"
+    },
+    {
+      "epoch": 135,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 0.87,
+          "title": "No",
+          "votes": 5
+        },
+        {
+          "percentage": 99.13,
+          "title": "Yes",
+          "votes": 570
+        },
+        {
+          "percentage": 0.0,
+          "title": "Abstain",
+          "votes": 0
+        }
+      ],
+      "proposalId": "4d78ab44-2558-5c97-adf7-ba4f046dec49",
+      "proposalIndex": 0,
+      "proposalType": "GeneralOptions",
+      "proposerIdentity": "EQOTMBNINEBMWFTBFTHTMWWLKHNBBAUHJNHUEQKDOCRTCLQBTDCMFOFHNNPJ",
+      "published": "2024-11-14T15:53:00Z",
+      "status": 3,
+      "title": "Proposal to include QEarn Smart Contract",
+      "totalVotes": 575,
+      "url": "https://github.com/qubic/proposal/blob/c7c67506f9afa9112284f126ef8615240829006f/SmartContracts/2024-11-14-QEarn.md"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

@@ -17,19 +17,34 @@
       "status": "missing"
     },
     "proposals/ballots.jsonl": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "aa6627606dcedb29ffce793c8ca4bd21a23799b2d7815c48afdeaab7c6b2d8d3",
+      "sizeBytes": 246818,
+      "status": "ok"
+    },
+    "proposals/documents/10-qubic-marketing-plan-22f681c0b1.md": {
+      "sha256": "22f681c0b157f4d164fbd5d9059361fb3623647d754bb736e1ef749cd16dac15",
+      "sizeBytes": 4879,
+      "status": "ok"
+    },
+    "proposals/documents/2-vote-1-april-marketing-ccf-proposal-51-k-164870d136.md": {
+      "sha256": "164870d136855e4569b577cc5f09df1505e553ccaaad11a8298c4359b5e889ef",
+      "sizeBytes": 1291,
+      "status": "ok"
+    },
+    "proposals/documents/manifest.json": {
+      "sha256": "d2eba3fee38980e742cce7ab79a9f28f6dd4b0312fd0b2fb777d538d775cd48d",
+      "sizeBytes": 1593,
+      "status": "ok"
     },
     "proposals/history.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "0d30aaee44858b762b785f5febc59d860d8ca5da4962d0dba03d2bf761754875",
+      "sizeBytes": 3129,
+      "status": "ok"
     },
     "proposals/raw.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "157f86e9781a3b68457ebd99b462972cc5013ecee1964aab3b23f5ebe6a268db",
+      "sizeBytes": 171719,
+      "status": "ok"
     },
     "qearn/snapshot.json": {
       "sha256": "ac9b564eff04e7fd7772ddc88e74bc3ee3cbd15329515e41e3709decce56cc8d",
@@ -37,7 +52,7 @@
       "status": "ok"
     }
   },
-  "generatedAt": "2026-08-04T20:12:31Z",
+  "generatedAt": "2026-12-18T19:00:19Z",
   "schemaVersion": "qubic-history-v2",
   "status": "partial_final"
 }

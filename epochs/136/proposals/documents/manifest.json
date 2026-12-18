@@ -1,0 +1,51 @@
+{
+  "documents": [
+    {
+      "archivePath": "5-proposal-to-include-qvault-smart-contract-b493fc16b5.md",
+      "canonicalUrl": "https://github.com/qubic/proposal/blob/62b2698ad47e41da469f4095b56377d2c6e02e45/SmartContracts/2024-11-23-QVault.md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "b493fc16b5cd706157057f094a57ac58d5b9f3e2f559a574c0096fbc35cf3c39",
+      "owner": "qubic",
+      "path": "SmartContracts/2024-11-23-QVault.md",
+      "proposalIndex": 5,
+      "ref": "62b2698ad47e41da469f4095b56377d2c6e02e45",
+      "repo": "proposal",
+      "sha256": "b493fc16b5cd706157057f094a57ac58d5b9f3e2f559a574c0096fbc35cf3c39",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal to include QVault Smart Contract"
+    },
+    {
+      "archivePath": "0-qearn-proposal-2-2-allocate-approximately-100b-qu-from-weekly-emission-to-qearn-a482f56067.md",
+      "canonicalUrl": "https://github.com/qubic/proposal/blob/2d5201e4d0f9e72d50fcab46a5355c3f91b23bc5/ComputorDonations/2024-11-22_QEarn_Emission_Proposal(2of2).md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "a482f5606764eee6627e17c4514e8647c9cc6b036a98a868da0aa5ccb5392bb7",
+      "owner": "qubic",
+      "path": "ComputorDonations/2024-11-22_QEarn_Emission_Proposal(2of2).md",
+      "proposalIndex": 0,
+      "ref": "2d5201e4d0f9e72d50fcab46a5355c3f91b23bc5",
+      "repo": "proposal",
+      "sha256": "a482f5606764eee6627e17c4514e8647c9cc6b036a98a868da0aa5ccb5392bb7",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "QEarn Proposal (2/2): Allocate Approximately 100B QU from Weekly Emission to QEarn"
+    },
+    {
+      "archivePath": "1-qearn-proposal-1-2-reduce-weekly-emission-burn-rate-from-15-to-10-f44874e0f0.md",
+      "canonicalUrl": "https://github.com/qubic/proposal/blob/2d5201e4d0f9e72d50fcab46a5355c3f91b23bc5/ComputorDonations/2024-11-22_QEarn_Emission_Proposal(1of2).md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "f44874e0f041d4f1ac1245fbfc2e443b2f9adef97a9f827520dddfe83501ae5d",
+      "owner": "qubic",
+      "path": "ComputorDonations/2024-11-22_QEarn_Emission_Proposal(1of2).md",
+      "proposalIndex": 1,
+      "ref": "2d5201e4d0f9e72d50fcab46a5355c3f91b23bc5",
+      "repo": "proposal",
+      "sha256": "f44874e0f041d4f1ac1245fbfc2e443b2f9adef97a9f827520dddfe83501ae5d",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "QEarn Proposal (1/2): Reduce Weekly Emission Burn Rate from 15% to 10%"
+    }
+  ],
+  "epoch": 136,
+  "generatedAt": "2026-12-18T19:00:19Z"
+}

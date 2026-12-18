@@ -1,0 +1,48 @@
+{
+  "epoch": 134,
+  "files": {
+    "mining/hashrate.json": {
+      "sha256": null,
+      "sizeBytes": 0,
+      "status": "missing"
+    },
+    "mining/snapshot.json": {
+      "sha256": null,
+      "sizeBytes": 0,
+      "status": "missing"
+    },
+    "price/market.json": {
+      "sha256": null,
+      "sizeBytes": 0,
+      "status": "missing"
+    },
+    "proposals/ballots.jsonl": {
+      "sha256": "681cceecb341571fd5eecf6abfa432699d35353f45656ca3f1316a4b6fd98c76",
+      "sizeBytes": 159149,
+      "status": "ok"
+    },
+    "proposals/documents/manifest.json": {
+      "sha256": "4e9a55e23288d0c503ab10502544e8780842eaf0619dc2c065e18210bc3b0933",
+      "sizeBytes": 983,
+      "status": "ok"
+    },
+    "proposals/history.json": {
+      "sha256": "48782faa2424f6c9d042f0cb60a3206f94a97fae27faa47ea39d0020743ade7c",
+      "sizeBytes": 3033,
+      "status": "ok"
+    },
+    "proposals/raw.json": {
+      "sha256": "2313ba07851b573d3c9a35e5e2f5c39d6ef38324dd249d4bcfaf144da3feafb3",
+      "sizeBytes": 118666,
+      "status": "ok"
+    },
+    "qearn/snapshot.json": {
+      "sha256": null,
+      "sizeBytes": 0,
+      "status": "missing"
+    }
+  },
+  "generatedAt": "2026-12-18T19:00:19Z",
+  "schemaVersion": "qubic-history-v2",
+  "status": "partial_final"
+}

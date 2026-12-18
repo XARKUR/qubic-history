@@ -17,19 +17,29 @@
       "status": "missing"
     },
     "proposals/ballots.jsonl": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "52b4566f815ebb59f3017d116c65a64413e0cde234749cb1e6aa7f2ec4420fe7",
+      "sizeBytes": 154550,
+      "status": "ok"
+    },
+    "proposals/documents/11-proposal-to-fund-the-formation-and-activites-of-qds-qubic-development-services-18f7644aae.md": {
+      "sha256": "18f7644aae751459153daa160880079bc6b5eaab665c1940bdaa8816ed5b58de",
+      "sizeBytes": 16679,
+      "status": "ok"
+    },
+    "proposals/documents/manifest.json": {
+      "sha256": "196ad2600717220e8aabd5e12875ab2dcf5149c5f3dfeaa1393bdeb09c47fa5b",
+      "sizeBytes": 900,
+      "status": "ok"
     },
     "proposals/history.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "f045deb35497fb98e591a831e50944036018a7bc035d814d715a7fbf66f18e36",
+      "sizeBytes": 1720,
+      "status": "ok"
     },
     "proposals/raw.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "385717df0d17c0861b1c456002f59dfd1614db47344a0fef70ed23e6225d8027",
+      "sizeBytes": 89611,
+      "status": "ok"
     },
     "qearn/snapshot.json": {
       "sha256": "5c63970bad7fbbefe3b4aa011aed42d2ec5d0338b42ac7eac15c2ef95448dd7c",
@@ -37,7 +47,7 @@
       "status": "ok"
     }
   },
-  "generatedAt": "2026-08-04T20:12:49Z",
+  "generatedAt": "2026-12-18T19:00:19Z",
   "schemaVersion": "qubic-history-v2",
   "status": "partial_final"
 }

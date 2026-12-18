@@ -1,0 +1,96 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/qubic/proposal/blob/e305392/SmartContracts/2025-03-11-Qbay.md",
+      "documentKey": "32a505ee2ec47e2dcd0239f8bd0679416053da93e09818769879aea23252245c",
+      "epoch": 152,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "abb82e13-3d86-5d16-8d94-ac6f7d3a3f86",
+      "proposalIndex": 6,
+      "published": "2025-03-15T14:08:04Z",
+      "sha256": "1e9ef0efa6446c7adf73860d6e01662a2536de8fb8239e354bb853fde27ed2bb",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal to include Qbay Smart Contract"
+    },
+    {
+      "canonicalUrl": "https://github.com/Zgirt/QCS-Budget-Proposal-April/blob/177da9d/README.md",
+      "documentKey": "c3e6a33bad531f0fe508f9aa93dc073aa89ec969be7fe0448a1f91da3605ad33",
+      "epoch": 152,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "997d4e54-6344-59bc-bb26-4466e9bdfb3b",
+      "proposalIndex": 5,
+      "published": "2025-03-15T12:53:29Z",
+      "sha256": "aa8559ae73df40fd16191d00eaf1f12d28a2589ae8f21eb16f336ce053833c55",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Qubic Core Services - Budget Proposal"
+    }
+  ],
+  "epoch": 152,
+  "proposalCount": 2,
+  "proposals": [
+    {
+      "epoch": 152,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 0.19,
+          "title": "No",
+          "votes": 1
+        },
+        {
+          "percentage": 99.81,
+          "title": "Yes",
+          "votes": 522
+        },
+        {
+          "percentage": 0.0,
+          "title": "Abstain",
+          "votes": 0
+        }
+      ],
+      "proposalId": "abb82e13-3d86-5d16-8d94-ac6f7d3a3f86",
+      "proposalIndex": 6,
+      "proposalType": "GeneralOptions",
+      "proposerIdentity": "PTXKGDSPQNDTBFRNLTRPKVZAEEMCWFBUBSMDYKMYSBYMYHJWLHURNIFFZSPF",
+      "published": "2025-03-15T14:08:04Z",
+      "status": 3,
+      "title": "Proposal to include Qbay Smart Contract",
+      "totalVotes": 523,
+      "url": "https://github.com/qubic/proposal/blob/e305392/SmartContracts/2025-03-11-Qbay.md"
+    },
+    {
+      "epoch": 152,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 81.8,
+          "title": "No Transfer",
+          "votes": 445
+        },
+        {
+          "percentage": 18.2,
+          "title": "Yes, send 247,780,000,000 $QUBIC",
+          "votes": 99
+        }
+      ],
+      "proposalId": "997d4e54-6344-59bc-bb26-4466e9bdfb3b",
+      "proposalIndex": 5,
+      "proposalType": "Transfer",
+      "proposerIdentity": "TKJLYIPVCYBRECBJPKKIYHJYLHVBQLFPELHFBTMXXDSGLNWQAVHSRMUBJNAN",
+      "published": "2025-03-15T12:53:29Z",
+      "status": 6,
+      "title": "Qubic Core Services - Budget Proposal",
+      "totalVotes": 544,
+      "url": "https://github.com/Zgirt/QCS-Budget-Proposal-April/blob/177da9d/README.md"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

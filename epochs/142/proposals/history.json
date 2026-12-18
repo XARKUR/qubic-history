@@ -1,0 +1,51 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/Zgirt/KOL-Partnership-Proposal/blob/3672827/README.md",
+      "documentKey": "8fb17c2ef7d8180d53758ab41675f303bbd0a36108d7bee54748cbb9aa090c9d",
+      "epoch": 142,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "e56fe9dc-d64a-5be0-b9e4-55bd62c67e16",
+      "proposalIndex": 5,
+      "published": "2025-01-05T08:19:03Z",
+      "sha256": "472d7bb55dc60b5ef464b4ba3e83290018bc4bdc0fb72d21a7c3b230711bf85c",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal: KOL Partnership for Qubic Marketing Campaign"
+    }
+  ],
+  "epoch": 142,
+  "proposalCount": 1,
+  "proposals": [
+    {
+      "epoch": 142,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 40.0,
+          "title": "No Transfer",
+          "votes": 224
+        },
+        {
+          "percentage": 60.0,
+          "title": "Yes, send 150,000,000,000 $QUBIC",
+          "votes": 336
+        }
+      ],
+      "proposalId": "e56fe9dc-d64a-5be0-b9e4-55bd62c67e16",
+      "proposalIndex": 5,
+      "proposalType": "Transfer",
+      "proposerIdentity": "TKJLYIPVCYBRECBJPKKIYHJYLHVBQLFPELHFBTMXXDSGLNWQAVHSRMUBJNAN",
+      "published": "2025-01-05T08:19:03Z",
+      "status": 3,
+      "title": "Proposal: KOL Partnership for Qubic Marketing Campaign",
+      "totalVotes": 560,
+      "url": "https://github.com/Zgirt/KOL-Partnership-Proposal/blob/3672827/README.md"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

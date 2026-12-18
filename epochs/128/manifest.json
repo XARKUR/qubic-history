@@ -1,0 +1,58 @@
+{
+  "epoch": 128,
+  "files": {
+    "mining/hashrate.json": {
+      "sha256": null,
+      "sizeBytes": 0,
+      "status": "missing"
+    },
+    "mining/snapshot.json": {
+      "sha256": null,
+      "sizeBytes": 0,
+      "status": "missing"
+    },
+    "price/market.json": {
+      "sha256": null,
+      "sizeBytes": 0,
+      "status": "missing"
+    },
+    "proposals/ballots.jsonl": {
+      "sha256": "3dc29ec56775a8c192cbdd8928b129b15e1020722fffea83ab81bcf15af55520",
+      "sizeBytes": 241573,
+      "status": "ok"
+    },
+    "proposals/documents/1-reallocate-8-of-weekly-emissions-to-our-community-fund-the-ccf-957ccf9c40.md": {
+      "sha256": "957ccf9c40d84e1beb9d71a7bb11f23372d049d05daa9dbf210eb707fbeb6061",
+      "sizeBytes": 6577,
+      "status": "ok"
+    },
+    "proposals/documents/2-budget-request-to-ccf-25709e2fa1.md": {
+      "sha256": "25709e2fa1356dca317f47eb777751d763f0fdb31e72d6a4c8e852aa3f14563d",
+      "sizeBytes": 3206,
+      "status": "ok"
+    },
+    "proposals/documents/manifest.json": {
+      "sha256": "3607f69ae5f261d9d47d555f30b74eaad8ddbd04048b5584c0a0bfee4be751ec",
+      "sizeBytes": 1722,
+      "status": "ok"
+    },
+    "proposals/history.json": {
+      "sha256": "74eafddb99fe62a7facfefa2afad197a3f1ed08c7063769875298628ae1e2649",
+      "sizeBytes": 3194,
+      "status": "ok"
+    },
+    "proposals/raw.json": {
+      "sha256": "73ca4cf4f04cad33a682ad2bade9381858337505bc9984752431acbd2d648da1",
+      "sizeBytes": 162400,
+      "status": "ok"
+    },
+    "qearn/snapshot.json": {
+      "sha256": null,
+      "sizeBytes": 0,
+      "status": "missing"
+    }
+  },
+  "generatedAt": "2026-12-18T19:00:19Z",
+  "schemaVersion": "qubic-history-v2",
+  "status": "partial_final"
+}

@@ -1,0 +1,91 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/Palicube/Quorum-Proposal-to-Require-Doxxed-Members-for-Qubic-Community-Board/blob/main/README.md",
+      "documentKey": "029eb349645ebe5cc458ba9f9d70772e5262e98d378625c3e9516f33b49bf390",
+      "epoch": 155,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "httpStatus": 404,
+      "proposalId": "94d637be-5e6b-5c84-9ce7-e4103f41f0b3",
+      "proposalIndex": null,
+      "published": "2025-04-02T18:53:35Z",
+      "sha256": null,
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "missing",
+      "title": "Quorum Proposal to Require Doxxed Members for Qubic Community Board"
+    },
+    {
+      "canonicalUrl": "https://github.com/Palicube/Proposal-to-Restrict-Qubic-Community-Board-Membership-to-Valis-Tockchain-Affiliated-Individuals/blob/main/README.md",
+      "documentKey": "3addd5bd2d3f419729a533fc1a6d02bfee022d2b28813621d8df7387f47a76de",
+      "epoch": 155,
+      "error": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}",
+      "httpStatus": 404,
+      "proposalId": "eb7c9ba8-1481-524d-bd57-0f8553945fdd",
+      "proposalIndex": null,
+      "published": "2025-04-02T18:50:41Z",
+      "sha256": null,
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "missing",
+      "title": "Proposal to Restrict Qubic Community Board Membership to Valis Tockchain Affiliated Individuals"
+    }
+  ],
+  "epoch": 155,
+  "proposalCount": 2,
+  "proposals": [
+    {
+      "epoch": 155,
+      "hasVotes": false,
+      "options": [
+        {
+          "percentage": 0.0,
+          "title": "No",
+          "votes": 0
+        },
+        {
+          "percentage": 0.0,
+          "title": "Yes",
+          "votes": 0
+        }
+      ],
+      "proposalId": "94d637be-5e6b-5c84-9ce7-e4103f41f0b3",
+      "proposalIndex": null,
+      "proposalType": "GeneralOptions",
+      "proposerIdentity": "ZQDFODAXNIPOLEBPHRIHOMBGVCLBSRTEAVQBZGYCRCMTVTKQMLABPFMFLVEA",
+      "published": "2025-04-02T18:53:35Z",
+      "status": 4,
+      "title": "Quorum Proposal to Require Doxxed Members for Qubic Community Board",
+      "totalVotes": 0,
+      "url": "https://github.com/Palicube/Quorum-Proposal-to-Require-Doxxed-Members-for-Qubic-Community-Board/blob/main/README.md"
+    },
+    {
+      "epoch": 155,
+      "hasVotes": false,
+      "options": [
+        {
+          "percentage": 0.0,
+          "title": "No",
+          "votes": 0
+        },
+        {
+          "percentage": 0.0,
+          "title": "Yes",
+          "votes": 0
+        }
+      ],
+      "proposalId": "eb7c9ba8-1481-524d-bd57-0f8553945fdd",
+      "proposalIndex": null,
+      "proposalType": "GeneralOptions",
+      "proposerIdentity": "SCAUFYMVFWCLIBTKRDBFDCVLUPMCOLJZNTLXVRPMEAXFKOGLGTIDRPFHOJWA",
+      "published": "2025-04-02T18:50:41Z",
+      "status": 4,
+      "title": "Proposal to Restrict Qubic Community Board Membership to Valis Tockchain Affiliated Individuals",
+      "totalVotes": 0,
+      "url": "https://github.com/Palicube/Proposal-to-Restrict-Qubic-Community-Board-Membership-to-Valis-Tockchain-Affiliated-Individuals/blob/main/README.md"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

@@ -1,0 +1,36 @@
+{
+  "documents": [
+    {
+      "archivePath": "10-qubic-marketing-plan-22f681c0b1.md",
+      "canonicalUrl": "https://github.com/Qubic-Core-Services/Proposals/blob/c35b02e/QCS%20Marketing%20Budget%20Proposal%20May-June%20V2.md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "22f681c0b157f4d164fbd5d9059361fb3623647d754bb736e1ef749cd16dac15",
+      "owner": "Qubic-Core-Services",
+      "path": "QCS Marketing Budget Proposal May-June V2.md",
+      "proposalIndex": 10,
+      "ref": "c35b02e",
+      "repo": "Proposals",
+      "sha256": "22f681c0b157f4d164fbd5d9059361fb3623647d754bb736e1ef749cd16dac15",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Qubic Marketing Plan"
+    },
+    {
+      "archivePath": "2-vote-1-april-marketing-ccf-proposal-51-k-164870d136.md",
+      "canonicalUrl": "https://github.com/Qubic-Core-Services/Proposals/blob/728a57c/QCS%20Marketing%20CCF%20Proposal%20April%20V2.md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "164870d136855e4569b577cc5f09df1505e553ccaaad11a8298c4359b5e889ef",
+      "owner": "Qubic-Core-Services",
+      "path": "QCS Marketing CCF Proposal April V2.md",
+      "proposalIndex": 2,
+      "ref": "728a57c",
+      "repo": "Proposals",
+      "sha256": "164870d136855e4569b577cc5f09df1505e553ccaaad11a8298c4359b5e889ef",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Vote 1 — April Marketing CCF Proposal ($51 K)"
+    }
+  ],
+  "epoch": 157,
+  "generatedAt": "2026-12-18T19:00:19Z"
+}

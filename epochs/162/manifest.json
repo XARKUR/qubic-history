@@ -17,19 +17,29 @@
       "status": "missing"
     },
     "proposals/ballots.jsonl": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "2ad8b3643087c9d4a01f248a6b61c344f0f14078ed8b9084c854d2421f5ea5fa",
+      "sizeBytes": 284455,
+      "status": "ok"
+    },
+    "proposals/documents/12-proposal-to-eliminate-the-future-use-of-qearn-smart-contract-1917bf7922.md": {
+      "sha256": "1917bf7922b5c2e4443fe481bd29a58d1b08758679107fcc258579f7164fc48a",
+      "sizeBytes": 3096,
+      "status": "ok"
+    },
+    "proposals/documents/manifest.json": {
+      "sha256": "00513caec500fcbf69310321074cb392419632171317c0aceaaa737d48ce4c3e",
+      "sizeBytes": 1329,
+      "status": "ok"
     },
     "proposals/history.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "23a0539d6ace60b405fec0efd5f6b58e1a0e11abdab7d6f1b47de9d6084aa38a",
+      "sizeBytes": 3064,
+      "status": "ok"
     },
     "proposals/raw.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "e97c36be035a451899e4eaff48e3c8cf5016340b0da910ffbfe53e97be4dd490",
+      "sizeBytes": 191280,
+      "status": "ok"
     },
     "qearn/snapshot.json": {
       "sha256": "988d9722d9a562da72b46c31cc973753be513a83c217854e9c482b7917609f28",
@@ -37,7 +47,7 @@
       "status": "ok"
     }
   },
-  "generatedAt": "2026-08-04T20:13:03Z",
+  "generatedAt": "2026-12-18T19:00:19Z",
   "schemaVersion": "qubic-history-v2",
   "status": "partial_final"
 }

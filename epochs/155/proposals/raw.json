@@ -1,0 +1,65 @@
+{
+  "epoch": 155,
+  "result": [
+    {
+      "ballots": [],
+      "contract": "GQMPROP",
+      "epoch": 155,
+      "hasVotes": false,
+      "options": [
+        {
+          "percentage": 0.0,
+          "title": "No",
+          "votes": 0
+        },
+        {
+          "percentage": 0.0,
+          "title": "Yes",
+          "votes": 0
+        }
+      ],
+      "proposalId": "94d637be-5e6b-5c84-9ce7-e4103f41f0b3",
+      "proposalIndex": null,
+      "proposalTick": 22708251,
+      "proposalType": "GeneralOptions",
+      "proposalTypeNumber": 2,
+      "proposerIdentity": "ZQDFODAXNIPOLEBPHRIHOMBGVCLBSRTEAVQBZGYCRCMTVTKQMLABPFMFLVEA",
+      "published": "2025-04-02T18:53:35Z",
+      "status": 4,
+      "title": "Quorum Proposal to Require Doxxed Members for Qubic Community Board",
+      "totalVotes": 0,
+      "txHash": "ztbutcssyjtiudhkwylxodoepkqaevwqdzslsvrfggtoihuftzpigohewzen",
+      "url": "https://github.com/Palicube/Quorum-Proposal-to-Require-Doxxed-Members-for-Qubic-Community-Board/blob/main/README.md"
+    },
+    {
+      "ballots": [],
+      "contract": "GQMPROP",
+      "epoch": 155,
+      "hasVotes": false,
+      "options": [
+        {
+          "percentage": 0.0,
+          "title": "No",
+          "votes": 0
+        },
+        {
+          "percentage": 0.0,
+          "title": "Yes",
+          "votes": 0
+        }
+      ],
+      "proposalId": "eb7c9ba8-1481-524d-bd57-0f8553945fdd",
+      "proposalIndex": null,
+      "proposalTick": 22708119,
+      "proposalType": "GeneralOptions",
+      "proposalTypeNumber": 2,
+      "proposerIdentity": "SCAUFYMVFWCLIBTKRDBFDCVLUPMCOLJZNTLXVRPMEAXFKOGLGTIDRPFHOJWA",
+      "published": "2025-04-02T18:50:41Z",
+      "status": 4,
+      "title": "Proposal to Restrict Qubic Community Board Membership to Valis Tockchain Affiliated Individuals",
+      "totalVotes": 0,
+      "txHash": "cxnubhvonuldcfarpxrkmvblwadhzqwxeqmqluioygjntbfksfwkrdkdaowj",
+      "url": "https://github.com/Palicube/Proposal-to-Restrict-Qubic-Community-Board-Membership-to-Valis-Tockchain-Affiliated-Individuals/blob/main/README.md"
+    }
+  ]
+}

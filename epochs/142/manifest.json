@@ -17,19 +17,29 @@
       "status": "missing"
     },
     "proposals/ballots.jsonl": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "2779ac826d3d332b01696e818f52fa78d757064b1d28226bae069a6fb875f2ce",
+      "sizeBytes": 142240,
+      "status": "ok"
+    },
+    "proposals/documents/5-proposal-kol-partnership-for-qubic-marketing-campaign-472d7bb55d.md": {
+      "sha256": "472d7bb55dc60b5ef464b4ba3e83290018bc4bdc0fb72d21a7c3b230711bf85c",
+      "sizeBytes": 5720,
+      "status": "ok"
+    },
+    "proposals/documents/manifest.json": {
+      "sha256": "11b991424e78e90f1e2337f3773a08ffbd7985e64aff1b3bea388e9205761df3",
+      "sizeBytes": 807,
+      "status": "ok"
     },
     "proposals/history.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "3e8ecaeb73c3a75c7b71973f940e6a3a2b9f80534c2c673bfadcc0c3ca3a9f45",
+      "sizeBytes": 1624,
+      "status": "ok"
     },
     "proposals/raw.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "76e2b3c80a0ed81607bb2b761b3ffc34715ff62469fa1411e9d15537d29bd855",
+      "sizeBytes": 91172,
+      "status": "ok"
     },
     "qearn/snapshot.json": {
       "sha256": "25bbb847e7f72b7f7e9406c78ab7a5de90af4f41078c178705df0ac748a7b87e",
@@ -37,7 +47,7 @@
       "status": "ok"
     }
   },
-  "generatedAt": "2026-08-04T20:11:01Z",
+  "generatedAt": "2026-12-18T19:00:19Z",
   "schemaVersion": "qubic-history-v2",
   "status": "partial_final"
 }

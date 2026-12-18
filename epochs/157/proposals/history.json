@@ -1,0 +1,91 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/Qubic-Core-Services/Proposals/blob/c35b02e/QCS%20Marketing%20Budget%20Proposal%20May-June%20V2.md",
+      "documentKey": "a8c86ab04ea747483e28289c6c7dca52b3fb1e5f146df827d9e8b3083ffbc5f5",
+      "epoch": 157,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "07f0532b-9c28-5ede-af3f-9d4f76dd1236",
+      "proposalIndex": 10,
+      "published": "2025-04-21T23:00:05Z",
+      "sha256": "22f681c0b157f4d164fbd5d9059361fb3623647d754bb736e1ef749cd16dac15",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Qubic Marketing Plan"
+    },
+    {
+      "canonicalUrl": "https://github.com/Qubic-Core-Services/Proposals/blob/728a57c/QCS%20Marketing%20CCF%20Proposal%20April%20V2.md",
+      "documentKey": "8fce63cdd3eb405917130a7ff94d86be05b02a3480efd9af8375631f4b62eb93",
+      "epoch": 157,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "f1eeff31-2e1a-5212-b22e-32cfef9580f8",
+      "proposalIndex": 2,
+      "published": "2025-04-21T22:57:55Z",
+      "sha256": "164870d136855e4569b577cc5f09df1505e553ccaaad11a8298c4359b5e889ef",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Vote 1 — April Marketing CCF Proposal ($51 K)"
+    }
+  ],
+  "epoch": 157,
+  "proposalCount": 2,
+  "proposals": [
+    {
+      "epoch": 157,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 12.5,
+          "title": "No Transfer",
+          "votes": 65
+        },
+        {
+          "percentage": 87.5,
+          "title": "Yes, send 69,100,000,000 $QUBIC",
+          "votes": 455
+        }
+      ],
+      "proposalId": "07f0532b-9c28-5ede-af3f-9d4f76dd1236",
+      "proposalIndex": 10,
+      "proposalType": "Transfer",
+      "proposerIdentity": "HDPWVFRQBPZREDVBVHYJLMLDACFDLPCLKGJOMFETCGEHMPVNTXVOVVHCNATJ",
+      "published": "2025-04-21T23:00:05Z",
+      "status": 3,
+      "title": "Qubic Marketing Plan",
+      "totalVotes": 520,
+      "url": "https://github.com/Qubic-Core-Services/Proposals/blob/c35b02e/QCS%20Marketing%20Budget%20Proposal%20May-June%20V2.md"
+    },
+    {
+      "epoch": 157,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 8.8,
+          "title": "No Transfer",
+          "votes": 47
+        },
+        {
+          "percentage": 91.2,
+          "title": "Yes, send 39,200,000,000 $QUBIC",
+          "votes": 487
+        }
+      ],
+      "proposalId": "f1eeff31-2e1a-5212-b22e-32cfef9580f8",
+      "proposalIndex": 2,
+      "proposalType": "Transfer",
+      "proposerIdentity": "TTVGKPIMQTGWDFRNQPAZWJDDHGADFXLPASJGQYIPTDVVVBYMBWGXLHNFRVRD",
+      "published": "2025-04-21T22:57:55Z",
+      "status": 3,
+      "title": "Vote 1 — April Marketing CCF Proposal ($51 K)",
+      "totalVotes": 534,
+      "url": "https://github.com/Qubic-Core-Services/Proposals/blob/728a57c/QCS%20Marketing%20CCF%20Proposal%20April%20V2.md"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

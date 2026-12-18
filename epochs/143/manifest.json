@@ -17,19 +17,29 @@
       "status": "missing"
     },
     "proposals/ballots.jsonl": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "c00efe5819e4e473b3ae90ac2ab2df750428849617ed05fd47f45fa53b99a1c6",
+      "sizeBytes": 146506,
+      "status": "ok"
+    },
+    "proposals/documents/5-proposal-to-add-state-variables-for-additional-metrics-in-qearn-smart-contract-c48c8616a1.md": {
+      "sha256": "c48c8616a169d6dc90e0ea3adef4361e622adfe654e1439950c0953ae0caf23a",
+      "sizeBytes": 817,
+      "status": "ok"
+    },
+    "proposals/documents/manifest.json": {
+      "sha256": "8bcac5746d997a3bdba5dd0837d6b1f9fcce6130c921337184a2909b25f9778d",
+      "sizeBytes": 956,
+      "status": "ok"
     },
     "proposals/history.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "8e3f13378bd186ad3d972ac2886d9aeacc593bbb26813b4b7149c589e2b80243",
+      "sizeBytes": 1741,
+      "status": "ok"
     },
     "proposals/raw.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "55b31624bf70abf5f0cec3c317c09b71e4075fe47602e0bd31d0be062cf767e1",
+      "sizeBytes": 85904,
+      "status": "ok"
     },
     "qearn/snapshot.json": {
       "sha256": "fcf9db2e0b0fe62e858440427d62b2a87c1b4b0ac8d3fe82f9411afb0a57f8c0",
@@ -37,7 +47,7 @@
       "status": "ok"
     }
   },
-  "generatedAt": "2026-08-04T20:11:05Z",
+  "generatedAt": "2026-12-18T19:00:19Z",
   "schemaVersion": "qubic-history-v2",
   "status": "partial_final"
 }

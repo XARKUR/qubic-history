@@ -1,0 +1,51 @@
+{
+  "documents": [
+    {
+      "archivePath": "5-smart-contract-multi-sign-vault-msvault-e12353e029.md",
+      "canonicalUrl": "https://github.com/qubic/proposal/blob/e752a114d8b983c946ec705268ccb6ef30efa04f/SmartContracts/2025-02-09-MSVAULT.md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "e12353e02908dc64a5204e9876f34e1fc0b2fd042e1cfb58d9d5896f510911a0",
+      "owner": "qubic",
+      "path": "SmartContracts/2025-02-09-MSVAULT.md",
+      "proposalIndex": 5,
+      "ref": "e752a114d8b983c946ec705268ccb6ef30efa04f",
+      "repo": "proposal",
+      "sha256": "e12353e02908dc64a5204e9876f34e1fc0b2fd042e1cfb58d9d5896f510911a0",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Smart Contract - Multi-Sign-Vault (MSVault)"
+    },
+    {
+      "archivePath": "6-proposal-to-elect-new-qcs-marketing-lead-8ac4516fea.md",
+      "canonicalUrl": "https://github.com/Zgirt/QCS-Marketing-Lead/blob/8d5d621/README.md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "8ac4516fea1b38808621b4274e186f17181a1dc3bb7622837a685c5a1955fe33",
+      "owner": "Zgirt",
+      "path": "README.md",
+      "proposalIndex": 6,
+      "ref": "8d5d621",
+      "repo": "QCS-Marketing-Lead",
+      "sha256": "8ac4516fea1b38808621b4274e186f17181a1dc3bb7622837a685c5a1955fe33",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal to Elect New QCS Marketing Lead"
+    },
+    {
+      "archivePath": "5-exchange-listings-proposal-3612ba3082.md",
+      "canonicalUrl": "https://github.com/Zgirt/LBank-Proposal/blob/556c7df/README.md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "3612ba308200a0e42a344522cf6bdd06ed7d20b7b82d4ab964c3a12a91d50c01",
+      "owner": "Zgirt",
+      "path": "README.md",
+      "proposalIndex": 5,
+      "ref": "556c7df",
+      "repo": "LBank-Proposal",
+      "sha256": "3612ba308200a0e42a344522cf6bdd06ed7d20b7b82d4ab964c3a12a91d50c01",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Exchange Listings Proposal"
+    }
+  ],
+  "epoch": 147,
+  "generatedAt": "2026-12-18T19:00:19Z"
+}

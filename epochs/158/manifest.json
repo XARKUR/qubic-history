@@ -17,19 +17,29 @@
       "status": "missing"
     },
     "proposals/ballots.jsonl": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "8b50a42d59ad8bbe5e578df64819915fdc6f68b46fe6d3a02c4ca8ec83e58b2d",
+      "sizeBytes": 149898,
+      "status": "ok"
+    },
+    "proposals/documents/2-ecosystem-services-ccf-proposal-may-june-2025-55e657aa96.md": {
+      "sha256": "55e657aa96069c524fb98abd2502154c672612a0c1d33fe51eaa2e68a162a611",
+      "sizeBytes": 22527,
+      "status": "ok"
+    },
+    "proposals/documents/manifest.json": {
+      "sha256": "9f445d8eeec69054d600b469bfa1ff2dcfb42c23710eb7e1ade71e66bfc86381",
+      "sizeBytes": 898,
+      "status": "ok"
     },
     "proposals/history.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "7425f6eaff8de0b78537658eb24c501c3f673ada2f1163f7b9da68084da0c606",
+      "sizeBytes": 1731,
+      "status": "ok"
     },
     "proposals/raw.json": {
-      "sha256": null,
-      "sizeBytes": 0,
-      "status": "missing"
+      "sha256": "4d4f2affe7dcd3fb3704405b0a0015ff95aa7184dfbe0daa4fa2be905d0588ea",
+      "sizeBytes": 97988,
+      "status": "ok"
     },
     "qearn/snapshot.json": {
       "sha256": "1152767ebb563bb73bb03ab5c5d15c3d124a5fadae2a6038c87c5252f2a6fc57",
@@ -37,7 +47,7 @@
       "status": "ok"
     }
   },
-  "generatedAt": "2026-08-04T20:12:35Z",
+  "generatedAt": "2026-12-18T19:00:19Z",
   "schemaVersion": "qubic-history-v2",
   "status": "partial_final"
 }

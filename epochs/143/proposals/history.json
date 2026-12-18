@@ -1,0 +1,51 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/qubic/proposal/blob/67074f8cd6d21c014b30ee54e2fc8c1b551951b1/SmartContracts/2025-01-10-QEarn-metrics.md",
+      "documentKey": "28c147bc1b0a18fe7c498f9d110c6638dbdbe80d672fb2b46fcfc40cf102ef48",
+      "epoch": 143,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "7e13740e-abfe-570d-a3bb-a8e47e7301bd",
+      "proposalIndex": 5,
+      "published": "2025-01-10T17:10:58Z",
+      "sha256": "c48c8616a169d6dc90e0ea3adef4361e622adfe654e1439950c0953ae0caf23a",
+      "source": "onchain_backfill",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal to add state variables for additional metrics in QEarn Smart Contract"
+    }
+  ],
+  "epoch": 143,
+  "proposalCount": 1,
+  "proposals": [
+    {
+      "epoch": 143,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 11.76,
+          "title": "No",
+          "votes": 62
+        },
+        {
+          "percentage": 88.24,
+          "title": "Yes",
+          "votes": 465
+        }
+      ],
+      "proposalId": "7e13740e-abfe-570d-a3bb-a8e47e7301bd",
+      "proposalIndex": 5,
+      "proposalType": "GeneralOptions",
+      "proposerIdentity": "BCVGNYYPXXEMKHRYQAKKBAFSFDWADEBCRRSRZRHEAFFFOFCBOGWQDIDEROHB",
+      "published": "2025-01-10T17:10:58Z",
+      "status": 3,
+      "title": "Proposal to add state variables for additional metrics in QEarn Smart Contract",
+      "totalVotes": 527,
+      "url": "https://github.com/qubic/proposal/blob/67074f8cd6d21c014b30ee54e2fc8c1b551951b1/SmartContracts/2025-01-10-QEarn-metrics.md"
+    }
+  ],
+  "source": "rpc.qubic.org/onchain-backfill",
+  "status": "complete",
+  "updatedAt": "2026-12-18T19:00:19Z"
+}

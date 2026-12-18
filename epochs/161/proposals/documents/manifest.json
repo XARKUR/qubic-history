@@ -1,0 +1,36 @@
+{
+  "documents": [
+    {
+      "archivePath": null,
+      "canonicalUrl": "https://github.com/DavidVivancos/QubicScience/blob/18ed9f1/QubicAIForGood2025RFP.md",
+      "contentType": "application/json; charset=utf-8",
+      "expectedSha256": null,
+      "owner": "DavidVivancos",
+      "path": "QubicAIForGood2025RFP.md",
+      "proposalIndex": null,
+      "ref": "18ed9f1",
+      "repo": "QubicScience",
+      "sha256": null,
+      "sourceType": "github_blob",
+      "status": "missing",
+      "title": "QubicAIForGood2025RFP"
+    },
+    {
+      "archivePath": "10-awareness-paid-media-sprint-proposal-030f5b473c.md",
+      "canonicalUrl": "https://github.com/Qubic-Core-Services/Proposals/blob/88421dd/Awareness%20Paid%20Media%20Sprint%20Proposal.md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "030f5b473ce3ed47901d8a6742e07aa5f8db1520231c465760b4a91180379cb6",
+      "owner": "Qubic-Core-Services",
+      "path": "Awareness Paid Media Sprint Proposal.md",
+      "proposalIndex": 10,
+      "ref": "88421dd",
+      "repo": "Proposals",
+      "sha256": "030f5b473ce3ed47901d8a6742e07aa5f8db1520231c465760b4a91180379cb6",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Awareness Paid Media Sprint Proposal"
+    }
+  ],
+  "epoch": 161,
+  "generatedAt": "2026-12-18T19:00:19Z"
+}

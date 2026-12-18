@@ -1,0 +1,36 @@
+{
+  "documents": [
+    {
+      "archivePath": null,
+      "canonicalUrl": "https://github.com/DavidVivancos/QubicScience/blob/f554abd/QubicAIForGood2025RFP.md",
+      "contentType": "application/json; charset=utf-8",
+      "expectedSha256": null,
+      "owner": "DavidVivancos",
+      "path": "QubicAIForGood2025RFP.md",
+      "proposalIndex": 9,
+      "ref": "f554abd",
+      "repo": "QubicScience",
+      "sha256": null,
+      "sourceType": "github_blob",
+      "status": "missing",
+      "title": "QubicAIForGood2025RFP"
+    },
+    {
+      "archivePath": "12-proposal-to-eliminate-the-future-use-of-qearn-smart-contract-1917bf7922.md",
+      "canonicalUrl": "https://github.com/TheQubicWhale/qubicproposal/blob/4a41cea/README.md",
+      "contentType": "application/vnd.github.raw+json; charset=utf-8",
+      "expectedSha256": "1917bf7922b5c2e4443fe481bd29a58d1b08758679107fcc258579f7164fc48a",
+      "owner": "TheQubicWhale",
+      "path": "README.md",
+      "proposalIndex": 12,
+      "ref": "4a41cea",
+      "repo": "qubicproposal",
+      "sha256": "1917bf7922b5c2e4443fe481bd29a58d1b08758679107fcc258579f7164fc48a",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal to eliminate the future use of QEarn Smart Contract."
+    }
+  ],
+  "epoch": 162,
+  "generatedAt": "2026-12-18T19:00:19Z"
+}
