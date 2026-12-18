@@ -1,0 +1,83 @@
+name: Build AI Knowledge Base Index
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "epochs/**"
+      - "events/**"
+      - "latest/**"
+      - "index.json"
+      - "scripts/build_ai_index.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-ai-index
+  cancel-in-progress: false
+
+jobs:
+  build-index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build static AI index and SQLite FTS5 databases
+        run: python3 scripts/build_ai_index.py --out-sqlite-dir dist
+
+      - name: Verify SQLite FTS5 integrity
+        run: |
+          python3 - <<'PY'
+          import sqlite3
+          for path in ("dist/qubic-history-lite.sqlite", "dist/qubic-history-full.sqlite"):
+              conn = sqlite3.connect(path)
+              assert conn.execute("PRAGMA integrity_check").fetchone()[0] == "ok"
+              assert conn.execute("SELECT COUNT(*) FROM proposals").fetchone()[0] > 0
+              assert conn.execute("SELECT COUNT(*) FROM proposal_docs_fts WHERE proposal_docs_fts MATCH 'QEarn'").fetchone()[0] > 0
+              conn.close()
+          print("SQLite verification passed.")
+          PY
+
+      - name: Publish rolling ai-index GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view ai-index >/dev/null 2>&1; then
+            gh release upload ai-index \
+              dist/qubic-history-lite.sqlite \
+              dist/qubic-history-lite.sqlite.gz \
+              dist/qubic-history-full.sqlite \
+              dist/qubic-history-full.sqlite.gz \
+              dist/ai-release-manifest.json \
+              --clobber
+          else
+            gh release create ai-index \
+              dist/qubic-history-lite.sqlite \
+              dist/qubic-history-lite.sqlite.gz \
+              dist/qubic-history-full.sqlite \
+              dist/qubic-history-full.sqlite.gz \
+              dist/ai-release-manifest.json \
+              --title "AI Knowledge Base Index (SQLite + FTS5)" \
+              --notes "Rolling SQLite + FTS5 knowledge base automatically built from XARKUR/qubic-history."
+          fi
+
+      - name: Commit updated static AI files if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add llms.txt ai/
+          if git diff --cached --quiet; then
+            echo "No static AI index changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(ai): rebuild static AI index [skip ci]"
+          git pull --rebase origin main
+          git push origin main

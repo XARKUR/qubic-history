@@ -1,0 +1,39 @@
+# Qubic History Archive (XARKUR/qubic-history)
+
+> Public, SHA-256 verified on-chain history archive for the Qubic network, maintained by Qools (`https://www.qools.org`). Covers Epochs 65 through 243.
+
+## Fast AI Entry Points (Compact Static Files)
+
+Fetch these small files first instead of scanning individual `epochs/{epoch}/` directories:
+
+- [AI Index Manifest](https://raw.githubusercontent.com/XARKUR/qubic-history/main/ai/manifest.json): Coverage ranges, counts, checksums, and SQLite release URLs.
+- [Epoch Summary Table](https://raw.githubusercontent.com/XARKUR/qubic-history/main/ai/epochs-summary.json): One row per Epoch (118 epochs) with dates, QUBIC USD price, proposal counts, IPO counts, QEarn lock/yield metrics, and mining stats.
+- [All Governance Proposals (JSONL)](https://raw.githubusercontent.com/XARKUR/qubic-history/main/ai/proposals.jsonl): 250 proposals (Epochs 125–243) with titles, vote totals, option breakdowns, requested QUBIC amounts, statuses (`3`=approved, `4`=no_quorum, `5`=canceled, `6`=rejected), and links to archived Markdown documents (`docPath`).
+- [All Contract IPOs](https://raw.githubusercontent.com/XARKUR/qubic-history/main/ai/ipos.json): 29 smart contract IPO auctions with bid counts, unique bidders, and clearing values.
+- [Special Protocol Events](https://raw.githubusercontent.com/XARKUR/qubic-history/main/events/events.json): 9 curated major Qubic network milestones (halvings, Oracle Machines, mining transitions).
+
+## Embedded SQLite + FTS5 Knowledge Base (GitHub Release `ai-index`)
+
+Automatically rebuilt on every archive update:
+
+- **Lite DB** (all tables + FTS5 full-text search across 217 archived proposal Markdown documents, without per-computor ballots):
+  `https://github.com/XARKUR/qubic-history/releases/download/ai-index/qubic-history-lite.sqlite.gz`
+- **Full DB** (same as Lite + complete `proposal_ballots` table indexed by `computor_id` and `epoch` for voting-behavior queries):
+  `https://github.com/XARKUR/qubic-history/releases/download/ai-index/qubic-history-full.sqlite.gz`
+- **Release Checksums**:
+  `https://github.com/XARKUR/qubic-history/releases/download/ai-index/ai-release-manifest.json`
+
+## Raw Per-Epoch Archive (`qubic-history-v2`)
+
+Every archived Epoch under `epochs/{epoch}/` has a SHA-256 `manifest.json` covering:
+- `proposals/history.json`, `proposals/raw.json`, `proposals/ballots.jsonl`, `proposals/documents/`
+- `ipo/contracts.json`, `ipo/auctions.jsonl`, `ipo/documents/`
+- `qearn/snapshot.json`, `qearn/unlocks.jsonl`
+- `mining/snapshot.json`, `mining/hashrate.json`
+- `price/market.json`
+
+## Conventions
+
+- Keep `Epoch` untranslated.
+- Use `QUs` for base Qubic units (`1 QUBIC = 1 QU`, integers).
+- Status codes: `2`=voting, `3`=approved, `4`=no_quorum, `5`=canceled, `6`=rejected.

@@ -1,0 +1,53 @@
+{
+  "coverage": {
+    "epochs": {
+      "count": 118,
+      "max": 243,
+      "min": 65
+    },
+    "ipos": {
+      "count": 29
+    },
+    "mining": {
+      "epochs": 15
+    },
+    "prices": {
+      "epochs": 66
+    },
+    "proposals": {
+      "count": 250,
+      "documents": 217,
+      "maxEpoch": 243,
+      "minEpoch": 125
+    },
+    "qearn": {
+      "epochs": 101
+    },
+    "specialEvents": {
+      "count": 9
+    }
+  },
+  "files": {
+    "ai/epochs-summary.json": {
+      "sha256": "8e920a1fbb873cd840a608ef0086752760f22fc73181fb4dfb029439af531e9d",
+      "sizeBytes": 63465
+    },
+    "ai/ipos.json": {
+      "sha256": "519b8e191b8b27d76e553babf07706ba45da18aa21125916089293b6763049d6",
+      "sizeBytes": 12952
+    },
+    "ai/proposals.jsonl": {
+      "sha256": "6af13c4a69dc28c3631986665c6430126b976d42c5679812fee065cbc612fc22",
+      "sizeBytes": 210436
+    }
+  },
+  "generatedAt": "2026-12-18T21:18:43Z",
+  "repository": "XARKUR/qubic-history",
+  "schemaVersion": "qools-ai-index-v1",
+  "sqliteReleases": {
+    "fullUrl": "https://github.com/XARKUR/qubic-history/releases/download/ai-index/qubic-history-full.sqlite.gz",
+    "liteUrl": "https://github.com/XARKUR/qubic-history/releases/download/ai-index/qubic-history-lite.sqlite.gz",
+    "manifestUrl": "https://github.com/XARKUR/qubic-history/releases/download/ai-index/ai-release-manifest.json",
+    "tag": "ai-index"
+  }
+}
