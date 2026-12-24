@@ -1,27 +1,27 @@
 {
   "coverage": {
     "epochs": {
-      "count": 118,
-      "max": 243,
+      "count": 119,
+      "max": 244,
       "min": 65
     },
     "ipos": {
       "count": 29
     },
     "mining": {
-      "epochs": 15
+      "epochs": 16
     },
     "prices": {
-      "epochs": 66
+      "epochs": 67
     },
     "proposals": {
-      "count": 250,
-      "documents": 217,
-      "maxEpoch": 243,
+      "count": 251,
+      "documents": 218,
+      "maxEpoch": 244,
       "minEpoch": 125
     },
     "qearn": {
-      "epochs": 101
+      "epochs": 102
     },
     "specialEvents": {
       "count": 9
@@ -29,19 +29,19 @@
   },
   "files": {
     "ai/epochs-summary.json": {
-      "sha256": "a95584554ce757e9466cee61ef747f167ae5b37d7ac0afb19918bbf35d271dd9",
-      "sizeBytes": 63465
+      "sha256": "3a3d026897805214ab70fbd818add5b0868c55a582c500311e41f7d0d5698d41",
+      "sizeBytes": 64167
     },
     "ai/ipos.json": {
-      "sha256": "d795527e1774c2351806b6050acae3a79364e4a2e8eb47ffd9f2a20a81245b83",
+      "sha256": "e82ef456978b3ab6cd7a7a9bfec26d7700bfdffd96362c56611cbb2fec01052b",
       "sizeBytes": 12952
     },
     "ai/proposals.jsonl": {
-      "sha256": "6af13c4a69dc28c3631986665c6430126b976d42c5679812fee065cbc612fc22",
-      "sizeBytes": 210436
+      "sha256": "32de1343384589ba4574373c88d233f76f165e82984d7d3c4028691b2bb72765",
+      "sizeBytes": 211494
     }
   },
-  "generatedAt": "2026-12-18T21:19:19Z",
+  "generatedAt": "2026-12-24T11:28:57Z",
   "repository": "XARKUR/qubic-history",
   "schemaVersion": "qools-ai-index-v1",
   "sqliteReleases": {
