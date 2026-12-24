@@ -1,0 +1,71 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/pakosladas-pixel/Reduce-Qearn-Funding/blob/c1d1e9baf991e55ea3b13cc6987fde2cac20d450/Qearn-Proposal-README.md",
+      "documentKey": "7de27ed7a3608ea86d101e2ec7126c576e20154af5597196278a2a56d7ed5ab2",
+      "epoch": 244,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "239a9d13-708a-43b2-94c7-e2233b3b20d3",
+      "proposalIndex": 45,
+      "published": "2026-12-19T20:41:29Z",
+      "sha256": "e0383329891a29577863c6f54186d96e32d2dbaca29fb67a1f483e98817f7c0b",
+      "source": "epoch_history",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal: Reduce Qearn Funding and Redirect It to the CCF"
+    }
+  ],
+  "epoch": 244,
+  "proposalCount": 1,
+  "proposals": [
+    {
+      "epoch": 244,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 1.84,
+          "title": "Option 0",
+          "votes": 5
+        },
+        {
+          "percentage": 0.0,
+          "title": "Option 1",
+          "votes": 0
+        },
+        {
+          "percentage": 0.0,
+          "title": "Option 2",
+          "votes": 0
+        },
+        {
+          "percentage": 98.16,
+          "title": "Option 3",
+          "votes": 267
+        },
+        {
+          "percentage": 0.0,
+          "title": "Option 4",
+          "votes": 0
+        },
+        {
+          "percentage": 0.0,
+          "title": "Option 5",
+          "votes": 0
+        }
+      ],
+      "proposalId": "239a9d13-708a-43b2-94c7-e2233b3b20d3",
+      "proposalIndex": 45,
+      "proposalType": "GeneralOptions",
+      "proposerIdentity": "CVSWRRXBYCECBCZWWGQLJNMKHHLDAAIPYRQVZZFLVERGUCWNCVPNRJWDPTJM",
+      "published": "2026-12-19T20:41:29Z",
+      "status": 4,
+      "title": "Proposal: Reduce Qearn Funding and Redirect It to the CCF",
+      "totalVotes": 272,
+      "url": "https://github.com/pakosladas-pixel/Reduce-Qearn-Funding/blob/c1d1e9baf991e55ea3b13cc6987fde2cac20d450/Qearn-Proposal-README.md"
+    }
+  ],
+  "source": "api.qubic.li/Voting/EpochHistory",
+  "status": "complete",
+  "updatedAt": "2026-12-24T11:00:27Z"
+}

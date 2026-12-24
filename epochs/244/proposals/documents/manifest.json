@@ -1,0 +1,21 @@
+{
+  "documents": [
+    {
+      "archivePath": "45-proposal-reduce-qearn-funding-and-redirect-it-to-the-ccf-e038332989.md",
+      "canonicalUrl": "https://github.com/pakosladas-pixel/Reduce-Qearn-Funding/blob/c1d1e9baf991e55ea3b13cc6987fde2cac20d450/Qearn-Proposal-README.md",
+      "contentType": "application/vnd.github.raw; charset=utf-8",
+      "expectedSha256": "e0383329891a29577863c6f54186d96e32d2dbaca29fb67a1f483e98817f7c0b",
+      "owner": "pakosladas-pixel",
+      "path": "Qearn-Proposal-README.md",
+      "proposalIndex": 45,
+      "ref": "c1d1e9baf991e55ea3b13cc6987fde2cac20d450",
+      "repo": "Reduce-Qearn-Funding",
+      "sha256": "e0383329891a29577863c6f54186d96e32d2dbaca29fb67a1f483e98817f7c0b",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Proposal: Reduce Qearn Funding and Redirect It to the CCF"
+    }
+  ],
+  "epoch": 244,
+  "generatedAt": "2026-12-24T11:28:37Z"
+}

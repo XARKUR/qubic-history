@@ -1,0 +1,58 @@
+{
+  "epoch": 244,
+  "files": {
+    "mining/hashrate.json": {
+      "sha256": "464b04c72f45c485bea04dff1cd9c7f542c2adde81dd5113c053727ca120d18c",
+      "sizeBytes": 1570556,
+      "status": "ok"
+    },
+    "mining/snapshot.json": {
+      "sha256": "40a5e50c7bd298756a976949c8924659086d90ef553c8017fc3d258ec14b575d",
+      "sizeBytes": 33287,
+      "status": "ok"
+    },
+    "price/market.json": {
+      "sha256": "8d7710fecf483105591530c0fb71b4a113b29618294ddf81f9525107b13bdde1",
+      "sizeBytes": 513,
+      "status": "ok"
+    },
+    "proposals/ballots.jsonl": {
+      "sha256": "2dc97f64702c0c674afebc469e1d9be3af4123d343f9535f66625bfa5e09dc64",
+      "sizeBytes": 70176,
+      "status": "ok"
+    },
+    "proposals/documents/45-proposal-reduce-qearn-funding-and-redirect-it-to-the-ccf-e038332989.md": {
+      "sha256": "e0383329891a29577863c6f54186d96e32d2dbaca29fb67a1f483e98817f7c0b",
+      "sizeBytes": 2939,
+      "status": "ok"
+    },
+    "proposals/documents/manifest.json": {
+      "sha256": "41dd6cfe019d415c35c7adf7b57edf201571ed8f034664e3ac0138ca3aa87edc",
+      "sizeBytes": 920,
+      "status": "ok"
+    },
+    "proposals/history.json": {
+      "sha256": "25dbfd80bbf44ebb8d040f76e39bf3a32877d3a24e55f4c902aec2c0ace2e446",
+      "sizeBytes": 2127,
+      "status": "ok"
+    },
+    "proposals/raw.json": {
+      "sha256": "c20234acc5e73454ace938a27998e6d7da065cfdda6e4d7f88bab280edd38301",
+      "sizeBytes": 92269,
+      "status": "ok"
+    },
+    "qearn/snapshot.json": {
+      "sha256": "69d37e6d826407d368d58c722f3716f1b8a9198329bbbcf3a140753c8d4e451f",
+      "sizeBytes": 573,
+      "status": "ok"
+    },
+    "qearn/unlocks.jsonl": {
+      "sha256": "3074257489c3c7a8533e31e638e9b99e4eac24db3cc2f4082273f9ef74aad399",
+      "sizeBytes": 59510,
+      "status": "ok"
+    }
+  },
+  "generatedAt": "2026-12-24T11:28:37Z",
+  "schemaVersion": "qubic-history-v2",
+  "status": "complete"
+}

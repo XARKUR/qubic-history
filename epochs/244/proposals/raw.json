@@ -1,0 +1,2798 @@
+{
+  "epoch": 244,
+  "result": [
+    {
+      "ballots": [
+        {
+          "computorId": "AULMJQSEVMKWGHKXLGRCTUJZVBRDUTNEFILMMXMNTDBIFXPRTEFRSRJGBTLI",
+          "vote": 3,
+          "voteTick": 94221106
+        },
+        {
+          "computorId": "CVSWRRXBYCECBCZWWGQLJNMKHHLDAAIPYRQVZZFLVERGUCWNCVPNRJWDPTJM",
+          "vote": 3,
+          "voteTick": 94221106
+        },
+        {
+          "computorId": "FJYAAGIJDDWTKHUFYWOXTNVHOIYAWSUVUYWWRAZFNFHUFGFGKLNYQKDFNHJD",
+          "vote": 3,
+          "voteTick": 94221106
+        },
+        {
+          "computorId": "FYCYNTJQTPLEBFWCVZCSFEYOXVKDWMFHPUAQIJSUBEHIANYQZWVAEDXEXYLA",
+          "vote": 3,
+          "voteTick": 94221106
+        },
+        {
+          "computorId": "IABSLOPRQEIBGFTIVTZPOTAFUZFCVFYEBLOXASKZLFTDCKJGSFOUOLEAFKWI",
+          "vote": 3,
+          "voteTick": 94221106
+        },
+        {
+          "computorId": "IKWCYNDVVGRPPCRFXGIKNQIXZZVANBFBRIZQHPQLTEROFSHWXITOCLGAGQDI",
+          "vote": 3,
+          "voteTick": 94221106
+        },
+        {
+          "computorId": "ITKCZTSOGIOSJEKKKVKEVFZQGBGCAXYSVHFGGGBTGGZJAHPNOCTLORIAHTUH",
+          "vote": 3,
+          "voteTick": 94221106
+        },
+        {
+          "computorId": "KJIWXCJTXHYYEDILJIPGGFSUWAPBFKGRMJEFJZDRCFVNGPYHVHPZJMADPRIA",
+          "vote": 3,
+          "voteTick": 94221106
+        },
+        {
+          "computorId": "LGHNVOMXSUKBPABBEQIWEJTAQRPCZEORKFLCOOTBCHEULKXZTSZNXLSDCXPE",
+          "vote": 3,
+          "voteTick": 94221106
+        },
+        {
+          "computorId": "VMINZRUBOIQWYGFNGYIBWRRKGMJCYAEGZHJCPJCMMDBPUVVFQCCDMPXFXFSM",
+          "vote": 3,
+          "voteTick": 94221106
+        },
+        {
+          "computorId": "PVGRRLUPNMUITGBMDAUPOZWTKFDBTSASUVUXVLFLBGBZBAAPIDWHAQLGRDFB",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "PXOCWEYIDTAVJFKGJDYNQNJNTLFBBLAAYASFDRVFVBWSOBJMUHTCKIOCROEM",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "PZCMPRBEMOMBTDTSDNJVKWHDCAUCUGRTIULGFEOKPGFXPIFMTZPARRBDASAH",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "QAUFNCASWTFPNCMPJQDYFINBKUEBNIBWCNFDSRBGYGFNZYTRSREKZBYFQIXG",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "QCDTSRUWAMUJOGDXMLOSNRYNGHJAIVRUAWHSDJFVWGFWZSVHGPFSILHFMFRO",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "QELQGLFPTDWPSFSZWCZUKCTKCUQAXQJPDXDJWQFEPAZVGIBZQDCRVQCGLBWG",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "QIXKUMEDPGJCDBYGWBGXBEQQVSGCHRDYFMNBUZZVWDKNKLKDSSIWUBZDYPRB",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "QJGBIGUZNIQBSCQRVFTRZJNVVZUAVDDGHLBZSUOKAALOQILIBKPUQPIBSCAB",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "QJOVPKPRBEBKPEOCHMTVLJQJXMTBEWKZERNEZMSIWDHOHLKPZGCVDCKGFMVK",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "QQSHZBJUEFHKPGDITVPLTVKLKHTAPMKJQJZNVFHISDJCAWACYTGDCBNDDXRL",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "QUCIPSAKQARVDHGFFMYLWWPWITLAFIMTOBGTEBLDPBPTVRBKMOCWJSRDHDHC",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "QWOKIIGATEUPIBRDUZCONVTKHLEAVKAAIGZSWXDAOGSZRVSBKNOIJOYAOFDJ",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "QZAPNCZXSWQXPCKLCRVQENVWBODAOOJRDXIRAVHBIFJSLYFZHONMDHUCDDBD",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "RMHTCJOMRNZWPERBANGAZFYSYOVCJFCMNLMVDSODOBHIIVNTZKCYYYIDPMKI",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "ROISENLZJLPRCDIXDXLSMJPZQNLDSEFFYRBLINBDQBUJDZXIZYJKGRHEUBBL",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "RPOKNQAYXYDYGBVYRDZMCGMGEVAAJKGJJYAUXOMECEWFSDPXHFFDEXNAOSGI",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "RQCMBSZMYNDKDCDLHBTBJNFHNBVAERBWUCYZMIELIHAXHROYENWCYGWGQLXJ",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "RSODPMNJOCSNNBVXHJXPRPHNOIYCPGPITWNHQUHBIHCLFRJIZAAIFXRATLYA",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "RUHXVAYABRCVDBUFKRPUNGJUSSFCYZDORIRNDLGAEBLAXXFROJHTAGMEAHCE",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "RVCPOKMNJNWSKCNGZDKJKGPUJKTBXAEEQYNUCNVTJHFRDMWVGBLZVDHFAPHI",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "RWWDAVXXUXJPOGUGTFIXOSHVFQBBZWIJVCHZVOPWCALYUEAZSQKSKBOCOGWM",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "SAERQRBRNCAPWBCSLVOJPWJJHHDBYVSRHVVIRHSUEHERSIPCOPBHNJKHPMKO",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "SEAMBXQSAFGKZDHLBHBKFJUKQEHDNPQBNJSYIKTGJCPIDARQSJEEANZBCVWC",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "SHDOWZKAHICIQDBTXMYQBAQQVOVBKNGHIXBRIFYYDFZRCMREYSERRGUBBDEI",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "SHSIUARUKZCJRAOLZZVRRKPGLPFAFPPUTPHBWHSIUGJDMVJDAPSXWJMCMVMF",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "SIACDLAMGCKKBFGYRMSARWHREQRCIKUJTSVWZDHOVGRFVXKXNXEVDZGDZHDL",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "SJJIENQLVQUVJDKIPRCDCXJULNUCDSBDSVDLUUWDWEBDZOSKMWLXEZGCTEZE",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "SLIIOXRJPPLNNAXQETMWWZIIVLQCTOAFBJRPVSLJGBXYTWQCLXRXTFQBQJWN",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "SNHXGFAPIQENJBRGZFXBBLAZLWPCLAEEJUTDSFHLJHHJQNTTEADPVYHFHJXE",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "SNMMBTYZRYKOABGAYMPMMANWQBHDKSFCRAQGSISXNBMROWPMZLTFIYJGCLJB",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "SSXGIGWPBRCTTCHHHVJDAJJSNLACDWOKBEWIXSYQGABHFVHMEXSBBITGEOMM",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "SUORPXIGVTRVHCIWCFTDIYSANPBDWONWYJGWIFIRKHSXNRSHEBAWMUFDTOSB",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "SXTNBSFAXEQCVBZCFQBWLGLNWDICVGYWFLXBENQFDBWMUCHILALAANIEGYLC",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "SYSLIUQBRTFGDDWTXYEJWMNPSTABWGQWIDWUHUWRNFLGMOQMPEMHJJQBSTMH",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "TCZOKDTQAXCESFZIFCMVUNFWDWEAZCDGXPHJEXRHIFTSYZQJJVWNDMOFYJUC",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "TFBXNUYMSCRGJGFVWUCBYKEVQOCCSIMNVFYUWYWDQDNSUHVPSPJOSXTCXXPE",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "THCYQHEIJPODKFNSJSZABJIJDXACJPTPXFSLYTEZEBVOQZNXFFYPIEFDJSCJ",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "TKCTFAWHYTRWMBAGSKROPPJSWDACISMOHOEBWXGXNAWBWNFIFRWGTAABIKAI",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "TMPMUEYRTVTQSFRJKOOFJAHGZKRCNZQLDBRTVFFUQFILBBQXDVQBEXXAGBSO",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "UCMILNQRYYEIXBCKXPGDKZCXGKVAZBDSGFLQTZJRQDYZJKSJEOUIDLWDERVM",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "UEPJRHEDKISMHFIBWPKEKNCJBCABYJIGSCSULETBZAHFRMRDPSDFVWQAQMIF",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "UFLORVZHOPFXFHPGAVSKGOSNHZVCDLMMZMYFMEHIBEGYEZBCVEEJMOXFBWGD",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "UGWGOPXVIWHNWATYYGCDTOLLQYAALGPGMKAWOKOZOEAQVKBSUGFRGFAFOYMG",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "UIGOLKZOEURXIHUCUDHBUQPEOKIBTQNNNJTUQNANUBARODXFUEYLDFDGFYDK",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "UJHGCMSOJBPRXEHMYBFNXIFJCREDVEXGOMFPTPRHMFDPNYTZVFJCCYOCLOXE",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "UKMMLUQATKJRSDCBOLFZDYWORWOBGKAEVUUDWYJGQFIUOPBMMWCQYEEGJSNM",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "UKQXPICNESSYDCOJMLWFKPLRUJDDMKCKGNFEGWKVHERCHZJGWQCUTBEGZHLN",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "UNDZTMKFLQVWGHIZICSSRWSDZITAEHPBTTUVFJKCRFUKREULDFUJHRLCRAIG",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "UPGIYCWENYNAFANBGEBAOZYLEXVBLKTIVQAUBKHEAEYFNCWKTMILKNHBDLGO",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "USRDKITPVMHSTFIOGHMCCQLFJUSARKLIGGMQLEUGSCWSLVGYHVFTZWDBYGKL",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "UUJWHQAXRFFXDCCBVMAOBSFYUZDAINESFBGRWRSUICOKZUYNFQZGRRFDPKUM",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "UWLZROJXMUBTJHSLRIICKVVTRSHCTAIWLZGBLGYFKAHTAJBCVBTBXAQGCKBL",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "UWZTMQSTLEDWAHMDPMEJPQUKNVXBYSKWTGMAWACKEGVUBGYGKLBXFVNAMKYI",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "UXYTFCGWWAJAYCMXPYRUUWWLNOCBQRCNXQWNQOBRRDDTIBXNZSEEBTIANSFC",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "UZJAIHZVRDRTOCRJYRWVBXRBGVHBSJXFKOMYQUWROEOEYMUWVPCQOJCCVKMN",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "VIRXGDOLBEJUUCXYIBOIDAWDUKTCKBWGVYBSKZYVDHSXOUTPJQZISELDKTNL",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "VJAKKTGSNCNSDDBPCNSGLMSJAGXAGJHIEBPLJKVSHHERBGWHEADZJEUGDGKL",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "VJTXXYAIKGRMYGWKQYOOMCAYMEPBZLEJTPIZGBEMFGYPERFSRXKSJRFEUPIK",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "VKNVJQPTWFSWEABFMVTPTEJIANPBENCUETDMRSLRAHKSJFUHRQOEDDYDVBPI",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "VNXJEFJXLWBYLEDJEWZHRBYQEMTBGKLACMAOSHTLGFKJLGHXPOLCXGQDNMXC",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "VUWQOEJRCNKWGHVRYFMLKIUPENUCOGBLLFXHBKTRKAJRMSFWSBHQDRPCEPYM",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "VXKLHJNKIMTJTFHBNQJPNCJODPZBFTIDUTZUDKQNWGWCBGTCOBCHKBPDNUND",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "WGRRCEWZRVVZGDUUKKBALIIEXXJBCHMWMQPKALCQYDKMDPQWYHMAVNNBGYVL",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "WIQVTMVPPMVWFBGTPUGXNZHUPAHBOHDUKVIITVWBCBGUMTFUXWAEEAFGVPHK",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "WLGRXCCXPGXSXGREBBDGWFLIHKXCSEEXJKXWAUAGIFHTZVRWASIDSCCEHGHD",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "WLTPNUHMQDSSIENKNLZOZCRSEYHBFMSAIYSCUSYLUCVVOUOZWZDYVSOFAMXH",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "WNGHTUYOGEVHNBNLHYQRQQSEWBPBWQPCYEVODJHMKCXLSFQDAQUNSEHEBOUE",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "WORQYMLNLEYXODQMINUCKGHOZDMDZTMDIAOSJDGNCDFVQVURMCRDYLBGUIRG",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "WPPQJWIBHSQYDHOIZBVVDOSTPAQCYWRKBXWZPXUZTGNBGYTYKTJARNKEONWK",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "WTYJWIMUTDYCXASLHFPAEFNEFRNDROFJHBTCUCKOIDTUMPIWMSFZHRMEVBQO",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "WZHFEJVMGUKMIBBFJMYWTHCECSECSZKPUGPHTWZHGHPDPIXXPKSGTRIHGJXN",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "XCLVEBYTRLQKJHEBNUJDWSPWYMCALTCFCBHQQYFZJBQNENMUNLHODLGHPLOB",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "XDUFHXEMJJNWIGXMWRBCACQDCCKAGEDTZGHQHOJCNCDYXFWMTBXCGTLFSXNN",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "XFGAWIYAHEPIUAQCCULTMXWONZIAUZPMQJUTZQGCCGMBAYHFFOGAQHOBOMZJ",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "XIJYINAKVGNEEHOQQDPXQXSOPWYASSFSOASHLPLMAFJFATJTVIKSNESGXKLK",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "XMFRLSEUVTNVBHBDQCUSOUDSESYCKDJDMWMOLPKQQAPTBBKFXIXHRGVGTACE",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "XQUZVYJKEWJWJGZBBXPKDAFNDDMBHSFJOBRICGVUVDLOCTZQYIAXUWVEHYZG",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "XTGXHZSJUGUGMEJUCGBZCKDAMBXCQVBTQDWVSPMTLFVJLHPVDXZORXAESIFH",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "XTIYATLTAMISKDLANNWGBZWZADVAGODYIIOLBICNIBHIXBUSTITFTNGGMNPE",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "XUZZFJNNGTUQKGYIKKKCKNNJWDZBIGYYCASWFETQTDAAVGGONUAEHNWEMQIB",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "YBQXGIGBPVLAGFSWKJJHRAGIWVRCOJIUPCZGEUMSLCTAJDBEIIHXAOFCYUFC",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "YIEAROLLJJIOSBLBRREQYYXEJUDALUKRTCLORQRUOFZRZGEDQDCVCCFBGFJL",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "YJPCUGCBDFPMKAUFDSWRUMLDYNQBQOIXDDFTMUXPAEBLGHXGTUVBQVGCPNPI",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "YNVEPHPBVXRROEUSLQNZOLUQFMOBVLMYDPNHCLOVUEHINYVMJPHOPJICDZHL",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "YOOLEUFWKHTLRCVRVVQBFIHJFCCAAAPGSVFCMGHPGDIVYYDMEFXAYOPGPMKO",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "YQRSTMRZCYJSTACUQBSNVDLPJCZBIIVAYPUKLIFVUDSLZGORHCXNZVHFRHBL",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "YZVSUYFGJIQYDEKZXVNSXHRKRJLAWQTVOWDAXRARWBTCSMHJISGDLWCEYPTD",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "ZEDDSEUNDSLAHDMGOITZRGTEWGHASPHZFOYLPPYFJGZNFEQYWDQNBCJHIVLN",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "ZEKRXNPVXHFPDARSYHZZOYREHBHCAFFQNJWSZFALMDCPFJCLVTCPAOLBWIPI",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "ZFNGBOQZYTWHCFQYXCPNEFWRVMJDCTMIJAUHUXJLOCXSZQZUHWUJCXPFXMMF",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "ZGYXSISUGFPKHBZMKFMFEMWZIWQDLISSETALTYVFMCLSKTXOPJJBVNEGLFXB",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "ZQHETJJDNHJLXGHUUTNAZEKMZCGAHWKUSMPNOKNTCAHBMXWIWYNKTCHHBFZD",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "ZVGDAOKMCIMGOARQAUKUAKAVHTBAYWPVBOJXLJEDJHKJGTDKOXCRMRGAYRDF",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "ZXEHDKQHJQVHVFDETJEKQEFDQXCAWCJHBKRKMUPXSEMJTVQOHAOSNWHESGDJ",
+          "vote": 3,
+          "voteTick": 94161092
+        },
+        {
+          "computorId": "ABLQEBPAQPWVSEKYKPVLGJSAGILCXKKMKPTGGTPKMFDKPLMVRYWHWYZFZRNF",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "AEOVWHBPSGVRTFNILBIYYTFYSNODUVELUQSZNDCAJDNWFQPLEMAMCFEAZMYJ",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "AERHSWBOEHHOIGLKYYGNWVJXUTNAQCFIJUVZFVWFTCYVSKGRDFEUPVQDBGOA",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "AHBEMEXGJLTNKCOKPQSVFMVTZKPBKKZXWXMHJOYLNBURXMGPLDIYJEXEYFAM",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "AJNBNQYEKYSOVBWHPYEORAXVVCCDIGHTNJBDVENJUFGIABWARPIPRSYARDAO",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "ALGYNYXEIJNPVDGDGMSFLVBGISECKFJEHCWYWZQVKHUYLHXKHOSSPFOGPVOH",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "AOGWTMZMTTNPWCLAGVBSTCKKVGRBAKVKSSNYOLGTEGCVJWPAEYVRBFIGZZNJ",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "AZYJOLLMEQIFGBQXVEDTVAITPCACBEZBNPHFOCMTGFEWIXSAPTRULOWCTLDC",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "BGPRMDMVBOVDLACVVKBBLLYWYYCCEFUYZJKXZRIIVBZGFAAFCBSZOEKDXDPN",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "BOKIZAYXLBZTMFBBUSZZEAIQAIRBSZGUSDXDEZXLGGDAOBKPWIPXCXPCKXTJ",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "BQMQOSWXZQXWNGXQFZMKUIREDXZAPTYIIPIWSVLKWFPZSQFHQPWXMHJCAVXG",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "BRUSSDQPBJKGMEBZFOVYFZQEGQJDWINYHZQDCGLLYGFECNPDDGIBACZGHKBF",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "BWYNVPLBSIBDEGIKONQAAGWUCXQBCLOVGMMKTYODIAFKRHYWXYYNJEUBTKKD",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "CAINMECCIDSUFBANSHMYAMNAZBKBEOYUWAYQMGOABBLVBHCIBFVTWXQEEHJO",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "CDMADIHOXGVZIALSSUYEPVZWBEFCUGWEJHWAQVBRCCOSDIDBEQXYOJRARETF",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "CIJEAJMUHTXYKHFUAUZUSWIOKREDITFPFZSPAMSPNECPRJFQKDKFCYPBWMEJ",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "CJQPRAEMEPKZLCIHSIRWJWDMHOSCMAFLFZJQEKJLYGMXSIEWXXJAPPXCNEQD",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "CKPPBHGBYOXWHBTSLGWZFYIJGMQDUBMZMZHSHHYWDFPZZVTPEGUTJABAZWUH",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "CQOTUYFWTMDMNEPIFCAXTSPMXLHBVGLZTICKTVWCNGHOFYOATLQMXLVDDMNI",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "CQYWUFDWZBRWRBTTCOXFWBTBKAHBMQWVWYMNLITTCHXKHYXYIFVXGRUFEEGK",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "CRPDKQTFDCGWLBREOIMQXTOCCUDAPPUCEQCYKIKRXCASRLPBMXJTCNEDATIO",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "CRRNDTLSYLZZJAOENKSANMPTDJZCOAMYYITQICYUXGEKXZVOGDTITWOFNVAH",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "CTWLUSPCUVOFREIINUZUAGGUOOBDUJFKIUJZEZGRBAMVANNSLRUYLEMFQYWB",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "CTXSIKDCEOJGVDIITUVHXSNVFQJBQSEOGVEBZAKUKHNACZNVOKDAAPPAEJFA",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "CUADLPMCBZEEPDOLHFAUBRENLCQCGDUHYFORYCHLVAASBXYZXTEDIXBCNHJN",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "CUJFJHFTWOKFPEOXLYROVHZLFFBCAQCSWHZZCYURIDYTCOODRCPJMPTGRAIK",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "CWQBNFVJYVRLJHGWGRQEJOZQFEOBQGWKSBCMZNBQWGVWMAZSBPJEUPBAOXCF",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "CZLTDCCGHYFMZEZAOTXDQQKLEGUCCHCZYZNDKDRPQECMFSWQBEUQJHYEYJMF",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "CZOYXWTZUDBFHDTAIKYJUJRMSIWBTQIXKSHYIMBRGABKIVDMFQVFWQHDZZFG",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "DBZSMFKTZPVVKHDOVSTNBYRAHPNBMRSPPVWZSOCDCHVZSIEERZUXWWVDWUNC",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "DDUNQGMDSHSWEAHOIOLJGKICWATBNMXBWUWAJCYQVDDIYDBPXJFCMCEARKVG",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "DHJAEIBQHHYBFHNQLKUYVNMORSKDHFONPGHQQAJOMABTUHLAEQLPSCDFYVTO",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "DLYUCNOFXNZVJDHQKNBBMPZZZXBBTOAVMDYMOZMLVGXQPSLAFVNRMIGCNPRJ",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "DMNQDLXEETTFHEYCVDSRGWFXMPSBVICHNPHMAZRGMAGGVWJISUAQBFGGWSGJ",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "DPXCIPHVKSQUQGQGCYLMPLMHZASBHDPNTVMFJRRNNCRFUNXNYURMHOEFZDVI",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "DQVKXURKNCTLHCITSBFGWAYEOLPBQXSGEBDNTHFSNGYRTYALJSLUCXFBRBGB",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "DWCCGZITWYJAKFGUUWUFJNOUBAKCSQZWXMPTQDZUHEJIIQYSLGVKJCYBYXFL",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "DWJHWPCSCIDAFBKIJTYVNRBTDZHDAZNAILGZOLFKUACCKBVRNDUNNBXALEFI",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "DZNEJLYQYMEJKFMDZABRQBOLGPXCLMMCDIEVMRYDKAGGTJYEJSLDDKVCWWFH",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "DZPMFFASKQBFVAUPNCQTMBPVFWABGLHSDCKAUWMDVGKETGCYTBMOEYLAAAKO",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "EBAQVWJOMTLDNAWMVJNGWEROZLWCYYSKLFCSNDJYPGFTJPQNPVUZMSIBXFYB",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "EBKUMJUSBBVENDINMWLJVFDHZTNAQXSCSJHXTFYCUCLXFYNQRFTMBHCBKWSF",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "EFODULUJAKAJFFGBVTEMYXAIAPMBJJWXTMVAFFJUNBWEWFVWKWEGSLIASBDG",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "EKGVEDASDUGFTFWAHVDBOQZVMPIAYVTPJHSHZAKBAARPUZIIVTMBOTVCPJRC",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "FANAXVCCUFWYMDWFJOWWGFPISYPDAHUZULPJIECIGGTIQFQBHQPIBHHBNQFF",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "FCRJDGJGZTZPTCJGYWNEYWJEJIBDCELVHXOFAFVIACKBLFGMVBMFVLTGDBGC",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "FEJQQLXWUBHGGBRSTNBYYXSIAMADSBJZHDFUYFUQQCLKXYQEYGZTCHLEVUBL",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "FFCWUVVWCPOUVCJNLUXBYQHEFNTBKVDPTVFEONXXNETCQTTNMXURXHHFSNEO",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "GAJLCQUDBBZXWCKHBMBDBXDRIRKBDRKPMHYITAZWICPEXKJLXXJHJZTDLNUB",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "GBCGWRTOPSZAEDWXFOSCXZQMPZVBNQJLDVCGSSXOQBIOPMCQQZGPVBJGMPWK",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "GCCZNJYYLNUIDCJTNQNDVJCBMCMDKTPYMWADYPZGBGFDFZJKSITASFDGZFUD",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "GEGDATPNIIVRPFMMLCYAZCJTLBQAKRQXMYBFNZWLWAVZHANBLJISYMGBFVWE",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "GESUVXXVDMCVKDAZWTQJGQABHKDCDJRIVOWBSVGKLBJPMGRMOPAHEXCCPWJC",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "GETHKBYXHNRKRDRJWTSKCPHAHSCAEAVXBAWSUECKRAGCULNYMCGWSGREZBOD",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "GFLPZYWDLRFRMFNHGJSFQIOBJICAOWHOLLICMDNVXDUPOIWTHYSBIAEFYFJE",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "GLKPSVOFKHYMLAXRBIZUWEYWRZHDKODHCWVPMUIZBCUMTPTWRXMKGKPFNRAO",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "GNJLCMYLOJSTHCBRBUHRYWPXBDEAEYEEATOMCPOQAACKMSZHQBTESYDABPRI",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "GOYLNRVHACUSJHEMSLNUEVLNZNEAFOQQMELCKTEZQDLAUGHRSCLPEWOGHVKA",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "GQXLHDTYLJQMRCKHFCEXVVEDXXGDTLGBNVKHEIMHHFOWQXLJHBQCHPQDTFUE",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "GSWIINNGIOSPTGHWSMIZOAFNHYMDZPXNVCHFWYGPZADZQAWNEECWDSEFXAUE",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "GTORIHYAOQTAVFVWETWOMZTKRPJABSVPZWFOCDAFVDXDCDXIQXUWLDADXXMD",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "GWFKSWXYTQIKPEAESTAOYYJEDPMBBYSKVWBFKSRECDKEHPBONITCQXRDSWHG",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "GYSJGMDVXOZAYAOISLMVRDLLWRNDENNZAGNJLMWXJFPYHCZJYADPVOYCBGBE",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "GYZOLHURFLZCGDLMXOQEAJKYPFAAUWAHNRSMIMGXWAXCKEKCNVIHZSMAHWTE",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "GZGVXWKYGYKTJCBLOWMVOHAZHUTAEKMVCQLEAPMFGCJZVZUHSWTXISCCGXGI",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "HAYHKEZURKLNCGKSRBOZTWZBKGZCBLVVJAMORJRATASXBQHZIJWVAOAHXYYF",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "HHFHTVUQKQZCLFCJARSNXBMUPYUAQFWZZBQXGMFTAHKWEVZWUJKCTOXGIFMH",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "HJFNIHDVVWJLVGMLZROBMOJLQEPDVKYFDPFMSBWHTBKWOBLPBGVGSQEAIVKL",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "HJPLMPHRZHKHPCIKWLBIEIGNPQHDVSNNOTRQHVMWTEBFLHRCCTIENDXAYFMO",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "HKXMZUHKHOVLCBSOSYCSCRJOOOJDVZRUDMMVWGTCUAQLLZRNVVNTPETANITL",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "HPRNEXUXOFOVYDNGQXNEOIVHCSKCFHLREATKPWMVRFMEQQAQFGEHAGPBLAOH",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "HRDIIENAEBBFPFPATQQTIECLFOJAZSAXGMTWUDDKNBZNSHIRRWNEHGBEBAIH",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "HUDUMNWMDHJNJBJSMWFHJWIQABNDYXGRZXJBOGZABAIDQFIDTQJIUUGABCQO",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "ICXIUJWHPYZGBFOYBQWLMDESALIDHTFDSBINWCXEWDZIBYOWBYJNKANAFCVD",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "IECZEJMRHQMGIBBREKIQPPYRVDLCBRLMTOEBZDDDCDGSNMJHOLOZKFOBFDJH",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "IEHVRNHQRKGYTFHUWQHOLMAGFVLBGUCQIODJZQSTTEUEBOSYVYSNPJICQIEB",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "IEVRZDRTUILXUGLJPUQSFGGGHPADVBKSJQHHOOTQYGSGVJRNBOFEBGKCXMMF",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "IGFYLNHTAEBBEGMKVRXEVEWMKRNASPASHTHAQFEZKFODZOIWQPVDBQLGZAWH",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "IHSWXFKEUPTGVDMKZMDJRJFEBWHAUYSTHRBVBJDWCATVHLIGRWLZKGYDSNPG",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "IILPOTVCLHSCRFPWMZLVUNKGGOABEUFHEYNIDPFLECWROCSGZFQLAFGCLBNJ",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "IOOQSNNGTCXLHGYMDAOMXWQRCTOBYQQOAHIIKIGMQGAQDZFWBAVVXRIGVEJB",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "IPJQHEUKFTBQPEDMNBJMPSGGMWBBQVASEKRBHTHFJHTSJDYSATXCBPGGHGTF",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "IPPBWVSFRRQFQBFIXJOLLJNSQCWAKXJFQKFOZGHTHGKCJRGCLQBCQOXEMFQD",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "IQXNXPLEQTDYUCZVFMGEUPXDDTDDQTVCWHNBLWPKQBGMCAPCUKCLTHIELZVA",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "IVOLYSRZGKYEXGKGYWMALPEOBMQAEWFVLGMGAFXIRCEGEMMGISKIAKWCMGNG",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "IWMRGJRDAXRTEGHHHZRFODXPNVWCCHVNPSTHTYFCGBFOMLOOPJQQBAZFSWFJ",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "IWNJVKPWOMQNTCYGLSDWXKISYWICCFFQAMTUBIFTBEEKOYCJOTNXRBBHTGMK",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "IZRKLCIUKWCXICDMCSZHPVOCFVEBIAOZGCIHSKNPBHLTMFASKEMPRXPCUIRI",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "JATTIDHJKIZPCGERBWONFCXNEPIASWNADYCXUHBNRFCAZGAIQTWGDPLAHMNJ",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "JDGUGCWFQMEWECEQNCGZGMBRERBCSAUYBAIRJTRKCAGKBFQKKTGISHRETSZD",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "JDYOJOQKJSRLFHWUCOWEYEWPPFZBROGWHDWZSQQBKCSGKSLKXSRFGJAGPAZM",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "JIQSVRZKQYASMFXKRHGOGVKAVNBBHNONVHDGUELVOELTTXOOFGBIKCRGSDFE",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "JKMMUKNFHZWRPBQFWCHOFALKQQODHINYWXKADZCSLFSRLVVFSGRCJAXBFKJC",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "JQCWZFXUENZSRDSADPBYRSUNSHDCVNFXCMWUKNQSTEEPQTUEIYZGLAFHEONN",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "JRXELBEEFTSDCAFLICELIZHXJLQCJOCZLJLZHNSPZBMJJCXZGNFOTDNGRHQJ",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "JYGMMIAHDTWQACWFKIWAZHUEPXLBHYEUHPRDPHNDQCGRIZFDWVUWJJYDUNRO",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "KAOTDMJZJWDWQFZHSXHENBKXXEMBIDHIZEOPSMLNQFMFYUDZOQNVYIMGUEIO",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "KAUBIGAVXZJYNGBWRBOBMKQRHCOCCRCQFRPSXVMMOCKWUHGHTQLRUOGADNHB",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "KAWYIJKJAKNTSDBSRORPVBVEFGKDBJJORXGVGSPJFDYPJVGRNSVYFCPGYKFF",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "KCGNEOBPBGCLBCGRTOTSESUURVUBSRSATOGCDZTXQGFWVJTDXYVTEYMEUTXO",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "KIVYAQVHRNJJTEYTTEFTYZYRUBLAVIMZMUUWKNQWUGQQKOGFDPTQOVXEIVNA",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "KLCSXJQAPXUGOBEQKCQOHUDKHUMARXZJTQDWQBYCVBDVFZBXYWPBSRCHHOTH",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "KPGHUCJITSRPQGFKTSDLYETFKXWBYQJIYNUJJOVPOCLSEUZWNURCRLUFKWCI",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "KQBHNJBUXAQNTAQHXVHMXKQABWCCNKHTYLRPYUELDHZUOHZQKHKTDCDDZVIC",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "LCJRGXYZFHGQFEMEVTQFJUPSYSEAVLLQGMJQDWXXPAQYETMUAWZSFBVEUOYA",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "LDLDXDLTALIOPFGXETREZVDCBMSBLVBVDGCNGWBOHGRTBMTMWSRMHMXGTVIH",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "LLAAPKOPJAYQBCHNPYRTLXAEVFVCMGYGHBRXPWJOXEODTLJCQILIBNWFFHWL",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "LMUMFYPWMRWBEFQAHXVFFXGSCQZAJBZPTDPSSEOLCFHDMQMNNYFTGQKGGMPK",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "LNDLCXWAKBZPEGSZZXUMJWTBXWFAQRAJWGCPSGEPVAPNGOKKGSZSJUBHHYSE",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "LNEZTLFGAOQAHHPEVYUJAGYGKYGBMXCKHVZZXQFWKHBEJUFCVLUMOWFAPDXA",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "LNSGNYJSZQKGGHBJLQCWSYHXVQLBGKANDREKSROTTBACCRYRGHQCZHKGCHWM",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "LOKCCXYZHAITAFMKCSLLQARYZKBADTMDPHCNLAWBACKDWLYXDYCPWKUBIDMI",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "LRFHJJZKPWYUACIPHDVGEOHAYLABGRIEEUGLEMAYWBHSRFMMGWIHDJHCTVRK",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "LTEPISCRJBFHUANSEWLNDTWETMXAHOMMVOWELVFBQBKHFYBFTEYMWKAHWMEO",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "LVDAPYOFARALAHZSAEIAAKHJJUNAWMOMJBHFKKVIGBJHHGPFNBRLKTAABCRN",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "LYLCTJVPSWGYFCXUZKSUABMNXLJDEYOBVPWMNLQEDCKOGYXZNMLYHQEHFRAA",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "LZJBRWFNDODFGEHSMXQDUBEWFAOAFDJKFEUJVIZAREQVLDTYKXUMPFODYZMG",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "MABKFQHYYCTLLBYNBSSRVWAGLXYAUQMKUTEJHRHBFHAELAKBVJDTOQWFBARA",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "MAVJGIZDEPROVBDQGXWEMKJSHXRBUJXYGBLPLKDZDFUZGMXIIKBDHXQFDSQA",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "MENZIFTHSHAQRAOUTPGDUQPNVQFCKVIXFPVVCMVAMAEXBJLBWOIMJGWEADGB",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "MIIRQZVTZRQEAHBBCORTTTXABMUAGWWUJOKJOFCSUEYPFPTJXMSCQFRCAFQH",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "MJEXPBBRZXLPDHKMBKNLVQHICJMDOHCGMJMASQROMFUQUPLIXMEZWGICBTGE",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "MLBXCWTKPZHIKFLHMPAFQMOTVNZBMBMWMJEIRZLLXFZIDEOCTNXNKXCERTXI",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "MOHUJAEECFULSEKHDORGMAHTGFQDSSABUZMFHATKKGOOAZMNKJLHREVGRUCJ",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "MTJWUDDNFHJIWCYPRCNZUGGZUOECOHWFDZFIQBIWRBAQBCKABLXKALAFYTEK",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "NCEMSZYDUEPYMESMDJOWODAZZUGCOTGWPYZCLZSZOETPZCQJKAVSUYJGHGUG",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "NEPKGNYEEXTBMFIRBDTXPCTAUPGBONTRMSHKQFREGBSVFUPIHANAORSAKZSO",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "NEZEOKBKLTVWCGPDWTCBOMDQNUECMBZEXMUUZQDPUBWGTZZWAOFNYUZEZTII",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "NFIGWRMEBSBESDGZZVGXFTDJMDDBKVREVGBBHFKBWARQPTHIKOKDURMGPNLE",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "NFVLQLLQRWXQHEHPEZLQHWPJWGKDEXBFAMUDSKJWWDQQGVVPBTVLLYFEASYI",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "NHXMRJUVZEXQFBUGJEHWXFHIOAHBNCLCWGQBPUYVDBNVBMROGKVXYPAHDSBN",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "NIVFMWHHOQZNHANAHOGAGUSZVCZBMZOWXQGNFJFWWDBYKYJMEBOEXLXDSPGB",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "NKBPHUHOTFXXMCCEELYCWMHAYETAQWGMRGCVJZHDAETIKLTZTGEQNGMDSOJA",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "NSRDGAXLNDYPGAETIKZNBEDBOEOCULLHUILBYRACMBFLRTAZZIYQRSJGZQYN",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "NYLKOIEUXEVWRGJEOHQTWWTYHMEDODJTFTRUTDOBKGZSKUJKTOMYHNCGECJK",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "NYXXHOKGNXYQEEWNUMCFSUZRQLFAZBHQRMYWROPNACHZBUFDBLIHVCGENBGJ",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "OAECVPXOAMAKJGYMGFGQNHAVUZNAXCLCWYFLKJAHIHQBPVAXZVNGTDNCICSG",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "OEHZBEYJVVYOMEMBDYOYMNKWVMKCGBBRLITFRETVBAXLQNBCDPUCXABHEAOD",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "OJGSGALCRNZVKFIVWPNICWIJCVIARXYUIRKAIVTBJFQXKDHBCBMZOIRFVCMJ",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "OKKPQPDDUWVXCFJJZJWSVHVSXRDDNXGHEHXPYFGTRDZIPUDSNKGYWAUGJPSM",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "ONLRBHMKUVFZNAOFXQYHEHKPZOFAMMEREWPNNMQSFDAAZTDRNVULGOECSVDN",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "OOQLYLNFURQYKAOIPICEBULUCCKCXDCLEUFNYKZOCFYOSIYTFCZXHGKAWUZF",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "OPBHKTXIBNCUUBCFCJNFTJADHCRBQCHULCNAERJMBAWNBMZAISLWOEMCVLTA",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "OPVCEHBRMYDDMDCCAYGIFOMPHMDAOPPZDJTTDPYRREVNHYONATCLCERFJUSJ",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "OPYSHFOUSCUXBHBPSPCLEBAOFRNAPKIXJLJWWNUKZCKQBRKBORWGWNZDVESM",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "OQHUWZQFOAVKIBEDGNOEINXSSZFBIISECSDWJZWAPDHKUKROLOWKKAKFWMCO",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "ORWVKWCRQRYJYDFPDHZCWAPNJTLBMHWIXIXFOINCDFRQEPSLZSDSBPTDXCCG",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "ORXZKEJIZDIIIGXXJDFQJQLBPPTCLVEYIGIEHOTBTDJQLJNSMVKKENKGLUGG",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "PDDCPKXVBFYWPETKNBAAPEABMSKAMEOWUILEEIKVJFBLYNRCIWKGNFDCGTQG",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "PDIXNDBFWQOUBFVCMRRHPKAUGQHBEATGELRYMNONNCHHHAWKAFGITQKEUJVN",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "PHUSWKWDPHZOHCHWQUSFXIUZAOBBSQAATGBIWYGYHFGJEHDIYALBTRJDCRUL",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "PMFWKMRMMWXMOELCUXJONHBTTLFAFQAQICISTXMFHHTXBTIZPZMRCWQEFLTO",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "PNXRGEMCIPCLNCSSTIWOVTBXBRMCGIGKIPCBMLIJRCRRXRIWLBFJWUKGTWBB",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "PPDDVDPJKTSYPAQTNKHEKXGQQXXCINGNEFLGABHORAMYFZLLGNCWBFNDEAKH",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "PPTYSSQVVNADGFBNCBBMSPEEEJVBNWZSPWMXYOKCGAVNIAUYKMSDVBFFXUKM",
+          "vote": 3,
+          "voteTick": 94161091
+        },
+        {
+          "computorId": "NGDLAALAAKJEYGLNHEKXFDYTPSLBSBPIFGUMKGKULCYYCRZIWLMDTAABRETJ",
+          "vote": 3,
+          "voteTick": 94161086
+        },
+        {
+          "computorId": "PSYOTHEYNLJVKBWASBNZOBUEHKSCZXAOOCEWGVWXZCCIWOJIMQIWDWKHFRBM",
+          "vote": 3,
+          "voteTick": 94161086
+        },
+        {
+          "computorId": "BDELDZPUWRWRSDXXLRSGJELETWDCLGORVAWRMSHVRFUKBZGEWYAURKVAGPTF",
+          "vote": 0,
+          "voteTick": 94102978
+        },
+        {
+          "computorId": "CHRAEVHBGGBBHDJHVHKGQYLPSJLAIOPDVRUIAFFLHBPATWLDDRPEWSVGQZNG",
+          "vote": 0,
+          "voteTick": 94102978
+        },
+        {
+          "computorId": "LCMCGXSTGUYAKBYCAWBZHMEPJRWBTVZGMAQGYEFPHCIVCXUCNHNOSDPBBKSM",
+          "vote": 0,
+          "voteTick": 94102978
+        },
+        {
+          "computorId": "OZSVQEILBDPRJGVCVKPZOELFQELAJJTRYIDYQVKLWDTHRESTSWONVEKCEVOG",
+          "vote": 0,
+          "voteTick": 94102978
+        },
+        {
+          "computorId": "VLYPDCZIFTREPEMZRGRXCDECNGRBCXYDSOXOZLOBIGNLPDAMEIXGAPKFMQKI",
+          "vote": 0,
+          "voteTick": 94102978
+        },
+        {
+          "computorId": "AHCPHNNFFJHWIHUMCNSVDIRQVKKATPMXRDWSUOWQQFPLQURFBBEJEGEBPUIB",
+          "vote": 3,
+          "voteTick": 94102965
+        },
+        {
+          "computorId": "BJLDMNGGENZUNFIAJDASAWVHPOGAHWPUENYGGYDBTEAZWQKPZYWUTIAHTVHN",
+          "vote": 3,
+          "voteTick": 94102965
+        },
+        {
+          "computorId": "GBXWRZLMQRDHNGWUBXENLQDMQGBCQSQZAVBWQGZSUCXXXSPQTFDHFFXBTVCE",
+          "vote": 3,
+          "voteTick": 94102965
+        },
+        {
+          "computorId": "LVLVVSMYMJNRIAEVTPFLVVMXQZNBUNWRHWLDMSZCZGEBKBHFRYLAJXDAWROM",
+          "vote": 3,
+          "voteTick": 94102965
+        },
+        {
+          "computorId": "VDIVVFNCNGJJZEOUAAQISRDLYGLCTGXBFVQNCUPARBAGIXGVACLUWDFDPCXH",
+          "vote": 3,
+          "voteTick": 94102965
+        },
+        {
+          "computorId": "XRPEJUHJQZGXMBFYZOKHLGJCTDPCJFGSRACBUQRSCBUGXBOFKXOWIQXAJZRO",
+          "vote": 3,
+          "voteTick": 94102965
+        }
+      ],
+      "computorIndex": 0,
+      "contractIndex": 6,
+      "contractName": "General Quorum Proposal",
+      "epoch": 244,
+      "hasVotes": true,
+      "isSubscription": false,
+      "latestVoteTick": 94221106,
+      "mostVotes": 267,
+      "numberOfOptions": 6,
+      "options": [
+        {
+          "index": 0,
+          "label": "Option 0",
+          "numberOfVotes": 5
+        },
+        {
+          "index": 1,
+          "label": "Option 1",
+          "numberOfVotes": 0
+        },
+        {
+          "index": 2,
+          "label": "Option 2",
+          "numberOfVotes": 0
+        },
+        {
+          "index": 3,
+          "label": "Option 3",
+          "numberOfVotes": 267
+        },
+        {
+          "index": 4,
+          "label": "Option 4",
+          "numberOfVotes": 0
+        },
+        {
+          "index": 5,
+          "label": "Option 5",
+          "numberOfVotes": 0
+        }
+      ],
+      "proposalId": "239a9d13-708a-43b2-94c7-e2233b3b20d3",
+      "proposalIndex": 45,
+      "proposalTick": 94014823,
+      "proposalType": "GeneralOptions",
+      "proposalTypeNumber": 0,
+      "proposerIdentity": "CVSWRRXBYCECBCZWWGQLJNMKHHLDAAIPYRQVZZFLVERGUCWNCVPNRJWDPTJM",
+      "published": "2026-12-19T20:41:29.657",
+      "publishedTick": 94014823,
+      "reportCreated": "2026-12-23T12:33:12.7784256Z",
+      "resultSummary": {
+        "0": [
+          {
+            "computorId": "BDELDZPUWRWRSDXXLRSGJELETWDCLGORVAWRMSHVRFUKBZGEWYAURKVAGPTF",
+            "vote": 0,
+            "voteTick": 94102978
+          },
+          {
+            "computorId": "CHRAEVHBGGBBHDJHVHKGQYLPSJLAIOPDVRUIAFFLHBPATWLDDRPEWSVGQZNG",
+            "vote": 0,
+            "voteTick": 94102978
+          },
+          {
+            "computorId": "LCMCGXSTGUYAKBYCAWBZHMEPJRWBTVZGMAQGYEFPHCIVCXUCNHNOSDPBBKSM",
+            "vote": 0,
+            "voteTick": 94102978
+          },
+          {
+            "computorId": "OZSVQEILBDPRJGVCVKPZOELFQELAJJTRYIDYQVKLWDTHRESTSWONVEKCEVOG",
+            "vote": 0,
+            "voteTick": 94102978
+          },
+          {
+            "computorId": "VLYPDCZIFTREPEMZRGRXCDECNGRBCXYDSOXOZLOBIGNLPDAMEIXGAPKFMQKI",
+            "vote": 0,
+            "voteTick": 94102978
+          }
+        ],
+        "3": [
+          {
+            "computorId": "AULMJQSEVMKWGHKXLGRCTUJZVBRDUTNEFILMMXMNTDBIFXPRTEFRSRJGBTLI",
+            "vote": 3,
+            "voteTick": 94221106
+          },
+          {
+            "computorId": "CVSWRRXBYCECBCZWWGQLJNMKHHLDAAIPYRQVZZFLVERGUCWNCVPNRJWDPTJM",
+            "vote": 3,
+            "voteTick": 94221106
+          },
+          {
+            "computorId": "FJYAAGIJDDWTKHUFYWOXTNVHOIYAWSUVUYWWRAZFNFHUFGFGKLNYQKDFNHJD",
+            "vote": 3,
+            "voteTick": 94221106
+          },
+          {
+            "computorId": "FYCYNTJQTPLEBFWCVZCSFEYOXVKDWMFHPUAQIJSUBEHIANYQZWVAEDXEXYLA",
+            "vote": 3,
+            "voteTick": 94221106
+          },
+          {
+            "computorId": "IABSLOPRQEIBGFTIVTZPOTAFUZFCVFYEBLOXASKZLFTDCKJGSFOUOLEAFKWI",
+            "vote": 3,
+            "voteTick": 94221106
+          },
+          {
+            "computorId": "IKWCYNDVVGRPPCRFXGIKNQIXZZVANBFBRIZQHPQLTEROFSHWXITOCLGAGQDI",
+            "vote": 3,
+            "voteTick": 94221106
+          },
+          {
+            "computorId": "ITKCZTSOGIOSJEKKKVKEVFZQGBGCAXYSVHFGGGBTGGZJAHPNOCTLORIAHTUH",
+            "vote": 3,
+            "voteTick": 94221106
+          },
+          {
+            "computorId": "KJIWXCJTXHYYEDILJIPGGFSUWAPBFKGRMJEFJZDRCFVNGPYHVHPZJMADPRIA",
+            "vote": 3,
+            "voteTick": 94221106
+          },
+          {
+            "computorId": "LGHNVOMXSUKBPABBEQIWEJTAQRPCZEORKFLCOOTBCHEULKXZTSZNXLSDCXPE",
+            "vote": 3,
+            "voteTick": 94221106
+          },
+          {
+            "computorId": "VMINZRUBOIQWYGFNGYIBWRRKGMJCYAEGZHJCPJCMMDBPUVVFQCCDMPXFXFSM",
+            "vote": 3,
+            "voteTick": 94221106
+          },
+          {
+            "computorId": "PVGRRLUPNMUITGBMDAUPOZWTKFDBTSASUVUXVLFLBGBZBAAPIDWHAQLGRDFB",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "PXOCWEYIDTAVJFKGJDYNQNJNTLFBBLAAYASFDRVFVBWSOBJMUHTCKIOCROEM",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "PZCMPRBEMOMBTDTSDNJVKWHDCAUCUGRTIULGFEOKPGFXPIFMTZPARRBDASAH",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "QAUFNCASWTFPNCMPJQDYFINBKUEBNIBWCNFDSRBGYGFNZYTRSREKZBYFQIXG",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "QCDTSRUWAMUJOGDXMLOSNRYNGHJAIVRUAWHSDJFVWGFWZSVHGPFSILHFMFRO",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "QELQGLFPTDWPSFSZWCZUKCTKCUQAXQJPDXDJWQFEPAZVGIBZQDCRVQCGLBWG",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "QIXKUMEDPGJCDBYGWBGXBEQQVSGCHRDYFMNBUZZVWDKNKLKDSSIWUBZDYPRB",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "QJGBIGUZNIQBSCQRVFTRZJNVVZUAVDDGHLBZSUOKAALOQILIBKPUQPIBSCAB",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "QJOVPKPRBEBKPEOCHMTVLJQJXMTBEWKZERNEZMSIWDHOHLKPZGCVDCKGFMVK",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "QQSHZBJUEFHKPGDITVPLTVKLKHTAPMKJQJZNVFHISDJCAWACYTGDCBNDDXRL",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "QUCIPSAKQARVDHGFFMYLWWPWITLAFIMTOBGTEBLDPBPTVRBKMOCWJSRDHDHC",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "QWOKIIGATEUPIBRDUZCONVTKHLEAVKAAIGZSWXDAOGSZRVSBKNOIJOYAOFDJ",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "QZAPNCZXSWQXPCKLCRVQENVWBODAOOJRDXIRAVHBIFJSLYFZHONMDHUCDDBD",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "RMHTCJOMRNZWPERBANGAZFYSYOVCJFCMNLMVDSODOBHIIVNTZKCYYYIDPMKI",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "ROISENLZJLPRCDIXDXLSMJPZQNLDSEFFYRBLINBDQBUJDZXIZYJKGRHEUBBL",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "RPOKNQAYXYDYGBVYRDZMCGMGEVAAJKGJJYAUXOMECEWFSDPXHFFDEXNAOSGI",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "RQCMBSZMYNDKDCDLHBTBJNFHNBVAERBWUCYZMIELIHAXHROYENWCYGWGQLXJ",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "RSODPMNJOCSNNBVXHJXPRPHNOIYCPGPITWNHQUHBIHCLFRJIZAAIFXRATLYA",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "RUHXVAYABRCVDBUFKRPUNGJUSSFCYZDORIRNDLGAEBLAXXFROJHTAGMEAHCE",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "RVCPOKMNJNWSKCNGZDKJKGPUJKTBXAEEQYNUCNVTJHFRDMWVGBLZVDHFAPHI",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "RWWDAVXXUXJPOGUGTFIXOSHVFQBBZWIJVCHZVOPWCALYUEAZSQKSKBOCOGWM",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "SAERQRBRNCAPWBCSLVOJPWJJHHDBYVSRHVVIRHSUEHERSIPCOPBHNJKHPMKO",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "SEAMBXQSAFGKZDHLBHBKFJUKQEHDNPQBNJSYIKTGJCPIDARQSJEEANZBCVWC",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "SHDOWZKAHICIQDBTXMYQBAQQVOVBKNGHIXBRIFYYDFZRCMREYSERRGUBBDEI",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "SHSIUARUKZCJRAOLZZVRRKPGLPFAFPPUTPHBWHSIUGJDMVJDAPSXWJMCMVMF",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "SIACDLAMGCKKBFGYRMSARWHREQRCIKUJTSVWZDHOVGRFVXKXNXEVDZGDZHDL",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "SJJIENQLVQUVJDKIPRCDCXJULNUCDSBDSVDLUUWDWEBDZOSKMWLXEZGCTEZE",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "SLIIOXRJPPLNNAXQETMWWZIIVLQCTOAFBJRPVSLJGBXYTWQCLXRXTFQBQJWN",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "SNHXGFAPIQENJBRGZFXBBLAZLWPCLAEEJUTDSFHLJHHJQNTTEADPVYHFHJXE",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "SNMMBTYZRYKOABGAYMPMMANWQBHDKSFCRAQGSISXNBMROWPMZLTFIYJGCLJB",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "SSXGIGWPBRCTTCHHHVJDAJJSNLACDWOKBEWIXSYQGABHFVHMEXSBBITGEOMM",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "SUORPXIGVTRVHCIWCFTDIYSANPBDWONWYJGWIFIRKHSXNRSHEBAWMUFDTOSB",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "SXTNBSFAXEQCVBZCFQBWLGLNWDICVGYWFLXBENQFDBWMUCHILALAANIEGYLC",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "SYSLIUQBRTFGDDWTXYEJWMNPSTABWGQWIDWUHUWRNFLGMOQMPEMHJJQBSTMH",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "TCZOKDTQAXCESFZIFCMVUNFWDWEAZCDGXPHJEXRHIFTSYZQJJVWNDMOFYJUC",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "TFBXNUYMSCRGJGFVWUCBYKEVQOCCSIMNVFYUWYWDQDNSUHVPSPJOSXTCXXPE",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "THCYQHEIJPODKFNSJSZABJIJDXACJPTPXFSLYTEZEBVOQZNXFFYPIEFDJSCJ",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "TKCTFAWHYTRWMBAGSKROPPJSWDACISMOHOEBWXGXNAWBWNFIFRWGTAABIKAI",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "TMPMUEYRTVTQSFRJKOOFJAHGZKRCNZQLDBRTVFFUQFILBBQXDVQBEXXAGBSO",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "UCMILNQRYYEIXBCKXPGDKZCXGKVAZBDSGFLQTZJRQDYZJKSJEOUIDLWDERVM",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "UEPJRHEDKISMHFIBWPKEKNCJBCABYJIGSCSULETBZAHFRMRDPSDFVWQAQMIF",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "UFLORVZHOPFXFHPGAVSKGOSNHZVCDLMMZMYFMEHIBEGYEZBCVEEJMOXFBWGD",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "UGWGOPXVIWHNWATYYGCDTOLLQYAALGPGMKAWOKOZOEAQVKBSUGFRGFAFOYMG",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "UIGOLKZOEURXIHUCUDHBUQPEOKIBTQNNNJTUQNANUBARODXFUEYLDFDGFYDK",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "UJHGCMSOJBPRXEHMYBFNXIFJCREDVEXGOMFPTPRHMFDPNYTZVFJCCYOCLOXE",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "UKMMLUQATKJRSDCBOLFZDYWORWOBGKAEVUUDWYJGQFIUOPBMMWCQYEEGJSNM",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "UKQXPICNESSYDCOJMLWFKPLRUJDDMKCKGNFEGWKVHERCHZJGWQCUTBEGZHLN",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "UNDZTMKFLQVWGHIZICSSRWSDZITAEHPBTTUVFJKCRFUKREULDFUJHRLCRAIG",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "UPGIYCWENYNAFANBGEBAOZYLEXVBLKTIVQAUBKHEAEYFNCWKTMILKNHBDLGO",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "USRDKITPVMHSTFIOGHMCCQLFJUSARKLIGGMQLEUGSCWSLVGYHVFTZWDBYGKL",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "UUJWHQAXRFFXDCCBVMAOBSFYUZDAINESFBGRWRSUICOKZUYNFQZGRRFDPKUM",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "UWLZROJXMUBTJHSLRIICKVVTRSHCTAIWLZGBLGYFKAHTAJBCVBTBXAQGCKBL",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "UWZTMQSTLEDWAHMDPMEJPQUKNVXBYSKWTGMAWACKEGVUBGYGKLBXFVNAMKYI",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "UXYTFCGWWAJAYCMXPYRUUWWLNOCBQRCNXQWNQOBRRDDTIBXNZSEEBTIANSFC",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "UZJAIHZVRDRTOCRJYRWVBXRBGVHBSJXFKOMYQUWROEOEYMUWVPCQOJCCVKMN",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "VIRXGDOLBEJUUCXYIBOIDAWDUKTCKBWGVYBSKZYVDHSXOUTPJQZISELDKTNL",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "VJAKKTGSNCNSDDBPCNSGLMSJAGXAGJHIEBPLJKVSHHERBGWHEADZJEUGDGKL",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "VJTXXYAIKGRMYGWKQYOOMCAYMEPBZLEJTPIZGBEMFGYPERFSRXKSJRFEUPIK",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "VKNVJQPTWFSWEABFMVTPTEJIANPBENCUETDMRSLRAHKSJFUHRQOEDDYDVBPI",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "VNXJEFJXLWBYLEDJEWZHRBYQEMTBGKLACMAOSHTLGFKJLGHXPOLCXGQDNMXC",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "VUWQOEJRCNKWGHVRYFMLKIUPENUCOGBLLFXHBKTRKAJRMSFWSBHQDRPCEPYM",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "VXKLHJNKIMTJTFHBNQJPNCJODPZBFTIDUTZUDKQNWGWCBGTCOBCHKBPDNUND",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "WGRRCEWZRVVZGDUUKKBALIIEXXJBCHMWMQPKALCQYDKMDPQWYHMAVNNBGYVL",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "WIQVTMVPPMVWFBGTPUGXNZHUPAHBOHDUKVIITVWBCBGUMTFUXWAEEAFGVPHK",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "WLGRXCCXPGXSXGREBBDGWFLIHKXCSEEXJKXWAUAGIFHTZVRWASIDSCCEHGHD",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "WLTPNUHMQDSSIENKNLZOZCRSEYHBFMSAIYSCUSYLUCVVOUOZWZDYVSOFAMXH",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "WNGHTUYOGEVHNBNLHYQRQQSEWBPBWQPCYEVODJHMKCXLSFQDAQUNSEHEBOUE",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "WORQYMLNLEYXODQMINUCKGHOZDMDZTMDIAOSJDGNCDFVQVURMCRDYLBGUIRG",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "WPPQJWIBHSQYDHOIZBVVDOSTPAQCYWRKBXWZPXUZTGNBGYTYKTJARNKEONWK",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "WTYJWIMUTDYCXASLHFPAEFNEFRNDROFJHBTCUCKOIDTUMPIWMSFZHRMEVBQO",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "WZHFEJVMGUKMIBBFJMYWTHCECSECSZKPUGPHTWZHGHPDPIXXPKSGTRIHGJXN",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "XCLVEBYTRLQKJHEBNUJDWSPWYMCALTCFCBHQQYFZJBQNENMUNLHODLGHPLOB",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "XDUFHXEMJJNWIGXMWRBCACQDCCKAGEDTZGHQHOJCNCDYXFWMTBXCGTLFSXNN",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "XFGAWIYAHEPIUAQCCULTMXWONZIAUZPMQJUTZQGCCGMBAYHFFOGAQHOBOMZJ",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "XIJYINAKVGNEEHOQQDPXQXSOPWYASSFSOASHLPLMAFJFATJTVIKSNESGXKLK",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "XMFRLSEUVTNVBHBDQCUSOUDSESYCKDJDMWMOLPKQQAPTBBKFXIXHRGVGTACE",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "XQUZVYJKEWJWJGZBBXPKDAFNDDMBHSFJOBRICGVUVDLOCTZQYIAXUWVEHYZG",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "XTGXHZSJUGUGMEJUCGBZCKDAMBXCQVBTQDWVSPMTLFVJLHPVDXZORXAESIFH",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "XTIYATLTAMISKDLANNWGBZWZADVAGODYIIOLBICNIBHIXBUSTITFTNGGMNPE",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "XUZZFJNNGTUQKGYIKKKCKNNJWDZBIGYYCASWFETQTDAAVGGONUAEHNWEMQIB",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "YBQXGIGBPVLAGFSWKJJHRAGIWVRCOJIUPCZGEUMSLCTAJDBEIIHXAOFCYUFC",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "YIEAROLLJJIOSBLBRREQYYXEJUDALUKRTCLORQRUOFZRZGEDQDCVCCFBGFJL",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "YJPCUGCBDFPMKAUFDSWRUMLDYNQBQOIXDDFTMUXPAEBLGHXGTUVBQVGCPNPI",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "YNVEPHPBVXRROEUSLQNZOLUQFMOBVLMYDPNHCLOVUEHINYVMJPHOPJICDZHL",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "YOOLEUFWKHTLRCVRVVQBFIHJFCCAAAPGSVFCMGHPGDIVYYDMEFXAYOPGPMKO",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "YQRSTMRZCYJSTACUQBSNVDLPJCZBIIVAYPUKLIFVUDSLZGORHCXNZVHFRHBL",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "YZVSUYFGJIQYDEKZXVNSXHRKRJLAWQTVOWDAXRARWBTCSMHJISGDLWCEYPTD",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "ZEDDSEUNDSLAHDMGOITZRGTEWGHASPHZFOYLPPYFJGZNFEQYWDQNBCJHIVLN",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "ZEKRXNPVXHFPDARSYHZZOYREHBHCAFFQNJWSZFALMDCPFJCLVTCPAOLBWIPI",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "ZFNGBOQZYTWHCFQYXCPNEFWRVMJDCTMIJAUHUXJLOCXSZQZUHWUJCXPFXMMF",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "ZGYXSISUGFPKHBZMKFMFEMWZIWQDLISSETALTYVFMCLSKTXOPJJBVNEGLFXB",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "ZQHETJJDNHJLXGHUUTNAZEKMZCGAHWKUSMPNOKNTCAHBMXWIWYNKTCHHBFZD",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "ZVGDAOKMCIMGOARQAUKUAKAVHTBAYWPVBOJXLJEDJHKJGTDKOXCRMRGAYRDF",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "ZXEHDKQHJQVHVFDETJEKQEFDQXCAWCJHBKRKMUPXSEMJTVQOHAOSNWHESGDJ",
+            "vote": 3,
+            "voteTick": 94161092
+          },
+          {
+            "computorId": "ABLQEBPAQPWVSEKYKPVLGJSAGILCXKKMKPTGGTPKMFDKPLMVRYWHWYZFZRNF",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "AEOVWHBPSGVRTFNILBIYYTFYSNODUVELUQSZNDCAJDNWFQPLEMAMCFEAZMYJ",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "AERHSWBOEHHOIGLKYYGNWVJXUTNAQCFIJUVZFVWFTCYVSKGRDFEUPVQDBGOA",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "AHBEMEXGJLTNKCOKPQSVFMVTZKPBKKZXWXMHJOYLNBURXMGPLDIYJEXEYFAM",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "AJNBNQYEKYSOVBWHPYEORAXVVCCDIGHTNJBDVENJUFGIABWARPIPRSYARDAO",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "ALGYNYXEIJNPVDGDGMSFLVBGISECKFJEHCWYWZQVKHUYLHXKHOSSPFOGPVOH",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "AOGWTMZMTTNPWCLAGVBSTCKKVGRBAKVKSSNYOLGTEGCVJWPAEYVRBFIGZZNJ",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "AZYJOLLMEQIFGBQXVEDTVAITPCACBEZBNPHFOCMTGFEWIXSAPTRULOWCTLDC",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "BGPRMDMVBOVDLACVVKBBLLYWYYCCEFUYZJKXZRIIVBZGFAAFCBSZOEKDXDPN",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "BOKIZAYXLBZTMFBBUSZZEAIQAIRBSZGUSDXDEZXLGGDAOBKPWIPXCXPCKXTJ",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "BQMQOSWXZQXWNGXQFZMKUIREDXZAPTYIIPIWSVLKWFPZSQFHQPWXMHJCAVXG",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "BRUSSDQPBJKGMEBZFOVYFZQEGQJDWINYHZQDCGLLYGFECNPDDGIBACZGHKBF",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "BWYNVPLBSIBDEGIKONQAAGWUCXQBCLOVGMMKTYODIAFKRHYWXYYNJEUBTKKD",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "CAINMECCIDSUFBANSHMYAMNAZBKBEOYUWAYQMGOABBLVBHCIBFVTWXQEEHJO",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "CDMADIHOXGVZIALSSUYEPVZWBEFCUGWEJHWAQVBRCCOSDIDBEQXYOJRARETF",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "CIJEAJMUHTXYKHFUAUZUSWIOKREDITFPFZSPAMSPNECPRJFQKDKFCYPBWMEJ",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "CJQPRAEMEPKZLCIHSIRWJWDMHOSCMAFLFZJQEKJLYGMXSIEWXXJAPPXCNEQD",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "CKPPBHGBYOXWHBTSLGWZFYIJGMQDUBMZMZHSHHYWDFPZZVTPEGUTJABAZWUH",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "CQOTUYFWTMDMNEPIFCAXTSPMXLHBVGLZTICKTVWCNGHOFYOATLQMXLVDDMNI",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "CQYWUFDWZBRWRBTTCOXFWBTBKAHBMQWVWYMNLITTCHXKHYXYIFVXGRUFEEGK",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "CRPDKQTFDCGWLBREOIMQXTOCCUDAPPUCEQCYKIKRXCASRLPBMXJTCNEDATIO",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "CRRNDTLSYLZZJAOENKSANMPTDJZCOAMYYITQICYUXGEKXZVOGDTITWOFNVAH",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "CTWLUSPCUVOFREIINUZUAGGUOOBDUJFKIUJZEZGRBAMVANNSLRUYLEMFQYWB",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "CTXSIKDCEOJGVDIITUVHXSNVFQJBQSEOGVEBZAKUKHNACZNVOKDAAPPAEJFA",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "CUADLPMCBZEEPDOLHFAUBRENLCQCGDUHYFORYCHLVAASBXYZXTEDIXBCNHJN",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "CUJFJHFTWOKFPEOXLYROVHZLFFBCAQCSWHZZCYURIDYTCOODRCPJMPTGRAIK",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "CWQBNFVJYVRLJHGWGRQEJOZQFEOBQGWKSBCMZNBQWGVWMAZSBPJEUPBAOXCF",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "CZLTDCCGHYFMZEZAOTXDQQKLEGUCCHCZYZNDKDRPQECMFSWQBEUQJHYEYJMF",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "CZOYXWTZUDBFHDTAIKYJUJRMSIWBTQIXKSHYIMBRGABKIVDMFQVFWQHDZZFG",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "DBZSMFKTZPVVKHDOVSTNBYRAHPNBMRSPPVWZSOCDCHVZSIEERZUXWWVDWUNC",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "DDUNQGMDSHSWEAHOIOLJGKICWATBNMXBWUWAJCYQVDDIYDBPXJFCMCEARKVG",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "DHJAEIBQHHYBFHNQLKUYVNMORSKDHFONPGHQQAJOMABTUHLAEQLPSCDFYVTO",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "DLYUCNOFXNZVJDHQKNBBMPZZZXBBTOAVMDYMOZMLVGXQPSLAFVNRMIGCNPRJ",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "DMNQDLXEETTFHEYCVDSRGWFXMPSBVICHNPHMAZRGMAGGVWJISUAQBFGGWSGJ",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "DPXCIPHVKSQUQGQGCYLMPLMHZASBHDPNTVMFJRRNNCRFUNXNYURMHOEFZDVI",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "DQVKXURKNCTLHCITSBFGWAYEOLPBQXSGEBDNTHFSNGYRTYALJSLUCXFBRBGB",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "DWCCGZITWYJAKFGUUWUFJNOUBAKCSQZWXMPTQDZUHEJIIQYSLGVKJCYBYXFL",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "DWJHWPCSCIDAFBKIJTYVNRBTDZHDAZNAILGZOLFKUACCKBVRNDUNNBXALEFI",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "DZNEJLYQYMEJKFMDZABRQBOLGPXCLMMCDIEVMRYDKAGGTJYEJSLDDKVCWWFH",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "DZPMFFASKQBFVAUPNCQTMBPVFWABGLHSDCKAUWMDVGKETGCYTBMOEYLAAAKO",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "EBAQVWJOMTLDNAWMVJNGWEROZLWCYYSKLFCSNDJYPGFTJPQNPVUZMSIBXFYB",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "EBKUMJUSBBVENDINMWLJVFDHZTNAQXSCSJHXTFYCUCLXFYNQRFTMBHCBKWSF",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "EFODULUJAKAJFFGBVTEMYXAIAPMBJJWXTMVAFFJUNBWEWFVWKWEGSLIASBDG",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "EKGVEDASDUGFTFWAHVDBOQZVMPIAYVTPJHSHZAKBAARPUZIIVTMBOTVCPJRC",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "FANAXVCCUFWYMDWFJOWWGFPISYPDAHUZULPJIECIGGTIQFQBHQPIBHHBNQFF",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "FCRJDGJGZTZPTCJGYWNEYWJEJIBDCELVHXOFAFVIACKBLFGMVBMFVLTGDBGC",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "FEJQQLXWUBHGGBRSTNBYYXSIAMADSBJZHDFUYFUQQCLKXYQEYGZTCHLEVUBL",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "FFCWUVVWCPOUVCJNLUXBYQHEFNTBKVDPTVFEONXXNETCQTTNMXURXHHFSNEO",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "GAJLCQUDBBZXWCKHBMBDBXDRIRKBDRKPMHYITAZWICPEXKJLXXJHJZTDLNUB",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "GBCGWRTOPSZAEDWXFOSCXZQMPZVBNQJLDVCGSSXOQBIOPMCQQZGPVBJGMPWK",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "GCCZNJYYLNUIDCJTNQNDVJCBMCMDKTPYMWADYPZGBGFDFZJKSITASFDGZFUD",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "GEGDATPNIIVRPFMMLCYAZCJTLBQAKRQXMYBFNZWLWAVZHANBLJISYMGBFVWE",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "GESUVXXVDMCVKDAZWTQJGQABHKDCDJRIVOWBSVGKLBJPMGRMOPAHEXCCPWJC",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "GETHKBYXHNRKRDRJWTSKCPHAHSCAEAVXBAWSUECKRAGCULNYMCGWSGREZBOD",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "GFLPZYWDLRFRMFNHGJSFQIOBJICAOWHOLLICMDNVXDUPOIWTHYSBIAEFYFJE",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "GLKPSVOFKHYMLAXRBIZUWEYWRZHDKODHCWVPMUIZBCUMTPTWRXMKGKPFNRAO",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "GNJLCMYLOJSTHCBRBUHRYWPXBDEAEYEEATOMCPOQAACKMSZHQBTESYDABPRI",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "GOYLNRVHACUSJHEMSLNUEVLNZNEAFOQQMELCKTEZQDLAUGHRSCLPEWOGHVKA",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "GQXLHDTYLJQMRCKHFCEXVVEDXXGDTLGBNVKHEIMHHFOWQXLJHBQCHPQDTFUE",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "GSWIINNGIOSPTGHWSMIZOAFNHYMDZPXNVCHFWYGPZADZQAWNEECWDSEFXAUE",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "GTORIHYAOQTAVFVWETWOMZTKRPJABSVPZWFOCDAFVDXDCDXIQXUWLDADXXMD",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "GWFKSWXYTQIKPEAESTAOYYJEDPMBBYSKVWBFKSRECDKEHPBONITCQXRDSWHG",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "GYSJGMDVXOZAYAOISLMVRDLLWRNDENNZAGNJLMWXJFPYHCZJYADPVOYCBGBE",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "GYZOLHURFLZCGDLMXOQEAJKYPFAAUWAHNRSMIMGXWAXCKEKCNVIHZSMAHWTE",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "GZGVXWKYGYKTJCBLOWMVOHAZHUTAEKMVCQLEAPMFGCJZVZUHSWTXISCCGXGI",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "HAYHKEZURKLNCGKSRBOZTWZBKGZCBLVVJAMORJRATASXBQHZIJWVAOAHXYYF",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "HHFHTVUQKQZCLFCJARSNXBMUPYUAQFWZZBQXGMFTAHKWEVZWUJKCTOXGIFMH",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "HJFNIHDVVWJLVGMLZROBMOJLQEPDVKYFDPFMSBWHTBKWOBLPBGVGSQEAIVKL",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "HJPLMPHRZHKHPCIKWLBIEIGNPQHDVSNNOTRQHVMWTEBFLHRCCTIENDXAYFMO",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "HKXMZUHKHOVLCBSOSYCSCRJOOOJDVZRUDMMVWGTCUAQLLZRNVVNTPETANITL",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "HPRNEXUXOFOVYDNGQXNEOIVHCSKCFHLREATKPWMVRFMEQQAQFGEHAGPBLAOH",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "HRDIIENAEBBFPFPATQQTIECLFOJAZSAXGMTWUDDKNBZNSHIRRWNEHGBEBAIH",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "HUDUMNWMDHJNJBJSMWFHJWIQABNDYXGRZXJBOGZABAIDQFIDTQJIUUGABCQO",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "ICXIUJWHPYZGBFOYBQWLMDESALIDHTFDSBINWCXEWDZIBYOWBYJNKANAFCVD",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "IECZEJMRHQMGIBBREKIQPPYRVDLCBRLMTOEBZDDDCDGSNMJHOLOZKFOBFDJH",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "IEHVRNHQRKGYTFHUWQHOLMAGFVLBGUCQIODJZQSTTEUEBOSYVYSNPJICQIEB",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "IEVRZDRTUILXUGLJPUQSFGGGHPADVBKSJQHHOOTQYGSGVJRNBOFEBGKCXMMF",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "IGFYLNHTAEBBEGMKVRXEVEWMKRNASPASHTHAQFEZKFODZOIWQPVDBQLGZAWH",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "IHSWXFKEUPTGVDMKZMDJRJFEBWHAUYSTHRBVBJDWCATVHLIGRWLZKGYDSNPG",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "IILPOTVCLHSCRFPWMZLVUNKGGOABEUFHEYNIDPFLECWROCSGZFQLAFGCLBNJ",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "IOOQSNNGTCXLHGYMDAOMXWQRCTOBYQQOAHIIKIGMQGAQDZFWBAVVXRIGVEJB",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "IPJQHEUKFTBQPEDMNBJMPSGGMWBBQVASEKRBHTHFJHTSJDYSATXCBPGGHGTF",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "IPPBWVSFRRQFQBFIXJOLLJNSQCWAKXJFQKFOZGHTHGKCJRGCLQBCQOXEMFQD",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "IQXNXPLEQTDYUCZVFMGEUPXDDTDDQTVCWHNBLWPKQBGMCAPCUKCLTHIELZVA",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "IVOLYSRZGKYEXGKGYWMALPEOBMQAEWFVLGMGAFXIRCEGEMMGISKIAKWCMGNG",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "IWMRGJRDAXRTEGHHHZRFODXPNVWCCHVNPSTHTYFCGBFOMLOOPJQQBAZFSWFJ",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "IWNJVKPWOMQNTCYGLSDWXKISYWICCFFQAMTUBIFTBEEKOYCJOTNXRBBHTGMK",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "IZRKLCIUKWCXICDMCSZHPVOCFVEBIAOZGCIHSKNPBHLTMFASKEMPRXPCUIRI",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "JATTIDHJKIZPCGERBWONFCXNEPIASWNADYCXUHBNRFCAZGAIQTWGDPLAHMNJ",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "JDGUGCWFQMEWECEQNCGZGMBRERBCSAUYBAIRJTRKCAGKBFQKKTGISHRETSZD",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "JDYOJOQKJSRLFHWUCOWEYEWPPFZBROGWHDWZSQQBKCSGKSLKXSRFGJAGPAZM",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "JIQSVRZKQYASMFXKRHGOGVKAVNBBHNONVHDGUELVOELTTXOOFGBIKCRGSDFE",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "JKMMUKNFHZWRPBQFWCHOFALKQQODHINYWXKADZCSLFSRLVVFSGRCJAXBFKJC",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "JQCWZFXUENZSRDSADPBYRSUNSHDCVNFXCMWUKNQSTEEPQTUEIYZGLAFHEONN",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "JRXELBEEFTSDCAFLICELIZHXJLQCJOCZLJLZHNSPZBMJJCXZGNFOTDNGRHQJ",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "JYGMMIAHDTWQACWFKIWAZHUEPXLBHYEUHPRDPHNDQCGRIZFDWVUWJJYDUNRO",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "KAOTDMJZJWDWQFZHSXHENBKXXEMBIDHIZEOPSMLNQFMFYUDZOQNVYIMGUEIO",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "KAUBIGAVXZJYNGBWRBOBMKQRHCOCCRCQFRPSXVMMOCKWUHGHTQLRUOGADNHB",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "KAWYIJKJAKNTSDBSRORPVBVEFGKDBJJORXGVGSPJFDYPJVGRNSVYFCPGYKFF",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "KCGNEOBPBGCLBCGRTOTSESUURVUBSRSATOGCDZTXQGFWVJTDXYVTEYMEUTXO",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "KIVYAQVHRNJJTEYTTEFTYZYRUBLAVIMZMUUWKNQWUGQQKOGFDPTQOVXEIVNA",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "KLCSXJQAPXUGOBEQKCQOHUDKHUMARXZJTQDWQBYCVBDVFZBXYWPBSRCHHOTH",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "KPGHUCJITSRPQGFKTSDLYETFKXWBYQJIYNUJJOVPOCLSEUZWNURCRLUFKWCI",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "KQBHNJBUXAQNTAQHXVHMXKQABWCCNKHTYLRPYUELDHZUOHZQKHKTDCDDZVIC",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "LCJRGXYZFHGQFEMEVTQFJUPSYSEAVLLQGMJQDWXXPAQYETMUAWZSFBVEUOYA",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "LDLDXDLTALIOPFGXETREZVDCBMSBLVBVDGCNGWBOHGRTBMTMWSRMHMXGTVIH",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "LLAAPKOPJAYQBCHNPYRTLXAEVFVCMGYGHBRXPWJOXEODTLJCQILIBNWFFHWL",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "LMUMFYPWMRWBEFQAHXVFFXGSCQZAJBZPTDPSSEOLCFHDMQMNNYFTGQKGGMPK",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "LNDLCXWAKBZPEGSZZXUMJWTBXWFAQRAJWGCPSGEPVAPNGOKKGSZSJUBHHYSE",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "LNEZTLFGAOQAHHPEVYUJAGYGKYGBMXCKHVZZXQFWKHBEJUFCVLUMOWFAPDXA",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "LNSGNYJSZQKGGHBJLQCWSYHXVQLBGKANDREKSROTTBACCRYRGHQCZHKGCHWM",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "LOKCCXYZHAITAFMKCSLLQARYZKBADTMDPHCNLAWBACKDWLYXDYCPWKUBIDMI",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "LRFHJJZKPWYUACIPHDVGEOHAYLABGRIEEUGLEMAYWBHSRFMMGWIHDJHCTVRK",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "LTEPISCRJBFHUANSEWLNDTWETMXAHOMMVOWELVFBQBKHFYBFTEYMWKAHWMEO",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "LVDAPYOFARALAHZSAEIAAKHJJUNAWMOMJBHFKKVIGBJHHGPFNBRLKTAABCRN",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "LYLCTJVPSWGYFCXUZKSUABMNXLJDEYOBVPWMNLQEDCKOGYXZNMLYHQEHFRAA",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "LZJBRWFNDODFGEHSMXQDUBEWFAOAFDJKFEUJVIZAREQVLDTYKXUMPFODYZMG",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "MABKFQHYYCTLLBYNBSSRVWAGLXYAUQMKUTEJHRHBFHAELAKBVJDTOQWFBARA",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "MAVJGIZDEPROVBDQGXWEMKJSHXRBUJXYGBLPLKDZDFUZGMXIIKBDHXQFDSQA",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "MENZIFTHSHAQRAOUTPGDUQPNVQFCKVIXFPVVCMVAMAEXBJLBWOIMJGWEADGB",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "MIIRQZVTZRQEAHBBCORTTTXABMUAGWWUJOKJOFCSUEYPFPTJXMSCQFRCAFQH",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "MJEXPBBRZXLPDHKMBKNLVQHICJMDOHCGMJMASQROMFUQUPLIXMEZWGICBTGE",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "MLBXCWTKPZHIKFLHMPAFQMOTVNZBMBMWMJEIRZLLXFZIDEOCTNXNKXCERTXI",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "MOHUJAEECFULSEKHDORGMAHTGFQDSSABUZMFHATKKGOOAZMNKJLHREVGRUCJ",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "MTJWUDDNFHJIWCYPRCNZUGGZUOECOHWFDZFIQBIWRBAQBCKABLXKALAFYTEK",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "NCEMSZYDUEPYMESMDJOWODAZZUGCOTGWPYZCLZSZOETPZCQJKAVSUYJGHGUG",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "NEPKGNYEEXTBMFIRBDTXPCTAUPGBONTRMSHKQFREGBSVFUPIHANAORSAKZSO",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "NEZEOKBKLTVWCGPDWTCBOMDQNUECMBZEXMUUZQDPUBWGTZZWAOFNYUZEZTII",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "NFIGWRMEBSBESDGZZVGXFTDJMDDBKVREVGBBHFKBWARQPTHIKOKDURMGPNLE",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "NFVLQLLQRWXQHEHPEZLQHWPJWGKDEXBFAMUDSKJWWDQQGVVPBTVLLYFEASYI",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "NHXMRJUVZEXQFBUGJEHWXFHIOAHBNCLCWGQBPUYVDBNVBMROGKVXYPAHDSBN",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "NIVFMWHHOQZNHANAHOGAGUSZVCZBMZOWXQGNFJFWWDBYKYJMEBOEXLXDSPGB",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "NKBPHUHOTFXXMCCEELYCWMHAYETAQWGMRGCVJZHDAETIKLTZTGEQNGMDSOJA",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "NSRDGAXLNDYPGAETIKZNBEDBOEOCULLHUILBYRACMBFLRTAZZIYQRSJGZQYN",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "NYLKOIEUXEVWRGJEOHQTWWTYHMEDODJTFTRUTDOBKGZSKUJKTOMYHNCGECJK",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "NYXXHOKGNXYQEEWNUMCFSUZRQLFAZBHQRMYWROPNACHZBUFDBLIHVCGENBGJ",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "OAECVPXOAMAKJGYMGFGQNHAVUZNAXCLCWYFLKJAHIHQBPVAXZVNGTDNCICSG",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "OEHZBEYJVVYOMEMBDYOYMNKWVMKCGBBRLITFRETVBAXLQNBCDPUCXABHEAOD",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "OJGSGALCRNZVKFIVWPNICWIJCVIARXYUIRKAIVTBJFQXKDHBCBMZOIRFVCMJ",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "OKKPQPDDUWVXCFJJZJWSVHVSXRDDNXGHEHXPYFGTRDZIPUDSNKGYWAUGJPSM",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "ONLRBHMKUVFZNAOFXQYHEHKPZOFAMMEREWPNNMQSFDAAZTDRNVULGOECSVDN",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "OOQLYLNFURQYKAOIPICEBULUCCKCXDCLEUFNYKZOCFYOSIYTFCZXHGKAWUZF",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "OPBHKTXIBNCUUBCFCJNFTJADHCRBQCHULCNAERJMBAWNBMZAISLWOEMCVLTA",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "OPVCEHBRMYDDMDCCAYGIFOMPHMDAOPPZDJTTDPYRREVNHYONATCLCERFJUSJ",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "OPYSHFOUSCUXBHBPSPCLEBAOFRNAPKIXJLJWWNUKZCKQBRKBORWGWNZDVESM",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "OQHUWZQFOAVKIBEDGNOEINXSSZFBIISECSDWJZWAPDHKUKROLOWKKAKFWMCO",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "ORWVKWCRQRYJYDFPDHZCWAPNJTLBMHWIXIXFOINCDFRQEPSLZSDSBPTDXCCG",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "ORXZKEJIZDIIIGXXJDFQJQLBPPTCLVEYIGIEHOTBTDJQLJNSMVKKENKGLUGG",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "PDDCPKXVBFYWPETKNBAAPEABMSKAMEOWUILEEIKVJFBLYNRCIWKGNFDCGTQG",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "PDIXNDBFWQOUBFVCMRRHPKAUGQHBEATGELRYMNONNCHHHAWKAFGITQKEUJVN",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "PHUSWKWDPHZOHCHWQUSFXIUZAOBBSQAATGBIWYGYHFGJEHDIYALBTRJDCRUL",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "PMFWKMRMMWXMOELCUXJONHBTTLFAFQAQICISTXMFHHTXBTIZPZMRCWQEFLTO",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "PNXRGEMCIPCLNCSSTIWOVTBXBRMCGIGKIPCBMLIJRCRRXRIWLBFJWUKGTWBB",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "PPDDVDPJKTSYPAQTNKHEKXGQQXXCINGNEFLGABHORAMYFZLLGNCWBFNDEAKH",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "PPTYSSQVVNADGFBNCBBMSPEEEJVBNWZSPWMXYOKCGAVNIAUYKMSDVBFFXUKM",
+            "vote": 3,
+            "voteTick": 94161091
+          },
+          {
+            "computorId": "NGDLAALAAKJEYGLNHEKXFDYTPSLBSBPIFGUMKGKULCYYCRZIWLMDTAABRETJ",
+            "vote": 3,
+            "voteTick": 94161086
+          },
+          {
+            "computorId": "PSYOTHEYNLJVKBWASBNZOBUEHKSCZXAOOCEWGVWXZCCIWOJIMQIWDWKHFRBM",
+            "vote": 3,
+            "voteTick": 94161086
+          },
+          {
+            "computorId": "AHCPHNNFFJHWIHUMCNSVDIRQVKKATPMXRDWSUOWQQFPLQURFBBEJEGEBPUIB",
+            "vote": 3,
+            "voteTick": 94102965
+          },
+          {
+            "computorId": "BJLDMNGGENZUNFIAJDASAWVHPOGAHWPUENYGGYDBTEAZWQKPZYWUTIAHTVHN",
+            "vote": 3,
+            "voteTick": 94102965
+          },
+          {
+            "computorId": "GBXWRZLMQRDHNGWUBXENLQDMQGBCQSQZAVBWQGZSUCXXXSPQTFDHFFXBTVCE",
+            "vote": 3,
+            "voteTick": 94102965
+          },
+          {
+            "computorId": "LVLVVSMYMJNRIAEVTPFLVVMXQZNBUNWRHWLDMSZCZGEBKBHFRYLAJXDAWROM",
+            "vote": 3,
+            "voteTick": 94102965
+          },
+          {
+            "computorId": "VDIVVFNCNGJJZEOUAAQISRDLYGLCTGXBFVQNCUPARBAGIXGVACLUWDFDPCXH",
+            "vote": 3,
+            "voteTick": 94102965
+          },
+          {
+            "computorId": "XRPEJUHJQZGXMBFYZOKHLGJCTDPCJFGSRACBUQRSCBUGXBOFKXOWIQXAJZRO",
+            "vote": 3,
+            "voteTick": 94102965
+          }
+        ]
+      },
+      "status": 4,
+      "sumOption0": 5,
+      "sumOption1": 0,
+      "sumOption2": 0,
+      "sumOption3": 267,
+      "sumOption4": 0,
+      "sumOption5": 0,
+      "sumOption6": 0,
+      "sumOption7": 0,
+      "tickForPublish": 94014823,
+      "title": "Proposal: Reduce Qearn Funding and Redirect It to the CCF",
+      "totalVotes": 272,
+      "url": "https://github.com/pakosladas-pixel/Reduce-Qearn-Funding/blob/c1d1e9baf991e55ea3b13cc6987fde2cac20d450/Qearn-Proposal-README.md"
+    }
+  ]
+}
