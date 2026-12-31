@@ -1,0 +1,51 @@
+{
+  "documentStatuses": [
+    {
+      "canonicalUrl": "https://github.com/gandalf-qubic/CCF/blob/c8765aa/Community-Management-CCF-Proposal-for-December-2026-and-January-2027.md",
+      "documentKey": "0c4e37ee1fe4ca28116b9675aefed1551e12031cb224c55a960814346265e390",
+      "epoch": 245,
+      "error": null,
+      "httpStatus": 200,
+      "proposalId": "ad475c0a-9a79-4407-ab78-d55c54df043c",
+      "proposalIndex": 80,
+      "published": "2026-12-26T19:57:46Z",
+      "sha256": "7ef7277c9311f93e14bd30788d5c3c9b296958dac4e95dfd20af9922100d73c7",
+      "source": "epoch_history",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Community Management CCF Proposal for December 2026 \\u0026 January 2027"
+    }
+  ],
+  "epoch": 245,
+  "proposalCount": 1,
+  "proposals": [
+    {
+      "epoch": 245,
+      "hasVotes": true,
+      "options": [
+        {
+          "percentage": 47.26,
+          "title": "No Transfer",
+          "votes": 293
+        },
+        {
+          "percentage": 52.74,
+          "title": "Yes, send 54,000,000,000 $QUBIC",
+          "votes": 327
+        }
+      ],
+      "proposalId": "ad475c0a-9a79-4407-ab78-d55c54df043c",
+      "proposalIndex": 80,
+      "proposalType": "Transfer",
+      "proposerIdentity": "XRPEJUHJQZGXMBFYZOKHLGJCTDPCJFGSRACBUQRSCBUGXBOFKXOWIQXAJZRO",
+      "published": "2026-12-26T19:57:46Z",
+      "status": 3,
+      "title": "Community Management CCF Proposal for December 2026 \\u0026 January 2027",
+      "totalVotes": 620,
+      "url": "https://github.com/gandalf-qubic/CCF/blob/c8765aa/Community-Management-CCF-Proposal-for-December-2026-and-January-2027.md"
+    }
+  ],
+  "source": "api.qubic.li/Voting/EpochHistory",
+  "status": "complete",
+  "updatedAt": "2026-12-31T11:01:13Z"
+}

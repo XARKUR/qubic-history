@@ -1,0 +1,18 @@
+{
+  "averagePrice": "2.409369052568706338690476190E-7",
+  "closePrice": "2.2492389334354321E-7",
+  "coinId": "qubic-network",
+  "coverage": 1.0,
+  "endsAt": "2026-12-30T12:00:00Z",
+  "epoch": 245,
+  "expectedSampleCount": 168,
+  "highPrice": "2.5339131561163966E-7",
+  "lowPrice": "2.2173802361330257E-7",
+  "openPrice": "2.486482754443165E-7",
+  "sampleCount": 168,
+  "source": "coingecko",
+  "startsAt": "2026-12-23T12:00:00Z",
+  "status": "final",
+  "updatedAt": "2026-12-30T12:30:45Z",
+  "vsCurrency": "usd"
+}

@@ -1,0 +1,21 @@
+{
+  "documents": [
+    {
+      "archivePath": "80-community-management-ccf-proposal-for-december-2026-u0026-january-2027-7ef7277c93.md",
+      "canonicalUrl": "https://github.com/gandalf-qubic/CCF/blob/c8765aa/Community-Management-CCF-Proposal-for-December-2026-and-January-2027.md",
+      "contentType": "application/vnd.github.raw; charset=utf-8",
+      "expectedSha256": "7ef7277c9311f93e14bd30788d5c3c9b296958dac4e95dfd20af9922100d73c7",
+      "owner": "gandalf-qubic",
+      "path": "Community-Management-CCF-Proposal-for-December-2026-and-January-2027.md",
+      "proposalIndex": 80,
+      "ref": "c8765aa",
+      "repo": "CCF",
+      "sha256": "7ef7277c9311f93e14bd30788d5c3c9b296958dac4e95dfd20af9922100d73c7",
+      "sourceType": "github_blob",
+      "status": "saved",
+      "title": "Community Management CCF Proposal for December 2026 \\u0026 January 2027"
+    }
+  ],
+  "epoch": 245,
+  "generatedAt": "2026-12-31T11:29:03Z"
+}

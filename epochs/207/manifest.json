@@ -37,8 +37,8 @@
       "status": "ok"
     },
     "qearn/snapshot.json": {
-      "sha256": "354f267ce3da966ea86e7578526d2c1fe5df14e6cd8c6175d4fc82ecdfc86a9f",
-      "sizeBytes": 609,
+      "sha256": "7fe55fb529dbf33715bba89dc8cfd950c1c5e57223d16e5611375a712c7efa0e",
+      "sizeBytes": 610,
       "status": "ok"
     },
     "qearn/unlocks.jsonl": {
