@@ -1,14 +1,14 @@
 # Qubic History Archive (XARKUR/qubic-history)
 
-> Public, SHA-256 verified on-chain history archive for the Qubic network, maintained by Qools (`https://www.qools.org`). Covers Epochs 65 through 244.
+> Public, SHA-256 verified on-chain history archive for the Qubic network, maintained by Qools (`https://www.qools.org`). Covers Epochs 65 through 245.
 
 ## Fast AI Entry Points (Compact Static Files)
 
 Fetch these small files first instead of scanning individual `epochs/{epoch}/` directories:
 
 - [AI Index Manifest](https://raw.githubusercontent.com/XARKUR/qubic-history/main/ai/manifest.json): Coverage ranges, counts, checksums, and SQLite release URLs.
-- [Epoch Summary Table](https://raw.githubusercontent.com/XARKUR/qubic-history/main/ai/epochs-summary.json): One row per Epoch (119 epochs) with dates, QUBIC USD price, proposal counts, IPO counts, QEarn lock/yield metrics, and mining stats.
-- [All Governance Proposals (JSONL)](https://raw.githubusercontent.com/XARKUR/qubic-history/main/ai/proposals.jsonl): 251 proposals (Epochs 125–244) with titles, vote totals, option breakdowns, requested QUBIC amounts, statuses (`3`=approved, `4`=no_quorum, `5`=canceled, `6`=rejected), and links to archived Markdown documents (`docPath`).
+- [Epoch Summary Table](https://raw.githubusercontent.com/XARKUR/qubic-history/main/ai/epochs-summary.json): One row per Epoch (120 epochs) with dates, QUBIC USD price, proposal counts, IPO counts, QEarn lock/yield metrics, and mining stats.
+- [All Governance Proposals (JSONL)](https://raw.githubusercontent.com/XARKUR/qubic-history/main/ai/proposals.jsonl): 252 proposals (Epochs 125–245) with titles, vote totals, option breakdowns, requested QUBIC amounts, statuses (`3`=approved, `4`=no_quorum, `5`=canceled, `6`=rejected), and links to archived Markdown documents (`docPath`).
 - [All Contract IPOs](https://raw.githubusercontent.com/XARKUR/qubic-history/main/ai/ipos.json): 29 smart contract IPO auctions with bid counts, unique bidders, and clearing values.
 - [Special Protocol Events](https://raw.githubusercontent.com/XARKUR/qubic-history/main/events/events.json): 9 curated major Qubic network milestones (halvings, Oracle Machines, mining transitions).
 
@@ -16,7 +16,7 @@ Fetch these small files first instead of scanning individual `epochs/{epoch}/` d
 
 Automatically rebuilt on every archive update:
 
-- **Lite DB** (all tables + FTS5 full-text search across 218 archived proposal Markdown documents, without per-computor ballots):
+- **Lite DB** (all tables + FTS5 full-text search across 219 archived proposal Markdown documents, without per-computor ballots):
   `https://github.com/XARKUR/qubic-history/releases/download/ai-index/qubic-history-lite.sqlite.gz`
 - **Full DB** (same as Lite + complete `proposal_ballots` table indexed by `computor_id` and `epoch` for voting-behavior queries):
   `https://github.com/XARKUR/qubic-history/releases/download/ai-index/qubic-history-full.sqlite.gz`
